@@ -1,0 +1,11 @@
+title: "New Grad and Student Healthcare Jobs outside Nursing, 2027"
+description: "New Grad and Student Healthcare Jobs in every US state, with the pay each posting states. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /2027-New-Grad-and-Student-Healthcare-Jobs
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py
