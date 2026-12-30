@@ -1,23 +1,23 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Arizona (2027)"
-description: "12 open new graduate and student jobs outside nursing in Arizona, at Albertsons Companies, BAYADA Home Health Care, Action Behavior Centers and others, with the pay each posting states. Updated every day."
+description: "15 open new graduate and student jobs outside nursing in Arizona, at Walgreens, Albertsons Companies, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Arizona (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (8)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (3), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (3), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (9), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1)
 
 ## Therapy and rehabilitation
 
-**3 open in Arizona. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Arizona. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (3), [Mental 
 
 ## Mental health and social work
 
-**2 open in Arizona. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arizona?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Arizona. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arizona?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -36,20 +36,23 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (3), [Mental 
 
 ## Pharmacy
 
-**6 open in Arizona. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arizona?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Arizona. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arizona?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Phoenix, AZ and 1695 more |  | Dec 28 |
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Green Valley, AZ and 607 more |  | Dec 28 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Phoenix, AZ and 1693 more |  | Dec 29 |
+| Humana | [Pharmacy Technician Extern - Unpaid](https://carejobs.now/jobs/humana/pharmacy-technician-extern-unpaid?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Phoenix, AZ |  | Dec 29 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Phoenix, AZ and 606 more |  | Dec 29 |
+| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Phoenix, AZ and 407 more |  | Dec 29 |
 | Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Scottsdale, AZ and 24 more |  | Dec 22 |
 | Select Medical | [Pharmacy Intern - PRN](https://carejobs.now/jobs/select-medical/pharmacy-intern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Phoenix, AZ and 4 more |  | Dec 15 |
 | Albertsons Companies | [Pharmacy Graduate Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Peoria, AZ and 18 more |  | Dec 8 |
 | Encompass Health | [Pharmacy Intern](https://carejobs.now/jobs/encompass-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Tucson, AZ and 3 more |  | Dec 7 |
+| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Glendale, AZ and 126 more | $33.50-$82.30/hr | Nov 26 |
 
 ## Optometry, nutrition and other fields
 
-**1 open in Arizona. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arizona?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Arizona. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arizona?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

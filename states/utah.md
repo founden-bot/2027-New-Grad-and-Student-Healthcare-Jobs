@@ -1,23 +1,23 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Utah (2027)"
-description: "22 open new graduate and student jobs outside nursing in Utah, at OOS Management (LBAPS), University of Utah Health, Albertsons Companies and others, with the pay each posting states. Updated every day."
+description: "23 open new graduate and student jobs outside nursing in Utah, at OOS Management (LBAPS), University of Utah Health, Albertsons Companies and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Utah (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Salt Lake City](../cities/salt-lake-city-ut.md) (9)
 
-Jump to: [Mental health and social work](#mental-health-and-social-work) (19), [Pharmacy](#pharmacy) (3)
+Jump to: [Mental health and social work](#mental-health-and-social-work) (19), [Pharmacy](#pharmacy) (4)
 
 ## Mental health and social work
 
-**19 open in Utah. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/utah?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**19 open in Utah. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/utah?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -43,10 +43,11 @@ Jump to: [Mental health and social work](#mental-health-and-social-work) (19), [
 
 ## Pharmacy
 
-**3 open in Utah. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/utah?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Utah. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/utah?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Intermountain Health | [Pharmacy Intern](https://carejobs.now/jobs/intermountain-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Riverton, UT | $23.58/hr | Dec 29 |
 | University of Utah Health | [Pharmacy Technician Trainee - Program Externship](https://carejobs.now/jobs/university-of-utah-health/pharmacy-technician-trainee-program-externship?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Salt Lake City, UT |  | Dec 12 |
 | Albertsons Companies | [Pharmacy Graduate Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Salt Lake City, UT and 18 more |  | Dec 8 |
 | University of Utah Health | [Pharmacy Internship - Sugarhouse](https://carejobs.now/jobs/university-of-utah-health/pharmacy-internship-sugarhouse?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Salt Lake City, UT |  | Nov 21 |

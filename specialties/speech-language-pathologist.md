@@ -1,18 +1,19 @@
 ---
 title: "Speech Language Pathologist (SLP) Jobs (2027)"
-description: "31 open jobs whose title says speech language pathologist (SLP), with the place and the pay each posting states. Updated every day."
+description: "32 open jobs whose title says speech language pathologist (SLP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Speech Language Pathologist (SLP) Jobs (2027)
 
-**31 open jobs on this list whose title names this work, in 14 states. Updated Dec 29, 2026.**
+**32 open jobs on this list whose title names this work, in 14 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Speech language pathologist (SLP) jobs, all of them with filters](https://carejobs.now/occupations/speech-language-pathologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) · [All new graduate and student jobs outside nursing](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Cole Health | [Speech Language Pathologist (CCC or CF-SLP)](https://carejobs.now/jobs/cole-health/speech-language-pathologist-ccc-or-cf-slp?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Fayetteville, NC | $65,000-$85,000/yr | Dec 29 |
 | Aegis Therapies | [Speech Language Pathologist (SLP-CCC) CFY - PRN](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-ccc-cfy-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Grayling, MI |  | Dec 18 |
 | Aegis Therapies | [Speech Language Pathologist (SLP-CCC) CFY Fulltime](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-ccc-cfy-fulltime?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Grayling, MI |  | Dec 18 |
 | Aegis Therapies | [Speech Language Pathologist (SLP-CCC) or (SLP-CFY)](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-ccc-or-slp-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Dayton, OH |  | Dec 18 |

@@ -1,23 +1,23 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Massachusetts (2027)"
-description: "26 open new graduate and student jobs outside nursing in Massachusetts, at Brown University Health, Beth Israel Lahey Health, Evolve Therapy Services and others, with the pay each posting states. Updated every day."
+description: "28 open new graduate and student jobs outside nursing in Massachusetts, at Brown University Health, Beth Israel Lahey Health, Evolve Therapy Services and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Massachusetts (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [North Dartmouth](../cities/north-dartmouth-ma.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Medical assisting](#medical-assisting) (7)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Medical assisting](#medical-assisting) (9)
 
 ## Therapy and rehabilitation
 
-**10 open in Massachusetts. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**10 open in Massachusetts. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental
 
 ## Mental health and social work
 
-**2 open in Massachusetts. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Massachusetts. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -43,12 +43,12 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental
 
 ## Pharmacy
 
-**6 open in Massachusetts. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Massachusetts. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Kingston, MA and 1695 more |  | Dec 28 |
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Medway, MA and 607 more |  | Dec 28 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Kingston, MA and 1693 more |  | Dec 29 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Medway, MA and 606 more |  | Dec 29 |
 | Beth Israel Lahey Health | [Outpatient Pharmacy Intern](https://carejobs.now/jobs/beth-israel-lahey-health/outpatient-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Boston, MA | $21.00/hr | Dec 24 |
 | UMass Memorial Health | [Cert Pharmacy Tech or Pharmacy Intern MRMC - Per DIem](https://carejobs.now/jobs/umass-memorial-health/cert-pharmacy-tech-or-pharmacy-intern-mrmc-per-diem?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Milford, MA |  | Dec 3 |
 | Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Medway, MA and 126 more | $33.50-$82.30/hr | Nov 26 |
@@ -56,7 +56,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental
 
 ## Optometry, nutrition and other fields
 
-**1 open in Massachusetts. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Massachusetts. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -64,15 +64,17 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental
 
 ## Medical assisting
 
-**7 open in Massachusetts. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Massachusetts. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| South Shore Skin Center | [Medical Assistant - Gap Student - Norwell/Plymouth, MA](https://carejobs.now/jobs/south-shore-skin-center/medical-assistant-gap-student-norwell-plymouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Norwell/Plymouth, MA | $20-$24/hr | Dec 29 |
+| PhyNet Dermatology | [Medical Assistant - Gap Student - Norwell/Plymouth, MA](https://carejobs.now/jobs/phynet-dermatology/medical-assistant-gap-student-norwell-plymouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Norwell/Plymouth, MA | $20-$24/hr | Dec 29 |
 | Beth Israel Lahey Health | [Medical Assistant - Co-op](https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-co-op?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chelsea, MA | $19.00-$21.00/hr | Dec 28 |
+| Brown University Health | [Medical Assistant Intern-2 - North Dartmouth, MA](https://carejobs.now/jobs/brown-university-health/medical-assistant-intern-2-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | North Dartmouth, MA |  | Dec 13 |
 | Brown University Health | [MG Medical Assistant Student - Dartmouth, MA](https://carejobs.now/jobs/brown-university-health/mg-medical-assistant-student-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dartmouth, MA |  | Dec 11 |
 | Brown University Health | [MG Medical Assistant Student - North Dartmouth, MA](https://carejobs.now/jobs/brown-university-health/mg-medical-assistant-student-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | North Dartmouth, MA |  | Dec 11 |
 | Brown University Health | [Medical Assistant Intern-1 - North Dartmouth, MA](https://carejobs.now/jobs/brown-university-health/medical-assistant-intern-1-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | North Dartmouth, MA |  | Dec 10 |
-| Brown University Health | [Medical Assistant Intern-2 - North Dartmouth, MA](https://carejobs.now/jobs/brown-university-health/medical-assistant-intern-2-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | North Dartmouth, MA |  | Dec 10 |
 | Brown University Health | [Medical Assistant Student-1 - North Dartmouth, MA](https://carejobs.now/jobs/brown-university-health/medical-assistant-student-1-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | North Dartmouth, MA |  | Dec 10 |
 | Brown University Health | [Medical Assistant Student-2 - North Dartmouth, MA](https://carejobs.now/jobs/brown-university-health/medical-assistant-student-2-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | North Dartmouth, MA |  | Dec 10 |
 

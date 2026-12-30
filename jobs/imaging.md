@@ -1,32 +1,35 @@
 ---
 title: "Imaging Jobs for New Graduates and Students (2027)"
-description: "115 open jobs for new graduates and students: imaging, by state, with the pay each posting states. Updated every day."
+description: "112 open jobs for new graduates and students: imaging, by state, with the pay each posting states. Updated every day."
 ---
 
 # Imaging Jobs for New Graduates and Students (2027)
 
-**115 open in 30 states. Updated Dec 29, 2026.** [All of them, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**112 open in 29 states. Updated Dec 30, 2026.** [All of them, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
 ## By state
 
-[Alabama](../states/alabama.md) (7), [Arkansas](../states/arkansas.md) (3), [California](../states/california.md) (1), [Colorado](../states/colorado.md) (3), [Florida](../states/florida.md) (7), [Georgia](../states/georgia.md) (3), [Idaho](../states/idaho.md) (1), [Illinois](../states/illinois.md) (1), [Indiana](../states/indiana.md) (7), [Iowa](../states/iowa.md) (2), [Kansas](../states/kansas.md) (2), [Kentucky](../states/kentucky.md) (3), [Louisiana](../states/louisiana.md) (1), [Michigan](../states/michigan.md) (3), [Minnesota](../states/minnesota.md) (2), [Mississippi](../states/mississippi.md) (4), [Missouri](../states/missouri.md) (10), [New Hampshire](../states/new-hampshire.md) (1), [New Mexico](../states/new-mexico.md) (1), [North Carolina](../states/north-carolina.md) (1), [Ohio](../states/ohio.md) (7), [Oklahoma](../states/oklahoma.md) (6), [Oregon](../states/oregon.md) (1), [Pennsylvania](../states/pennsylvania.md) (12), [Tennessee](../states/tennessee.md) (4), [Texas](../states/texas.md) (6), [Virginia](../states/virginia.md) (6), [Washington](../states/washington.md) (1), [West Virginia](../states/west-virginia.md) (2), [Wisconsin](../states/wisconsin.md) (13)
+[Alabama](../states/alabama.md) (7), [Arkansas](../states/arkansas.md) (3), [California](../states/california.md) (1), [Colorado](../states/colorado.md) (3), [Florida](../states/florida.md) (8), [Georgia](../states/georgia.md) (3), [Idaho](../states/idaho.md) (1), [Illinois](../states/illinois.md) (3), [Indiana](../states/indiana.md) (8), [Iowa](../states/iowa.md) (1), [Kansas](../states/kansas.md) (2), [Kentucky](../states/kentucky.md) (3), [Louisiana](../states/louisiana.md) (1), [Michigan](../states/michigan.md) (3), [Minnesota](../states/minnesota.md) (2), [Mississippi](../states/mississippi.md) (3), [Missouri](../states/missouri.md) (10), [New Hampshire](../states/new-hampshire.md) (1), [North Carolina](../states/north-carolina.md) (1), [Ohio](../states/ohio.md) (6), [Oklahoma](../states/oklahoma.md) (6), [Oregon](../states/oregon.md) (1), [Pennsylvania](../states/pennsylvania.md) (12), [Tennessee](../states/tennessee.md) (2), [Texas](../states/texas.md) (6), [Virginia](../states/virginia.md) (6), [Washington](../states/washington.md) (1), [West Virginia](../states/west-virginia.md) (2), [Wisconsin](../states/wisconsin.md) (14)
 
 ## Jobs
 
-113 of them.
+111 of them.
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Baptist Health (Jacksonville) | [Radiology Technologist Intern, Diagnostic Radiology, PRN, Baptist Downtown](https://carejobs.now/jobs/baptist-health-jacksonville/radiology-technologist-intern-diagnostic-radiology-prn-baptist-downtown?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Jacksonville, FL |  | Dec 29 |
 | The University of Kansas Health System | [Student Radiology Tech - PRN](https://carejobs.now/jobs/the-university-of-kansas-health-system/student-radiology-tech-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Olathe, KS |  | Dec 29 |
+| CHS (Community Health Systems) | [Radiology Extern PRN](https://carejobs.now/jobs/chs-community-health-systems/radiology-extern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | La Porte, IN |  | Dec 28 |
 | FMOL Health | [Imaging Student](https://carejobs.now/jobs/fmol-health/imaging-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Monroe, LA |  | Dec 28 |
 | Denver Health | [Intern, Radiography Technologist](https://carejobs.now/jobs/denver-health/intern-radiography-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Denver, CO | $22.00/hr | Dec 24 |
 | UW Health | [Professional Student Radiologic Intern](https://carejobs.now/jobs/uw-health/professional-student-radiologic-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Rockford, IL | $17.95/hr | Dec 24 |
+| Advocate Health | [Radiology Extern](https://carejobs.now/jobs/advocate-health/radiology-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Elgin, IL and 1 more | $19.80-$29.70/hr | Dec 23 |
 | BayCare Health System | [CT Technologist Intern](https://carejobs.now/jobs/baycare-health-system/ct-technologist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bartow, FL and 1 more |  | Dec 23 |
 | BayCare Health System | [Imaging Technologist Intern](https://carejobs.now/jobs/baycare-health-system/imaging-technologist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | St. Petersburg, FL and 1 more |  | Dec 23 |
 | CoxHealth | [Radiology Student II - South Diagnostic Radiology - Part Time Evening Shift](https://carejobs.now/jobs/coxhealth/radiology-student-ii-south-diagnostic-radiology-part-time-evening-shift?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Springfield, MO |  | Dec 23 |
@@ -59,12 +62,11 @@ The newest come first.
 | Piedmont Healthcare | [Rad Tech Student, PRN](https://carejobs.now/jobs/piedmont-healthcare/rad-tech-student-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fayetteville, GA and 1 more |  | Dec 17 |
 | UAB Medicine | [Radiology Student Assistant - Echo Hospital - Flexi (888)](https://carejobs.now/jobs/uab-medicine/radiology-student-assistant-echo-hospital-flexi-888?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Birmingham, AL | $15.00-$21.15/hr | Dec 17 |
 | UPMC | [Imaging Services Student Tech](https://carejobs.now/jobs/upmc/imaging-services-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | York, PA and 2 more | $20.38-$31.94/hr | Dec 17 |
-| Ballad Health | [Radiology Technologist Intern](https://carejobs.now/jobs/ballad-health/radiology-technologist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Greeneville, TN and 1 more |  | Dec 16 |
 | Children's of Alabama | [Student Radiology Technologist](https://carejobs.now/jobs/childrens-of-alabama/student-radiology-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Birmingham, AL |  | Dec 16 |
 | LifePoint Health | [Radiology Tech Student, Acute](https://carejobs.now/jobs/lifepoint-health/radiology-tech-student-acute?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lebanon, KY |  | Dec 16 |
 | The Methodist Hospitals | [Radiology Extern III](https://carejobs.now/jobs/the-methodist-hospitals/radiology-extern-iii?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Gary, IN |  | Dec 16 |
-| University of Iowa Health Care | [Radiology PET Student Assistant](https://carejobs.now/jobs/university-of-iowa-health-care/radiology-pet-student-assistant?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Iowa City, IA |  | Dec 16 |
 | University of Iowa Health Care | [Student Transport - Interventional Radiology](https://carejobs.now/jobs/university-of-iowa-health-care/student-transport-interventional-radiology?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Iowa City, IA |  | Dec 16 |
+| Advocate Health | [CT Extern](https://carejobs.now/jobs/advocate-health/ct-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Park Ridge, IL | $20.80-$31.20/hr | Dec 15 |
 | Baptist Health (Jacksonville) | [CT Technologist Internship, Diagnostic Clinical Imaging, Baptist Health (Evergreen)](https://carejobs.now/jobs/baptist-health-jacksonville/ct-technologist-internship-diagnostic-clinical-imaging-baptist-health-evergreen?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Jacksonville, FL |  | Dec 15 |
 | Freeman Health System | [CT Student Technologist / Freeman West / PRN](https://carejobs.now/jobs/freeman-health-system/ct-student-technologist-freeman-west-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Joplin, MO |  | Dec 15 |
 | Orlando Health | [Sonography Intern](https://carejobs.now/jobs/orlando-health/sonography-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Orlando, FL |  | Dec 15 |
@@ -87,7 +89,6 @@ The newest come first.
 | IU Health | [Diagnostic Imaging - Student](https://carejobs.now/jobs/iu-health/diagnostic-imaging-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Indianapolis, IN |  | Dec 8 |
 | Ascension | [CT Technologist Intern](https://carejobs.now/jobs/ascension/ct-technologist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Murfreesboro, TN | $16.89-$19.82/hr | Dec 7 |
 | Inova | [Radiology Extern 1](https://carejobs.now/jobs/inova/radiology-extern-1?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Falls Church, VA |  | Dec 7 |
-| Vanderbilt University Medical Center | [VIP Xray Technologist Student Tech](https://carejobs.now/jobs/vanderbilt-university-medical-center/vip-xray-technologist-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Nashville, TN |  | Dec 7 |
 | Huntsville Hospital Health System | [Imaging Tech Student-Cath Lab-Crestwood Medical Center-FT-1st shift](https://carejobs.now/jobs/hh-health-system/imaging-tech-student-cath-lab-crestwood-medical-center-ft-1st-shift?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Huntsville, AL |  | Dec 5 |
 | CHS (Community Health Systems) | [Radiology Student Tech](https://carejobs.now/jobs/chs-community-health-systems/radiology-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Enterprise, AL |  | Dec 4 |
 | Carilion Clinic | [Imaging Technologist Student (ION/Riverside)- Flex/PRN](https://carejobs.now/jobs/carilion-clinic/imaging-technologist-student-ion-riverside-flex-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Roanoke, VA | $15.00-$21.07/hr | Dec 4 |
@@ -110,7 +111,6 @@ The newest come first.
 | UPMC | [Imaging Services Student Tech- Radiology (Part-Time)](https://carejobs.now/jobs/upmc/imaging-services-student-tech-radiology-part-time?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Washington, PA | $20.80-$31.94/hr | Nov 26 |
 | Beloit Health System | [Student Radiologic Technologist - Radiology](https://carejobs.now/jobs/beloit-health-system/student-radiologic-technologist-radiology?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Beloit, WI | $19.75-$27.65/hr | Nov 25 |
 | The Christ Hospital Health Network | [Cardiac Cath Lab Radiology Technology Student - Main Cardiac Cath Lab - PRN - Days - Cincinnati, OH](https://carejobs.now/jobs/the-christ-hospital-health-network/cardiac-cath-lab-radiology-technology-student-main-cardiac-cath-lab-prn-days-cincinnati-oh?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cincinnati, OH |  | Nov 25 |
-| San Juan Regional Medical Center | [San Juan Health Partners Orthopedics PRN Radiology Intern](https://carejobs.now/jobs/san-juan-regional-medical-center/san-juan-health-partners-orthopedics-prn-radiology-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Farmington, NM |  | Nov 24 |
 | Advocate Health | [Rad Tech Extern Opportunities](https://carejobs.now/jobs/advocate-health/rad-tech-extern-opportunities?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Milwaukee, WI | $19.80-$29.70/hr | Nov 23 |
 | Magnolia Regional Health Center | [Radiology Tech Student](https://carejobs.now/jobs/magnolia-regional-health-center/radiology-tech-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Corinth, MS |  | Nov 23 |
 | Geisinger | [Imaging Technologist Student II](https://carejobs.now/jobs/geisinger/imaging-technologist-student-ii?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Wilkes-Barre, PA |  | Nov 20 |
@@ -119,9 +119,7 @@ The newest come first.
 | Advocate Health | [Sonography Extern](https://carejobs.now/jobs/advocate-health/sonography-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Sheboygan, WI | $21.85-$32.80/hr | Nov 19 |
 | Ascension | [CT Imaging Intern](https://carejobs.now/jobs/ascension/ct-imaging-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Appleton, WI and 1 more | $17.78-$22.96/hr | Nov 19 |
 | Baptist Memorial Health Care | [Technologist-Radiology Student](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-radiology-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Paragould, AR and 5 more |  | Nov 19 |
-| University of Mississippi Medical Center | [Student X-Ray Technician - Main Campus - Part Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/student-x-ray-technician-main-campus-part-time?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Jackson, MS |  | Nov 19 |
 | Inova | [Radiology Extern 2](https://carejobs.now/jobs/inova/radiology-extern-2?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fairfax, VA and 1 more |  | Nov 18 |
-| Madison Health | [Radiology Technician Assistant (Student)](https://carejobs.now/jobs/madison-health/radiology-technician-assistant-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | London, OH |  | Nov 18 |
 | WVU Medicine | [Student Rad Tech Extern (Reynold's Memorial Hospital)](https://carejobs.now/jobs/wvu-medicine/student-rad-tech-extern-reynold-s-memorial-hospital?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Glen Dale, WV |  | Nov 18 |
 | Mayo Clinic | [Radiology Aide - MCSHS Students Only](https://carejobs.now/jobs/mayo-clinic/radiology-aide-mcshs-students-only?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Rochester, MN | $20-$22.71/hr | Nov 17 |
 | Singing River Health System | [CT Tech Intern](https://carejobs.now/jobs/singing-river-health-system/ct-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Gulfport, MS |  | Nov 17 |

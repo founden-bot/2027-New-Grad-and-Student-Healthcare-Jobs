@@ -1,23 +1,23 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Pennsylvania (2027)"
-description: "50 open new graduate and student jobs outside nursing in Pennsylvania, at UPMC, Allegheny Health Network, Geisinger and others, with the pay each posting states. Updated every day."
+description: "52 open new graduate and student jobs outside nursing in Pennsylvania, at UPMC, Allegheny Health Network, Geisinger and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Pennsylvania (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Pittsburgh](../cities/pittsburgh-pa.md) (13), [Media](../cities/media-pa.md) (8)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Pharmacy](#pharmacy) (14), [Imaging](#imaging) (12), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [EMT and paramedic](#emt-and-paramedic) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Mental health and social work](#mental-health-and-social-work) (1), [Pharmacy](#pharmacy) (15), [Imaging](#imaging) (12), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [EMT and paramedic](#emt-and-paramedic) (1)
 
 ## Therapy and rehabilitation
 
-**22 open in Pennsylvania. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**22 open in Pennsylvania. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -44,14 +44,23 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Pharma
 | UPMC | [Respiratory Care Intern - UPMC Presbyterian](https://carejobs.now/jobs/upmc/respiratory-care-intern-upmc-presbyterian?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA | $20.55/hr | Oct 7 |
 | UPMC | [Respiratory Care Intern - UPMC Shadyside](https://carejobs.now/jobs/upmc/respiratory-care-intern-upmc-shadyside?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA | $20.55/hr | Oct 7 |
 
-## Pharmacy
+## Mental health and social work
 
-**14 open in Pennsylvania. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Pennsylvania. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| ABA Support Services | [Internship/Practicum/field Experience - Behavioral health tech](https://carejobs.now/jobs/aba-support-services/internship-practicum-field-experience-behavioral-health-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bethlehem, PA |  | Oct 20 |
+
+## Pharmacy
+
+**15 open in Pennsylvania. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+
+| Employer | Job | For | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|---|
+| UPMC | [Pharmacy Intern, Chartwell Infusion Pharmacy](https://carejobs.now/jobs/upmc/pharmacy-intern-chartwell-infusion-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Oakdale, PA | $20.80-$31.94/hr | Dec 29 |
+| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Carbondale, PA and 325 more | $23.10-$42/hr | Dec 29 |
 | UPMC | [Pharmacy Intern, Oakland Retail Pharmacies](https://carejobs.now/jobs/upmc/pharmacy-intern-oakland-retail-pharmacies?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA | $20.80-$31.94/hr | Dec 28 |
-| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Carbondale, PA and 324 more | $23.10-$42/hr | Dec 28 |
 | Giant Eagle | [Pharmacy Intern](https://carejobs.now/jobs/giant-eagle/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA and 44 more |  | Dec 28 |
 | Giant Eagle | [Pharmacy Intern - Bridgeville Giant Eagle](https://carejobs.now/jobs/giant-eagle/pharmacy-intern-bridgeville-giant-eagle?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bridgeville, PA |  | Dec 28 |
 | Jefferson Health | [Pharmacy Intern](https://carejobs.now/jobs/jefferson-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Allentown, PA |  | Dec 28 |
@@ -67,7 +76,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Pharma
 
 ## Imaging
 
-**12 open in Pennsylvania. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**12 open in Pennsylvania. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -86,7 +95,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Pharma
 
 ## Optometry, nutrition and other fields
 
-**1 open in Pennsylvania. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Pennsylvania. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -94,7 +103,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Pharma
 
 ## EMT and paramedic
 
-**1 open in Pennsylvania. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Pennsylvania. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

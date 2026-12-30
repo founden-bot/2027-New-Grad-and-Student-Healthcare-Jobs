@@ -1,13 +1,13 @@
 ---
 title: "Optometrist Jobs (2027)"
-description: "18 open jobs whose title says optometrist, with the place and the pay each posting states. Updated every day."
+description: "17 open jobs whose title says optometrist, with the place and the pay each posting states. Updated every day."
 ---
 
 # Optometrist Jobs (2027)
 
-**18 open jobs on this list whose title names this work, in 7 states. Updated Dec 29, 2026.**
+**17 open jobs on this list whose title names this work, in 7 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Optometrist jobs, all of them with filters](https://carejobs.now/occupations/optometrist?utm_source=github&utm_medium=new-grad-allied-jobs-list) · [All new graduate and student jobs outside nursing](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -18,7 +18,6 @@ description: "18 open jobs whose title says optometrist, with the place and the 
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -Hastings, Nebraska](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-hastings-nebraska?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Hastings, NE |  | Oct 29 |
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -Lake Geneva, Wisconsin](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-lake-geneva-wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Lake Geneva, WI |  | Oct 29 |
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -New Berlin, Wisconsin](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-new-berlin-wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | New Berlin, WI |  | Oct 29 |
-| Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -North Olmsted, OH](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-north-olmsted-oh?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | North Olmsted, OH | $150,000/yr | Oct 29 |
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -North Platte, Nebraska](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-north-platte-nebraska?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | North Platte, NE |  | Oct 29 |
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -Omaha, Nebraska](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-omaha-nebraska?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Omaha, NE |  | Oct 29 |
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -Ontario, Ohio](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-ontario-ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Ontario, OH |  | Oct 29 |

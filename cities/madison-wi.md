@@ -5,9 +5,9 @@ description: "10 open new graduate and student jobs outside nursing in Madison, 
 
 # New Grad and Student Healthcare Jobs in Madison, WI (2027)
 
-**10 open new graduate and student jobs outside nursing in Madison, WI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Wisconsin: [open them with filters](https://carejobs.now/new-grad-healthcare-jobs/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**10 open new graduate and student jobs outside nursing in Madison, WI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Wisconsin: [open them with filters](https://carejobs.now/new-grad-healthcare-jobs/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Wisconsin](../states/wisconsin.md) · [All new graduate and student jobs outside nursing](../README.md)
 

@@ -1,23 +1,23 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Wisconsin (2027)"
-description: "48 open new graduate and student jobs outside nursing in Wisconsin, at Aspirus Health, Advocate Health, Eye-to-Eye and others, with the pay each posting states. Updated every day."
+description: "49 open new graduate and student jobs outside nursing in Wisconsin, at Aspirus Health, Advocate Health, Eye-to-Eye and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Wisconsin (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Madison](../cities/madison-wi.md) (10), [Milwaukee](../cities/milwaukee-wi.md) (5), [Wausau](../cities/wausau-wi.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental health and social work](#mental-health-and-social-work) (1), [Pharmacy](#pharmacy) (11), [Imaging](#imaging) (13), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (7), [Surgical technology](#surgical-technology) (4)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental health and social work](#mental-health-and-social-work) (1), [Pharmacy](#pharmacy) (11), [Imaging](#imaging) (14), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (7), [Surgical technology](#surgical-technology) (4)
 
 ## Therapy and rehabilitation
 
-**12 open in Wisconsin. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**12 open in Wisconsin. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental
 
 ## Mental health and social work
 
-**1 open in Wisconsin. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Wisconsin. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -44,11 +44,11 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental
 
 ## Pharmacy
 
-**11 open in Wisconsin. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**11 open in Wisconsin. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Mequon, WI and 607 more |  | Dec 28 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Mequon, WI and 606 more |  | Dec 29 |
 | Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | La Crosse, WI and 93 more | $33.50-$82.30/hr | Dec 22 |
 | Aspirus Health | [Pharmacist Student - Intern - Inpatient Pharmacy](https://carejobs.now/jobs/aspirus/pharmacist-student-intern-inpatient-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Portage, WI and 2 more |  | Dec 21 |
 | Froedtert South | [Intern- Pharmacy](https://carejobs.now/jobs/froedtert-south/intern-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pleasant Prairie, WI |  | Dec 16 |
@@ -62,10 +62,11 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental
 
 ## Imaging
 
-**13 open in Wisconsin. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**14 open in Wisconsin. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Advocate Health | [Radiology Extern](https://carejobs.now/jobs/advocate-health/radiology-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Burlington, WI and 1 more | $19.80-$29.70/hr | Dec 23 |
 | Aspirus Health | [Intern - Radiology Administration](https://carejobs.now/jobs/aspirus/intern-radiology-administration?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Wausau, WI |  | Dec 22 |
 | SSM Health | [Magnetic Resonance Imaging MRI Technologist Student Intern](https://carejobs.now/jobs/ssm-health/magnetic-resonance-imaging-mri-technologist-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Madison, WI and 1 more |  | Dec 22 |
 | Aspirus Health | [Imaging Intern - CT Scan](https://carejobs.now/jobs/aspirus/imaging-intern-ct-scan?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Wausau, WI |  | Dec 21 |
@@ -82,7 +83,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental
 
 ## Optometry, nutrition and other fields
 
-**7 open in Wisconsin. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**7 open in Wisconsin. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -96,12 +97,12 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental
 
 ## Surgical technology
 
-**4 open in Wisconsin. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Wisconsin. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Aspirus Health | [Surgical Tech Intern](https://carejobs.now/jobs/aspirus/surgical-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Wausau, WI and 8 more | $16.00/hr | Dec 29 |
 | Advocate Health | [Surgical Tech Intern](https://carejobs.now/jobs/advocate-health/surgical-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Burlington, WI and 1 more | $18.85-$28.30/hr | Dec 18 |
-| Aspirus Health | [Surgical Tech Intern](https://carejobs.now/jobs/aspirus/surgical-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Wausau, WI and 7 more | $16.00/hr | Dec 18 |
 | ThedaCare | [Surgical Technologist - Experienced & New Grads To Apply](https://carejobs.now/jobs/thedacare/surgical-technologist-experienced-new-grads-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Neenah, WI |  | Dec 4 |
 | Mayo Clinic | [Summer Surgical Tech Intern](https://carejobs.now/jobs/mayo-clinic/summer-surgical-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Eau Claire, WI and 2 more |  | Nov 19 |
 

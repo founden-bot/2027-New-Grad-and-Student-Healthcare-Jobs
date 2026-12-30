@@ -7,18 +7,19 @@ description: "28 open new graduate and student jobs outside nursing in North Car
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (8), [Imaging](#imaging) (1), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Medical assisting](#medical-assisting) (3), [Laboratory](#laboratory) (2)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (8), [Imaging](#imaging) (1), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Medical assisting](#medical-assisting) (3), [Laboratory](#laboratory) (1)
 
 ## Therapy and rehabilitation
 
-**11 open in North Carolina. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**12 open in North Carolina. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Cole Health | [Speech Language Pathologist (CCC or CF-SLP)](https://carejobs.now/jobs/cole-health/speech-language-pathologist-ccc-or-cf-slp?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Fayetteville, NC | $65,000-$85,000/yr | Dec 29 |
 | Evolve Therapy Services | [Occupational Therapist (New Grad Mentorship in Durham)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grad-mentorship-in-durham?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Oxford, NC |  | Dec 23 |
 | Aegis Therapies | [Speech Language Pathologist / SLP-CCC or CFY](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-ccc-or-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Hendersonville, NC |  | Dec 18 |
 | Sentara Health | [Respiratory Therapist Student Extern](https://carejobs.now/jobs/sentara-health/respiratory-therapist-student-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Elizabeth City, NC | $17/hr | Dec 15 |
@@ -33,7 +34,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Mental health and social work
 
-**2 open in North Carolina. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in North Carolina. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -42,13 +43,13 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Pharmacy
 
-**8 open in North Carolina. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in North Carolina. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Newland, NC and 678 more |  | Dec 28 |
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Jacksonville, NC and 1695 more |  | Dec 28 |
-| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cary, NC and 324 more | $23.10-$42/hr | Dec 28 |
+| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Hampstead, NC and 679 more |  | Dec 29 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Asheville, NC and 1693 more |  | Dec 29 |
+| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cary, NC and 325 more | $23.10-$42/hr | Dec 29 |
 | Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Salisbury, NC and 93 more | $33.50-$82.30/hr | Dec 22 |
 | Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Raleigh, NC and 21 more | $18-$31/hr | Dec 19 |
 | WakeMed | [Pharmacy Intern](https://carejobs.now/jobs/wakemed/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Raleigh, NC |  | Dec 16 |
@@ -57,7 +58,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Imaging
 
-**1 open in North Carolina. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in North Carolina. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -65,7 +66,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Optometry, nutrition and other fields
 
-**1 open in North Carolina. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in North Carolina. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -73,7 +74,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Medical assisting
 
-**3 open in North Carolina. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in North Carolina. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -83,10 +84,9 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Laboratory
 
-**2 open in North Carolina. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in North Carolina. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| ECU Health | [Medical Laboratory Technician (MLT) Student Extern - PRN](https://carejobs.now/jobs/ecu-health/medical-laboratory-technician-mlt-student-extern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Kenansville, NC | $18.00-$23.31/hr | Dec 21 |
 | Iredell Memorial Hospital | [Med Lab Tech (MLT) Student, PRN](https://carejobs.now/jobs/iredell-memorial-hospital/med-lab-tech-mlt-student-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Statesville, NC |  | Oct 19 |
 

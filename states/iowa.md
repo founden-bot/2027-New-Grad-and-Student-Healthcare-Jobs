@@ -1,21 +1,21 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Iowa (2027)"
-description: "17 open new graduate and student jobs outside nursing in Iowa, at University of Iowa Health Care, Trinity Health, Hy-Vee and others, with the pay each posting states. Updated every day."
+description: "16 open new graduate and student jobs outside nursing in Iowa, at Trinity Health, University of Iowa Health Care, Hy-Vee and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Iowa (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental health and social work](#mental-health-and-social-work) (3), [Pharmacy](#pharmacy) (8), [Imaging](#imaging) (2), [Surgical technology](#surgical-technology) (2)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental health and social work](#mental-health-and-social-work) (3), [Pharmacy](#pharmacy) (8), [Imaging](#imaging) (1), [Surgical technology](#surgical-technology) (2)
 
 ## Therapy and rehabilitation
 
-**2 open in Iowa. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Mental health and social work
 
-**3 open in Iowa. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Pharmacy
 
-**8 open in Iowa. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -49,16 +49,15 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Imaging
 
-**2 open in Iowa. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| University of Iowa Health Care | [Radiology PET Student Assistant](https://carejobs.now/jobs/university-of-iowa-health-care/radiology-pet-student-assistant?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Iowa City, IA |  | Dec 16 |
 | University of Iowa Health Care | [Student Transport - Interventional Radiology](https://carejobs.now/jobs/university-of-iowa-health-care/student-transport-interventional-radiology?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Iowa City, IA |  | Dec 16 |
 
 ## Surgical technology
 
-**2 open in Iowa. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

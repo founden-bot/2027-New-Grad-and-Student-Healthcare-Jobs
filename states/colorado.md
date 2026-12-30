@@ -7,7 +7,7 @@ description: "29 open new graduate and student jobs outside nursing in Colorado,
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (16), [Mental
 
 ## Therapy and rehabilitation
 
-**16 open in Colorado. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**16 open in Colorado. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (16), [Mental
 
 ## Mental health and social work
 
-**5 open in Colorado. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**5 open in Colorado. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -52,18 +52,18 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (16), [Mental
 
 ## Pharmacy
 
-**4 open in Colorado. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Colorado. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Intermountain Health | [Hospital Inpatient Pharmacy Intern](https://carejobs.now/jobs/intermountain-health/hospital-inpatient-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Denver, CO | $25.19/hr | Dec 29 |
 | Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lone Tree, CO and 24 more |  | Dec 22 |
-| Intermountain Health | [Hospital Inpatient Pharmacy Intern](https://carejobs.now/jobs/intermountain-health/hospital-inpatient-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Denver, CO | $25.19/hr | Dec 22 |
 | Intermountain Health | [Hospital Pharmacy Intern 2](https://carejobs.now/jobs/intermountain-health/hospital-pharmacy-intern-2?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Wheat Ridge, CO | $25.19/hr | Dec 21 |
 | Albertsons Companies | [Pharmacy Graduate Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Grand Junction, CO and 18 more |  | Dec 8 |
 
 ## Imaging
 
-**3 open in Colorado. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Colorado. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -73,7 +73,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (16), [Mental
 
 ## Dental
 
-**1 open in Colorado. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Colorado. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

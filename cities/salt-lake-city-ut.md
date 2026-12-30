@@ -5,9 +5,9 @@ description: "9 open new graduate and student jobs outside nursing in Salt Lake 
 
 # New Grad and Student Healthcare Jobs in Salt Lake City, UT (2027)
 
-**9 open new graduate and student jobs outside nursing in Salt Lake City, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Utah: [open them with filters](https://carejobs.now/healthcare-internships/utah?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open new graduate and student jobs outside nursing in Salt Lake City, UT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Utah: [open them with filters](https://carejobs.now/healthcare-internships/utah?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Utah](../states/utah.md) · [All new graduate and student jobs outside nursing](../README.md)
 

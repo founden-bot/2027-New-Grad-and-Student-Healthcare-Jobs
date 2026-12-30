@@ -5,9 +5,9 @@ description: "39 open jobs whose title says physical therapist (PT), with the pl
 
 # Physical Therapist (PT) Jobs (2027)
 
-**39 open jobs on this list whose title names this work, in 22 states. Updated Dec 29, 2026.**
+**39 open jobs on this list whose title names this work, in 21 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Physical therapist (PT) jobs, all of them with filters](https://carejobs.now/occupations/physical-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list) · [All new graduate and student jobs outside nursing](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -43,12 +43,12 @@ description: "39 open jobs whose title says physical therapist (PT), with the pl
 | UPMC | [Physical Therapist - New Grads are Encouraged to Apply!](https://carejobs.now/jobs/upmc/physical-therapist-new-grads-are-encouraged-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | York, PA | $38.60-$59.81/hr | Nov 23 |
 | Child & Family Development | [Early Career Pediatric Physical Therapist / No Nights, Weekends Or Holidays](https://carejobs.now/jobs/child-and-family-development/early-career-pediatric-physical-therapist-no-nights-weekends-or-holidays?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Charlotte, NC |  | Nov 20 |
 | FOX Rehabilitation | [Physical Therapist (New Grad Mentor Program) - Charleston, SC](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-new-grad-mentor-program-charleston-sc?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Charleston, SC | $70,000-$103,000/yr | Nov 17 |
+| FOX Rehabilitation | [Physical Therapist (New Grad Mentor Program) - Greater Boca Raton, FL](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-new-grad-mentor-program-greater-boca-raton-fl?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Boca Raton, FL | $80,000-$107,000/yr | Nov 17 |
 | FOX Rehabilitation | [Physical Therapist (New Grad Mentor Program) - Greater Inver Grove Heights, MN](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-new-grad-mentor-program-greater-inver-grove-heights-mn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | MN | $60,000-$105,000/yr | Nov 17 |
 | FOX Rehabilitation | [Physical Therapist (New Grad Mentor Program) - North Augusta, SC](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-new-grad-mentor-program-north-augusta-sc?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | North Augusta, SC | $70,000-$103,000/yr | Nov 17 |
 | Sterling Healthcare and Rehabilitation Center | [Physical Therapist New Grads Welcome](https://carejobs.now/jobs/sterling-healthcare-and-rehabilitation-center/physical-therapist-new-grads-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Media, PA |  | Nov 11 |
 | AID Performance Physical Therapy | [Physical Therapist – Sports/Ortho / New Grads Welcome / Mentorship](https://carejobs.now/jobs/aid-performance-physical-therapy/physical-therapist-sports-ortho-new-grads-welcome-mentorship?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Ashburn, VA | $76,000-$100,000/yr | Oct 29 |
 | Almond View Care Center | [Physical Therapist. Sign on BONUS! New Grads Welcome! (Full Time, Part Time, PRN)](https://carejobs.now/jobs/almond-view-care-center/physical-therapist-sign-on-bonus-new-grads-welcome-full-time-part-time-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Williams, CA |  | Oct 29 |
-| Deaconess Health System | [Physical Therapist - PRN / New Grads Welcome!](https://carejobs.now/jobs/deaconess-health-system/physical-therapist-prn-new-grads-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Red Bud, IL | $37.24-$55.86/hr | Oct 29 |
 | Evolve Therapy Services | [Physical Therapist (New Grads Encouraged to Apply)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-new-grads-encouraged-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Valley City, OH and 1 more |  | Oct 29 |
 | Nationwide Healthcare Services | [Physical Therapist New Grads Welcome](https://carejobs.now/jobs/nationwide-healthcare-services/physical-therapist-new-grads-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Media, PA |  | Oct 29 |
 | Beth Israel Lahey Health | [40 hpw Physical Therapist, Outpatient - New Grad Welcome to Apply!](https://carejobs.now/jobs/beth-israel-lahey-health/40-hpw-physical-therapist-outpatient-new-grad-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Plymouth, MA | $41.94-$64.92/hr | Oct 7 |

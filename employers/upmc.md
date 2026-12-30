@@ -5,14 +5,15 @@ description: "Open new graduate and student jobs outside nursing at UPMC, with t
 
 # UPMC: new graduate and student jobs outside nursing (2027)
 
-**23 open new graduate and student jobs outside nursing at UPMC on this list. Updated Dec 29, 2026.** [UPMC on CareJobs.Now](https://carejobs.now/employers/upmc?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
+**24 open new graduate and student jobs outside nursing at UPMC on this list. Updated Dec 30, 2026.** [UPMC on CareJobs.Now](https://carejobs.now/employers/upmc?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md)
 
 | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Pharmacy Intern, Chartwell Infusion Pharmacy](https://carejobs.now/jobs/upmc/pharmacy-intern-chartwell-infusion-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Oakdale, PA | $20.80-$31.94/hr | Dec 29 |
 | [Pharmacy Intern, Oakland Retail Pharmacies](https://carejobs.now/jobs/upmc/pharmacy-intern-oakland-retail-pharmacies?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA | $20.80-$31.94/hr | Dec 28 |
 | [Imaging Services Student Tech / MRI / Casual](https://carejobs.now/jobs/upmc/imaging-services-student-tech-mri-casual?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Williamsport, PA | $20.38-$30.61/hr | Dec 23 |
 | [Imaging Services Student Tech - CT / Casual](https://carejobs.now/jobs/upmc/imaging-services-student-tech-ct-casual?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Williamsport, PA | $20.38-$30.61/hr | Dec 18 |

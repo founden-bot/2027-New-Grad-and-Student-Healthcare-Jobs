@@ -7,17 +7,17 @@ description: "20 open new graduate and student jobs outside nursing in Alabama, 
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Birmingham](../cities/birmingham-al.md) (5), [Huntsville](../cities/huntsville-al.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmacy](#pharmacy) (4), [Imaging](#imaging) (7), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Caregiving](#caregiving) (1), [Medical assisting](#medical-assisting) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmacy](#pharmacy) (4), [Imaging](#imaging) (7), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Medical assisting](#medical-assisting) (1), [Caregiving](#caregiving) (1)
 
 ## Therapy and rehabilitation
 
-**6 open in Alabama. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Pharmacy
 
-**4 open in Alabama. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Imaging
 
-**7 open in Alabama. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**7 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -55,25 +55,25 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Optometry, nutrition and other fields
 
-**1 open in Alabama. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Southeast Health | [Patient Care Student Intern II - Cardiology/Telemetry](https://carejobs.now/jobs/southeast-health/patient-care-student-intern-ii-cardiology-telemetry?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | AL |  | Dec 17 |
 
-## Caregiving
-
-**1 open in Alabama. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
-
-| Employer | Job | For | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|---|
-| Huntsville Hospital Health System | [Patient Care Aide HS Student, Marshall Medical Centers North, Acute Care, PRN, Shift varies](https://carejobs.now/jobs/hh-health-system/patient-care-aide-hs-student-marshall-medical-centers-north-acute-care-prn-shift-varies?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Guntersville, AL |  | Dec 15 |
-
 ## Medical assisting
 
-**1 open in Alabama. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Christ Health Center | [Medical Assistant – Urban Medicine Fellowship Gap Intern](https://carejobs.now/jobs/christ-health-center/medical-assistant-urban-medicine-fellowship-gap-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Birmingham, AL |  | Dec 10 |
+
+## Caregiving
+
+**1 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+
+| Employer | Job | For | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|---|
+| Huntsville Hospital Health System | [Patient Care Aide HS Student, Marshall Medical Centers North, Acute Care, PRN, Shift varies](https://carejobs.now/jobs/hh-health-system/patient-care-aide-hs-student-marshall-medical-centers-north-acute-care-prn-shift-varies?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Guntersville, AL |  | Dec 15 |
 

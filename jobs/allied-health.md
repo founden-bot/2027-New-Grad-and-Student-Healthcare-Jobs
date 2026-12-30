@@ -1,46 +1,41 @@
 ---
 title: "Optometry, Nutrition and Other Fields Jobs for New Graduates and Students (2027)"
-description: "55 open jobs for new graduates and students: optometry, nutrition and other fields, by state, with the pay each posting states. Updated every day."
+description: "48 open jobs for new graduates and students: optometry, nutrition and other fields, by state, with the pay each posting states. Updated every day."
 ---
 
 # Optometry, Nutrition and Other Fields Jobs for New Graduates and Students (2027)
 
-**55 open in 27 states. Updated Dec 29, 2026.** [All of them, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**48 open in 25 states. Updated Dec 30, 2026.** [All of them, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
 ## By state
 
-[Alabama](../states/alabama.md) (1), [Arizona](../states/arizona.md) (1), [California](../states/california.md) (2), [Delaware](../states/delaware.md) (1), [Florida](../states/florida.md) (4), [Georgia](../states/georgia.md) (2), [Illinois](../states/illinois.md) (1), [Indiana](../states/indiana.md) (2), [Kentucky](../states/kentucky.md) (2), [Massachusetts](../states/massachusetts.md) (1), [Michigan](../states/michigan.md) (1), [Minnesota](../states/minnesota.md) (2), [Mississippi](../states/mississippi.md) (2), [Nebraska](../states/nebraska.md) (4), [New Jersey](../states/new-jersey.md) (1), [New Mexico](../states/new-mexico.md) (1), [New York](../states/new-york.md) (1), [North Carolina](../states/north-carolina.md) (1), [North Dakota](../states/north-dakota.md) (1), [Ohio](../states/ohio.md) (5), [Pennsylvania](../states/pennsylvania.md) (1), [South Dakota](../states/south-dakota.md) (2), [Tennessee](../states/tennessee.md) (1), [Texas](../states/texas.md) (5), [Virginia](../states/virginia.md) (1), [Washington](../states/washington.md) (2), [Wisconsin](../states/wisconsin.md) (7)
+[Alabama](../states/alabama.md) (1), [Arizona](../states/arizona.md) (1), [California](../states/california.md) (1), [Delaware](../states/delaware.md) (1), [Florida](../states/florida.md) (4), [Georgia](../states/georgia.md) (2), [Illinois](../states/illinois.md) (1), [Indiana](../states/indiana.md) (2), [Kentucky](../states/kentucky.md) (2), [Massachusetts](../states/massachusetts.md) (1), [Michigan](../states/michigan.md) (1), [Minnesota](../states/minnesota.md) (2), [Mississippi](../states/mississippi.md) (1), [Nebraska](../states/nebraska.md) (4), [New Jersey](../states/new-jersey.md) (1), [New York](../states/new-york.md) (1), [North Carolina](../states/north-carolina.md) (1), [North Dakota](../states/north-dakota.md) (1), [Ohio](../states/ohio.md) (4), [Pennsylvania](../states/pennsylvania.md) (1), [South Dakota](../states/south-dakota.md) (2), [Texas](../states/texas.md) (3), [Virginia](../states/virginia.md) (1), [Washington](../states/washington.md) (2), [Wisconsin](../states/wisconsin.md) (7)
 
 ## Jobs
 
-54 of them.
+47 of them.
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Memorial Healthcare System (South Florida) | [Monitor Tech Extern - Oncology - PT - Flex - MHW](https://carejobs.now/jobs/memorial-healthcare-system/monitor-tech-extern-oncology-pt-flex-mhw?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pembroke Pines, FL |  | Dec 29 |
 | Cook Children's | [Clinical Research Intern](https://carejobs.now/jobs/cook-childrens/clinical-research-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fort Worth, TX |  | Dec 28 |
 | Fresenius Medical Care | [Student Dietitian Clinical Placement - Millsboro, DE](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-millsboro-de?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Millsboro, DE |  | Dec 23 |
 | Fresenius Medical Care | [student dietitian clinical placement - Phoenix, AZ](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-phoenix-az?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Phoenix, AZ |  | Dec 23 |
 | Parkview Health | [Infection Prevention Summer Non-Clinical Intern](https://carejobs.now/jobs/parkview-health/infection-prevention-summer-non-clinical-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fort Wayne, IN |  | Dec 23 |
 | Rady Children's Health | [Polysomnographic Technologist, New Grad (Evening)](https://carejobs.now/jobs/rady-childrens-health/polysomnographic-technologist-new-grad-evening?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Mission Viejo, CA | $30.94-$51.05/hr | Dec 23 |
-| Fresenius Medical Care | [Student Dietitian Clinical Placement - Moreno Valley, CA](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-moreno-valley-ca?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Moreno Valley, CA |  | Dec 22 |
-| Fresenius Medical Care | [Student Dietician Clinical Placement - Dallas, TX](https://carejobs.now/jobs/fresenius-medical-care/student-dietician-clinical-placement-dallas-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dallas, TX |  | Dec 21 |
 | Fresenius Medical Care | [Student Dietitian Clinical Placement - Newark, NJ](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-newark-nj?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Newark, NJ |  | Dec 21 |
 | Parkview Health | [Dietician Summer Clinical Intern](https://carejobs.now/jobs/parkview-health/dietician-summer-clinical-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Wabash, IN |  | Dec 21 |
 | Fresenius Medical Care | [Student Dietitian Clinical Placement - Wynnewood, PA](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-wynnewood-pa?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Wynnewood, PA |  | Dec 18 |
 | UMC Health System | [Spiritual Care Chaplain Intern](https://carejobs.now/jobs/umc-health-system/spiritual-care-chaplain-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | TX |  | Dec 18 |
-| Fresenius Medical Care | [Student Dietitian Clinical Placement - Clinton, MS](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-clinton-ms?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Clinton, MS |  | Dec 17 |
-| Fresenius Medical Care | [Student Dietitian Clinical Placement - Houston, TX](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-houston-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Houston, TX |  | Dec 17 |
 | Southeast Health | [Patient Care Student Intern II - Cardiology/Telemetry](https://carejobs.now/jobs/southeast-health/patient-care-student-intern-ii-cardiology-telemetry?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | AL |  | Dec 17 |
 | Beth Israel Lahey Health | [Clinical Research Student - Fried](https://carejobs.now/jobs/beth-israel-lahey-health/clinical-research-student-fried?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Boston, MA | $15.00-$24.04/hr | Dec 15 |
 | Corewell Health | [Polysomnographic Technologist Student](https://carejobs.now/jobs/corewell-health/polysomnographic-technologist-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Macomb Township, MI |  | Dec 15 |
-| Fresenius Medical Care | [Student Dietitian Clinical Placement - Cordova, TN](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-cordova-tn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cordova, TN |  | Dec 15 |
-| Fresenius Medical Care | [Student dietician clinical placement - Albuquerque, NM](https://carejobs.now/jobs/fresenius-medical-care/student-dietician-clinical-placement-albuquerque-nm?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Albuquerque, NM |  | Dec 15 |
 | ThedaCare | [Clinical Dietitian - Inpatient - New Grads Welcome to Apply!](https://carejobs.now/jobs/thedacare/clinical-dietitian-inpatient-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Appleton, WI |  | Dec 15 |
 | Emory Healthcare | [Clinical Dietitian II/ Intern Program](https://carejobs.now/jobs/emory-healthcare/clinical-dietitian-ii-intern-program?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Atlanta, GA | $37.44/hr | Dec 12 |
 | Sentara Health | [Polysomnographic Tech Intern](https://carejobs.now/jobs/sentara-health/polysomnographic-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Williamsburg, VA | $20/hr | Dec 12 |
@@ -48,7 +43,6 @@ The newest come first.
 | Fresenius Medical Care | [Student Dietitian Clinical Placement - Starkville, MS](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-starkville-ms?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Starkville, MS |  | Dec 9 |
 | Children's Healthcare of Atlanta | [Chaplain Intern](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/chaplain-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Brookhaven, GA |  | Dec 7 |
 | Cincinnati Children's Hospital Medical Center | [Monitor Tech - Student, TCC Stepdown ICU](https://carejobs.now/jobs/cincinnati-childrens/monitor-tech-student-tcc-stepdown-icu?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cincinnati, OH |  | Dec 7 |
-| Memorial Healthcare System (South Florida) | [Monitor Technician Extern- Medical/Surgical Telemetry- FT Days - MHW](https://carejobs.now/jobs/memorial-healthcare-system/monitor-technician-extern-medical-surgical-telemetry-ft-days-mhw?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pembroke Pines, FL |  | Dec 2 |
 | The Emily Program | [Registered Dietitian- New Graduates Eligible](https://carejobs.now/jobs/the-emily-program/registered-dietitian-new-graduates-eligible?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Aurora, OH |  | Dec 1 |
 | Baptist Health Care (Pensacola) | [Pastoral Services - Chaplain Intern](https://carejobs.now/jobs/baptist-health-care-pensacola/pastoral-services-chaplain-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pensacola, FL |  | Nov 30 |
 | Prime Healthcare | [Polysomnographic Intern Per Diem](https://carejobs.now/jobs/prime-healthcare/polysomnographic-intern-per-diem?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Kankakee, IL |  | Nov 26 |
@@ -60,7 +54,6 @@ The newest come first.
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -Hastings, Nebraska](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-hastings-nebraska?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Hastings, NE |  | Oct 29 |
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -Lake Geneva, Wisconsin](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-lake-geneva-wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Lake Geneva, WI |  | Oct 29 |
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -New Berlin, Wisconsin](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-new-berlin-wisconsin?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | New Berlin, WI |  | Oct 29 |
-| Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -North Olmsted, OH](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-north-olmsted-oh?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | North Olmsted, OH | $150,000/yr | Oct 29 |
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -North Platte, Nebraska](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-north-platte-nebraska?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | North Platte, NE |  | Oct 29 |
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -Omaha, Nebraska](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-omaha-nebraska?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Omaha, NE |  | Oct 29 |
 | Eye-to-Eye | [Optometrist -Full Time -New grad incentive + Relocation Allowance! -Ontario, Ohio](https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-ontario-ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Ontario, OH |  | Oct 29 |

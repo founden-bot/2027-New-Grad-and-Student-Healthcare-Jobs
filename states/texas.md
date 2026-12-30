@@ -1,26 +1,27 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Texas (2027)"
-description: "89 open new graduate and student jobs outside nursing in Texas, at OOS Management (LBAPS), Universal Health Services, Action Behavior Centers and others, with the pay each posting states. Updated every day."
+description: "46 open new graduate and student jobs outside nursing in Texas, at OOS Management (LBAPS), Universal Health Services, Action Behavior Centers and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Texas (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Katy](../cities/katy-tx.md) (36), [Austin](../cities/austin-tx.md) (10), [Houston](../cities/houston-tx.md) (7), [Amarillo](../cities/amarillo-tx.md) (5)
+By city: [Austin](../cities/austin-tx.md) (10), [Houston](../cities/houston-tx.md) (6), [Amarillo](../cities/amarillo-tx.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (8), [Mental health and social work](#mental-health-and-social-work) (59), [Pharmacy](#pharmacy) (9), [Imaging](#imaging) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (5), [Surgical technology](#surgical-technology) (2)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Mental health and social work](#mental-health-and-social-work) (17), [Pharmacy](#pharmacy) (9), [Imaging](#imaging) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (3), [Surgical technology](#surgical-technology) (2)
 
 ## Therapy and rehabilitation
 
-**8 open in Texas. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| MedCare Pediatric Group | [Speech-Language Pathologist Clinical Fellow – Pediatric Home Health](https://carejobs.now/jobs/medcare-pediatric/speech-language-pathologist-clinical-fellow-pediatric-home-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | East Houston, Texas and 1 more |  | Dec 29 |
 | Care Options for Kids | [Speech Language Pathologist - Clinical Fellow (CF)](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-clinical-fellow-cf?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Temple, TX and 13 more |  | Dec 17 |
 | Parkland Health | [Respiratory Care Extern](https://carejobs.now/jobs/parkland-health/respiratory-care-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | TX |  | Dec 11 |
 | KidsCare Home Health | [Bilingual Speech Language Pathologist - Clinical Fellow](https://carejobs.now/jobs/kidscare-home-health/bilingual-speech-language-pathologist-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Houston, TX and 2 more |  | Dec 5 |
@@ -32,7 +33,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (8), [Mental 
 
 ## Mental health and social work
 
-**59 open in Texas. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**17 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -43,7 +44,6 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (8), [Mental 
 | Action Behavior Centers | [Student Analyst Graduate Level RBT - Houston, TX](https://carejobs.now/jobs/action-behavior-centers/student-analyst-graduate-level-rbt-houston-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Houston, TX |  | Dec 11 |
 | Universal Health Services | [Intern - Social Work (MSW)](https://carejobs.now/jobs/universal-health-services/intern-social-work-msw?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Arlington, TX and 1 more |  | Dec 10 |
 | Action Behavior Centers | [Student Analyst Graduate Level RBT - San Antonio, TX](https://carejobs.now/jobs/action-behavior-centers/student-analyst-graduate-level-rbt-san-antonio-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | San Antonio, TX |  | Dec 10 |
-| Alpaca Health | [Registered Behavior Technician (RBT) - BCBA Trainee / Student Analyst](https://carejobs.now/jobs/alpaca-health/registered-behavior-technician-rbt-bcba-trainee-student-analyst?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fort Worth, TX and 6 more | $20-$30/hr | Dec 3 |
 | OOS Management (LBAPS) | [Behavior Technician in Boardman, OR: Students Welcome, Part Time Direct Care With Bright Horizons ABA](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-boardman-or-students-welcome-part-time-direct-care-with-bright?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Austin, TX | $22.00-$25.00/hr | Nov 30 |
 | OOS Management (LBAPS) | [Behavior Technician in Hermiston, OR: Students Welcome, Part Time Direct Care With Bright Horizons ABA](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-hermiston-or-students-welcome-part-time-direct-care-with-bright?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Austin, TX | $22.00-$25.00/hr | Nov 30 |
 | OOS Management (LBAPS) | [Direct Care Behavior Technician in Boardman, OR: Students Welcome, Part Time Direct Care With Bright Horizons ABA](https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-boardman-or-students-welcome-part-time-direct-care?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Austin, TX | $22.00-$25.00/hr | Nov 30 |
@@ -53,57 +53,16 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (8), [Mental 
 | OOS Management (LBAPS) | [Now Hiring Behavior Technician in Boardman, OR: Students Welcome, Part Time Direct Care](https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-boardman-or-students-welcome-part-time-direct-care?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Austin, TX | $22.00-$25.00/hr | Nov 30 |
 | OOS Management (LBAPS) | [Now Hiring Behavior Technician in Hermiston, OR: Students Welcome, Part Time Direct Care](https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-hermiston-or-students-welcome-part-time-direct-care?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Austin, TX | $22.00-$25.00/hr | Nov 30 |
 | OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Boardman and Umatilla, OR](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-boardman-and-umatilla-or?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Austin, TX | $22.00-$25.00/hr | Nov 30 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in New Caney, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-new-caney-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Humble, TX and 1 more | $22.00-$25.00/hr | Nov 26 |
-| OOS Management (LBAPS) | [Behavior Technician in Buda, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-buda-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Behavior Technician in Houston, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-houston-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Behavior Technician in Odessa, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-odessa-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Behavior Technician in Porter, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-porter-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Behavior Technician in Rosharon, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-rosharon-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Behavior Technician in San Marcos, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-san-marcos-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Behavior Technician in Spring, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-spring-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Direct Care Behavior Technician in Buda, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-buda-tx-students-welcome-part-time-flexible-hours-with?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Direct Care Behavior Technician in Houston, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-houston-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Direct Care Behavior Technician in Odessa, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-odessa-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Direct Care Behavior Technician in Porter, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-porter-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Direct Care Behavior Technician in Rosharon, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-rosharon-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Direct Care Behavior Technician in San Marcos, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-san-marcos-tx-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Direct Care Behavior Technician in Spring, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA](https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-spring-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Kid Heroes Wanted in Buda, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-buda-tx-behavior-technician-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Kid Heroes Wanted in Houston, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-houston-tx-behavior-technician-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Kid Heroes Wanted in Odessa, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-odessa-tx-behavior-technician-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Kid Heroes Wanted in Porter, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-porter-tx-behavior-technician-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Kid Heroes Wanted in Rosharon, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-rosharon-tx-behavior-technician-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Kid Heroes Wanted in San Marcos, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-san-marcos-tx-behavior-technician-students-welcome-part-time?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Kid Heroes Wanted in Spring, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-spring-tx-behavior-technician-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Now Hiring Behavior Technician in Buda, TX: Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-buda-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Now Hiring Behavior Technician in Houston, TX: Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-houston-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Now Hiring Behavior Technician in Odessa, TX: Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-odessa-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Now Hiring Behavior Technician in Porter, TX: Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-porter-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Now Hiring Behavior Technician in Rosharon, TX: Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-rosharon-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Now Hiring Behavior Technician in San Marcos, TX: Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-san-marcos-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Now Hiring Behavior Technician in Spring, TX: Students Welcome, Part Time Flexible Hours](https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-spring-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Behavior Technician in San Marcos, TX / $22.00-$25.00/hr](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-behavior-technician-in-san-marcos-tx-22-00-25-00-hr?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician Across Texas](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-across-texas?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX and 1 more | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Conroe, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-conroe-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Conroe, TX and 1 more | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Cypress, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-cypress-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cypress, TX and 1 more | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in El Paso, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-el-paso-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | El Paso, TX and 1 more | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Fort Worth, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-fort-worth-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fort Worth, TX and 1 more | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Katy and nearby, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-katy-and-nearby-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Midland, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-midland-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX and 1 more | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Richmond, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-richmond-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX and 1 more | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in San Marcos and Harker Heights, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-san-marcos-and-harker-heights-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in San Marcos, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-san-marcos-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX and 1 more | $22.00-$25.00/hr | Nov 24 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Spring, TX](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-spring-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Katy, TX and 1 more | $22.00-$25.00/hr | Nov 24 |
 | Olive Branch ABA | [Board Certified Behavior Analyst (BCBA) – New & Early Career BCBAs Welcome](https://carejobs.now/jobs/olive-branch-aba/board-certified-behavior-analyst-bcba-new-early-career-bcbas-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Houston, TX | $75-$85/hr | Oct 29 |
 
 ## Pharmacy
 
-**9 open in Texas. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Amarillo, TX and 408 more |  | Dec 29 |
-| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Georgetown, TX and 324 more | $23.10-$42/hr | Dec 28 |
+| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Georgetown, TX and 325 more | $23.10-$42/hr | Dec 29 |
+| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Amarillo, TX and 407 more |  | Dec 29 |
 | Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dallas, TX and 24 more |  | Dec 22 |
 | Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lake Jackson, TX and 93 more | $33.50-$82.30/hr | Dec 22 |
 | Houston Methodist | [Pharmacy Intern - Houston, TX](https://carejobs.now/jobs/houston-methodist/pharmacy-intern-houston-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Houston, TX |  | Dec 18 |
@@ -114,7 +73,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (8), [Mental 
 
 ## Imaging
 
-**6 open in Texas. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -127,19 +86,17 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (8), [Mental 
 
 ## Optometry, nutrition and other fields
 
-**5 open in Texas. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Cook Children's | [Clinical Research Intern](https://carejobs.now/jobs/cook-childrens/clinical-research-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fort Worth, TX |  | Dec 28 |
-| Fresenius Medical Care | [Student Dietician Clinical Placement - Dallas, TX](https://carejobs.now/jobs/fresenius-medical-care/student-dietician-clinical-placement-dallas-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dallas, TX |  | Dec 21 |
 | UMC Health System | [Spiritual Care Chaplain Intern](https://carejobs.now/jobs/umc-health-system/spiritual-care-chaplain-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | TX |  | Dec 18 |
-| Fresenius Medical Care | [Student Dietitian Clinical Placement - Houston, TX](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-houston-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Houston, TX |  | Dec 17 |
 | CHRISTUS Health | [Pediatric Audiology Extern - Pediatric Hearing Institute - San Antonio, TX](https://carejobs.now/jobs/christus-health/pediatric-audiology-extern-pediatric-hearing-institute-san-antonio-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | San Antonio, TX |  | Nov 25 |
 
 ## Surgical technology
 
-**2 open in Texas. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

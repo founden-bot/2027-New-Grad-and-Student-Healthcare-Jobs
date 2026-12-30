@@ -1,21 +1,21 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Michigan (2027)"
-description: "25 open new graduate and student jobs outside nursing in Michigan, at Henry Ford Health, Aegis Therapies, Walgreens and others, with the pay each posting states. Updated every day."
+description: "26 open new graduate and student jobs outside nursing in Michigan, at Henry Ford Health, Aegis Therapies, Meijer and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Michigan (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmacy](#pharmacy) (8), [Imaging](#imaging) (3), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Surgical technology](#surgical-technology) (1), [Medical assisting](#medical-assisting) (3)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmacy](#pharmacy) (9), [Imaging](#imaging) (3), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Surgical technology](#surgical-technology) (1), [Medical assisting](#medical-assisting) (3)
 
 ## Therapy and rehabilitation
 
-**9 open in Michigan. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -31,10 +31,11 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 
 ## Pharmacy
 
-**8 open in Michigan. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Meijer | [Pharmacy Intern - Bad Axe, MI](https://carejobs.now/jobs/meijer/pharmacy-intern-bad-axe-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bad Axe, MI |  | Dec 29 |
 | Meijer | [Pharmacy Intern - Livonia, MI](https://carejobs.now/jobs/meijer/pharmacy-intern-livonia-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Livonia, MI |  | Dec 28 |
 | Trinity Health | [Pharmacy Intern](https://carejobs.now/jobs/trinity-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Ann Arbor, MI and 2 more |  | Dec 22 |
 | Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Saginaw, MI and 93 more | $33.50-$82.30/hr | Dec 22 |
@@ -46,7 +47,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 
 ## Imaging
 
-**3 open in Michigan. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -56,7 +57,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 
 ## Optometry, nutrition and other fields
 
-**1 open in Michigan. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -64,15 +65,15 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 
 ## Surgical technology
 
-**1 open in Michigan. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Aspirus Health | [Surgical Tech Intern](https://carejobs.now/jobs/aspirus/surgical-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Laurium, MI and 7 more | $16.00/hr | Dec 18 |
+| Aspirus Health | [Surgical Tech Intern](https://carejobs.now/jobs/aspirus/surgical-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Iron River, MI and 8 more | $16.00/hr | Dec 29 |
 
 ## Medical assisting
 
-**3 open in Michigan. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

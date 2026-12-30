@@ -7,7 +7,7 @@ description: "7 open new graduate and student jobs outside nursing in South Dako
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Mental health and social work](#mental-health-and-social-work) (1), [P
 
 ## Mental health and social work
 
-**1 open in South Dakota. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/south-dakota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in South Dakota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/south-dakota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@ Jump to: [Mental health and social work](#mental-health-and-social-work) (1), [P
 
 ## Pharmacy
 
-**4 open in South Dakota. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/south-dakota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in South Dakota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/south-dakota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@ Jump to: [Mental health and social work](#mental-health-and-social-work) (1), [P
 
 ## Optometry, nutrition and other fields
 
-**2 open in South Dakota. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in South Dakota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

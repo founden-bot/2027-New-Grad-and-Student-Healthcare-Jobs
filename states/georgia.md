@@ -1,21 +1,21 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Georgia (2027)"
-description: "20 open new graduate and student jobs outside nursing in Georgia, at Comfort Keepers of North Georgia, Wellstar Health System, Children's Healthcare of Atlanta and others, with the pay each posting states. Updated every day."
+description: "22 open new graduate and student jobs outside nursing in Georgia, at Comfort Keepers of North Georgia, Wellstar Health System, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Georgia (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental health and social work](#mental-health-and-social-work) (3), [Pharmacy](#pharmacy) (5), [Imaging](#imaging) (3), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (2), [Surgical technology](#surgical-technology) (1), [Caregiving](#caregiving) (3), [EMT and paramedic](#emt-and-paramedic) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental health and social work](#mental-health-and-social-work) (4), [Pharmacy](#pharmacy) (6), [Imaging](#imaging) (3), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (2), [Surgical technology](#surgical-technology) (1), [Caregiving](#caregiving) (3), [EMT and paramedic](#emt-and-paramedic) (1)
 
 ## Therapy and rehabilitation
 
-**2 open in Georgia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Georgia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -24,29 +24,31 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Mental health and social work
 
-**3 open in Georgia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Georgia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Children's Healthcare of Atlanta | [Behavioral Mental Health Project Portfolio Team Intern](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/behavioral-mental-health-project-portfolio-team-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Brookhaven, GA |  | Dec 11 |
 | OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician Across Georgia](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-across-georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Commerce, GA and 1 more | up to $25.00/hr | Dec 7 |
 | OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Stone Mountain, GA](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-stone-mountain-ga?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Stone Mountain, GA | up to $25.00/hr | Nov 30 |
+| Chris 180 | [Intern - Therapist](https://carejobs.now/jobs/chris-180/intern-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Atlanta, GA |  | Oct 19 |
 
 ## Pharmacy
 
-**5 open in Georgia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Georgia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Peachtree Corners, GA and 408 more |  | Dec 29 |
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dallas, GA and 1695 more |  | Dec 28 |
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Statesboro, GA and 607 more |  | Dec 28 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Atlanta, GA and 1693 more |  | Dec 29 |
+| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Atlanta, GA and 325 more | $23.10-$42/hr | Dec 29 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Statesboro, GA and 606 more |  | Dec 29 |
+| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Peachtree Corners, GA and 407 more |  | Dec 29 |
 | Select Medical | [Pharmacy Intern - PRN](https://carejobs.now/jobs/select-medical/pharmacy-intern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Savannah, GA and 4 more |  | Dec 15 |
 | Wellstar Health System | [Pharmacist Student Intern](https://carejobs.now/jobs/wellstar-health-system/pharmacist-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Roswell, GA |  | Dec 13 |
 
 ## Imaging
 
-**3 open in Georgia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Georgia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -56,7 +58,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Optometry, nutrition and other fields
 
-**2 open in Georgia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Georgia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -65,7 +67,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Surgical technology
 
-**1 open in Georgia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Georgia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -73,7 +75,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Caregiving
 
-**3 open in Georgia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Georgia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -83,7 +85,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## EMT and paramedic
 
-**1 open in Georgia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Georgia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/georgia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

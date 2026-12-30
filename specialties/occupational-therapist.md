@@ -5,9 +5,9 @@ description: "20 open jobs whose title says occupational therapist (OT), with th
 
 # Occupational Therapist (OT) Jobs (2027)
 
-**20 open jobs on this list whose title names this work, in 12 states. Updated Dec 29, 2026.**
+**20 open jobs on this list whose title names this work, in 12 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Occupational therapist (OT) jobs, all of them with filters](https://carejobs.now/occupations/occupational-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list) · [All new graduate and student jobs outside nursing](../README.md) · [Other specialties](../README.md#by-specialty)
 

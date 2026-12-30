@@ -1,16 +1,16 @@
 {
  "source": "CareJobs.Now (https://carejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-29",
- "note": "\"Posted on\" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.",
+ "updated": "2026-12-30",
+ "note": "\"Posted on\" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.",
  "open_jobs_by_state": {
   "Alabama": {
    "therapy-rehab": 6,
    "pharmacy": 4,
    "imaging": 7,
    "allied-health": 1,
-   "caregivers": 1,
-   "medical-assistants": 1
+   "medical-assistants": 1,
+   "caregivers": 1
   },
   "Alaska": {
    "pharmacy": 1
@@ -18,7 +18,7 @@
   "Arizona": {
    "therapy-rehab": 3,
    "mental-health": 2,
-   "pharmacy": 6,
+   "pharmacy": 9,
    "allied-health": 1
   },
   "Arkansas": {
@@ -30,10 +30,10 @@
   },
   "California": {
    "therapy-rehab": 11,
-   "mental-health": 5,
-   "pharmacy": 18,
+   "mental-health": 2,
+   "pharmacy": 19,
    "imaging": 1,
-   "allied-health": 2,
+   "allied-health": 1,
    "caregivers": 8,
    "admin": 2,
    "dental": 2
@@ -48,9 +48,9 @@
   "Connecticut": {
    "therapy-rehab": 6,
    "mental-health": 12,
-   "pharmacy": 3,
-   "caregivers": 1,
+   "pharmacy": 4,
    "medical-assistants": 1,
+   "caregivers": 1,
    "admin": 1
   },
   "Delaware": {
@@ -59,13 +59,13 @@
    "allied-health": 1
   },
   "District of Columbia": {
-   "pharmacy": 4
+   "pharmacy": 3
   },
   "Florida": {
-   "therapy-rehab": 10,
+   "therapy-rehab": 11,
    "mental-health": 10,
-   "pharmacy": 10,
-   "imaging": 7,
+   "pharmacy": 9,
+   "imaging": 8,
    "allied-health": 4,
    "surgical-techs": 1,
    "caregivers": 1,
@@ -73,8 +73,8 @@
   },
   "Georgia": {
    "therapy-rehab": 2,
-   "mental-health": 3,
-   "pharmacy": 5,
+   "mental-health": 4,
+   "pharmacy": 6,
    "imaging": 3,
    "allied-health": 2,
    "surgical-techs": 1,
@@ -91,17 +91,16 @@
    "imaging": 1
   },
   "Illinois": {
-   "therapy-rehab": 1,
    "mental-health": 8,
    "pharmacy": 9,
-   "imaging": 1,
+   "imaging": 3,
    "allied-health": 1,
    "lab": 2
   },
   "Indiana": {
    "therapy-rehab": 4,
-   "pharmacy": 10,
-   "imaging": 7,
+   "pharmacy": 9,
+   "imaging": 8,
    "allied-health": 2,
    "surgical-techs": 2,
    "medical-assistants": 1
@@ -110,7 +109,7 @@
    "therapy-rehab": 2,
    "mental-health": 3,
    "pharmacy": 8,
-   "imaging": 2,
+   "imaging": 1,
    "surgical-techs": 2
   },
   "Kansas": {
@@ -145,11 +144,11 @@
    "mental-health": 2,
    "pharmacy": 6,
    "allied-health": 1,
-   "medical-assistants": 7
+   "medical-assistants": 9
   },
   "Michigan": {
    "therapy-rehab": 9,
-   "pharmacy": 8,
+   "pharmacy": 9,
    "imaging": 3,
    "allied-health": 1,
    "surgical-techs": 1,
@@ -158,7 +157,7 @@
   "Minnesota": {
    "therapy-rehab": 6,
    "mental-health": 2,
-   "pharmacy": 10,
+   "pharmacy": 8,
    "imaging": 2,
    "allied-health": 2,
    "surgical-techs": 1,
@@ -168,8 +167,8 @@
    "therapy-rehab": 1,
    "mental-health": 1,
    "pharmacy": 2,
-   "imaging": 4,
-   "allied-health": 2,
+   "imaging": 3,
+   "allied-health": 1,
    "surgical-techs": 1,
    "lab": 2
   },
@@ -201,8 +200,8 @@
   },
   "New Jersey": {
    "therapy-rehab": 2,
-   "mental-health": 8,
-   "pharmacy": 4,
+   "mental-health": 9,
+   "pharmacy": 3,
    "allied-health": 1,
    "dental": 1,
    "emts-paramedics": 1
@@ -211,29 +210,27 @@
    "therapy-rehab": 1,
    "mental-health": 5,
    "pharmacy": 1,
-   "imaging": 1,
-   "allied-health": 1,
    "dental": 2
   },
   "New York": {
-   "therapy-rehab": 20,
-   "mental-health": 26,
+   "therapy-rehab": 22,
+   "mental-health": 25,
    "pharmacy": 9,
    "allied-health": 1,
    "surgical-techs": 2,
    "medical-assistants": 1
   },
   "North Carolina": {
-   "therapy-rehab": 11,
+   "therapy-rehab": 12,
    "mental-health": 2,
    "pharmacy": 8,
    "imaging": 1,
    "allied-health": 1,
    "medical-assistants": 3,
-   "lab": 2
+   "lab": 1
   },
   "North Dakota": {
-   "pharmacy": 3,
+   "pharmacy": 5,
    "allied-health": 1,
    "surgical-techs": 1
   },
@@ -241,37 +238,37 @@
    "therapy-rehab": 18,
    "mental-health": 3,
    "pharmacy": 34,
-   "imaging": 7,
-   "allied-health": 5,
-   "caregivers": 2,
+   "imaging": 6,
+   "allied-health": 4,
    "medical-assistants": 2,
+   "caregivers": 2,
    "admin": 1
   },
   "Oklahoma": {
    "therapy-rehab": 3,
-   "pharmacy": 2,
+   "pharmacy": 1,
    "imaging": 6
   },
   "Oregon": {
    "therapy-rehab": 2,
    "mental-health": 1,
-   "pharmacy": 4,
+   "pharmacy": 5,
    "imaging": 1
   },
   "Pennsylvania": {
    "therapy-rehab": 22,
-   "pharmacy": 14,
+   "mental-health": 1,
+   "pharmacy": 15,
    "imaging": 12,
    "allied-health": 1,
    "emts-paramedics": 1
   },
   "Rhode Island": {
-   "pharmacy": 2,
-   "medical-assistants": 1
+   "pharmacy": 3,
+   "medical-assistants": 2
   },
   "South Carolina": {
    "therapy-rehab": 11,
-   "mental-health": 1,
    "pharmacy": 6,
    "surgical-techs": 2
   },
@@ -281,24 +278,24 @@
    "allied-health": 2
   },
   "Tennessee": {
-   "therapy-rehab": 4,
+   "therapy-rehab": 6,
    "pharmacy": 5,
-   "imaging": 4,
-   "allied-health": 1,
+   "imaging": 2,
    "surgical-techs": 1,
-   "caregivers": 2
+   "caregivers": 2,
+   "admin": 1
   },
   "Texas": {
-   "therapy-rehab": 8,
-   "mental-health": 59,
+   "therapy-rehab": 9,
+   "mental-health": 17,
    "pharmacy": 9,
    "imaging": 6,
-   "allied-health": 5,
+   "allied-health": 3,
    "surgical-techs": 2
   },
   "Utah": {
    "mental-health": 19,
-   "pharmacy": 3
+   "pharmacy": 4
   },
   "Vermont": {
    "therapy-rehab": 1
@@ -313,10 +310,10 @@
   },
   "Washington": {
    "therapy-rehab": 1,
-   "mental-health": 11,
    "pharmacy": 5,
    "imaging": 1,
    "allied-health": 2,
+   "surgical-techs": 1,
    "dental": 1
   },
   "West Virginia": {
@@ -329,7 +326,7 @@
    "therapy-rehab": 12,
    "mental-health": 1,
    "pharmacy": 11,
-   "imaging": 13,
+   "imaging": 14,
    "allied-health": 7,
    "surgical-techs": 4
   },
@@ -526,7 +523,7 @@
    "states": [
     "CA"
    ],
-   "posted_on": "2026-12-11",
+   "posted_on": "2026-12-12",
    "url": "https://carejobs.now/jobs/coury-and-buehler-physical-therapy/physical-therapy-aide-internship?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
@@ -1172,6 +1169,22 @@
    "url": "https://carejobs.now/jobs/orlando-health/registered-respiratory-therapist-i-nicu-new-grads-welcomed-vft-nights-winnie-palmer?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Physical Therapist (New Grad Mentor Program) - Greater Boca Raton, FL",
+   "employer": "FOX Rehabilitation",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "new graduates",
+   "where": "Boca Raton, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$80,000–$107,000/yr",
+   "specialty": "PT",
+   "posted_on": "2026-11-17",
+   "url": "https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-new-grad-mentor-program-greater-boca-raton-fl?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Speech Language Pathologist /CFY Fulltime",
    "employer": "Aegis Therapies",
    "kinds": [
@@ -1216,22 +1229,6 @@
    "specialty": "PT",
    "posted_on": "2026-12-01",
    "url": "https://carejobs.now/jobs/bayada/physical-therapist-new-graduate?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Physical Therapist - PRN / New Grads Welcome!",
-   "employer": "Deaconess Health System",
-   "kinds": [
-    "therapy-rehab"
-   ],
-   "for": "new graduates",
-   "where": "Red Bud, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$37.24–$55.86/hr",
-   "specialty": "PT",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/deaconess-health-system/physical-therapist-prn-new-grads-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Student Respiratory Care Practitioner PRN, As Needed",
@@ -1289,7 +1286,7 @@
     "IN"
    ],
    "pay": "$16.89–$19.82/hr",
-   "posted_on": "2026-11-25",
+   "posted_on": "2026-11-26",
    "url": "https://carejobs.now/jobs/ascension/respiratory-therapy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
@@ -2334,7 +2331,7 @@
    "url": "https://carejobs.now/jobs/caring-angels-home-care/home-care-speech-language-cfy-80-000-00-optional-chauffeur-37-days-pto-25-visits-weekly?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Licensed Speech Language Pathologist (SLP) or Clinical Fellow",
+   "title": "Licensed Speech Language Pathologist or Clinical Fellow",
    "employer": "All About Kids",
    "kinds": [
     "therapy-rehab"
@@ -2346,22 +2343,22 @@
    ],
    "pay": "$80–$135/hr",
    "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/all-about-kids/licensed-speech-language-pathologist-slp-or-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+   "url": "https://carejobs.now/jobs/all-about-kids/licensed-speech-language-pathologist-or-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Speech Language Pathologist (SLP) - Clinical Fellowship (CF) Position",
+   "title": "Speech Language Pathologist - Clinical Fellowship Position",
    "employer": "All About Kids",
    "kinds": [
     "therapy-rehab"
    ],
    "for": "new graduates",
-   "where": "Dix Hills, NY",
+   "where": "Huntington Station, NY",
    "states": [
     "NY"
    ],
    "pay": "$45–$64/hr",
    "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/all-about-kids/speech-language-pathologist-slp-clinical-fellowship-cf-position?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+   "url": "https://carejobs.now/jobs/all-about-kids/speech-language-pathologist-clinical-fellowship-position?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Physical Therapy Assistant PTA New Grads Welcome",
@@ -2380,6 +2377,21 @@
    "url": "https://carejobs.now/jobs/cortlandt-healthcare/physical-therapy-assistant-pta-new-grads-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "After-School Pediatric Field Clinical Fellow (SLP), Highest Pay in Industry, Low Productivity!",
+   "employer": "New York Community Care",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "new graduates",
+   "where": "Bronx, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$80,000/yr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/new-york-community-care/after-school-pediatric-field-clinical-fellow-slp-highest-pay-in-industry-low-productivity?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Clinical Fellow (CFY)-Speech Language Pathologist",
    "employer": "Personal Touch Home Aides of New York",
    "kinds": [
@@ -2395,6 +2407,21 @@
    "url": "https://carejobs.now/jobs/personal-touch-home-aides-of-new-york/clinical-fellow-cfy-speech-language-pathologist?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Speech Language Pathologist- Clinical Fellow (CFY)",
+   "employer": "Personal Touch Home Aides of New York",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "new graduates",
+   "where": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$90,000–$95,000/yr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/personal-touch-home-aides-of-new-york/speech-language-pathologist-clinical-fellow-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Home Care SLP Clinical Fellow (CFY) $80,000.00 + 37 Days PTO + milage reimbursement + 401K Only 25 Visits Weekly",
    "employer": "Caring Angels Home Care",
    "kinds": [
@@ -2408,6 +2435,22 @@
    "pay": "$80,000/yr",
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/caring-angels-home-care/home-care-slp-clinical-fellow-cfy-80-000-00-37-days-pto-milage-reimbursement-401k-only-25?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Speech Language Pathologist (CCC or CF-SLP)",
+   "employer": "Cole Health",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "new graduates",
+   "where": "Fayetteville, NC",
+   "states": [
+    "NC"
+   ],
+   "pay": "$65,000–$85,000/yr",
+   "specialty": "SLP",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/cole-health/speech-language-pathologist-ccc-or-cf-slp?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Occupational Therapist (New Grad Mentorship in Durham)",
@@ -3239,6 +3282,34 @@
    "url": "https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-new-grad-mentor-program-north-augusta-sc?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Speech-Language Pathologist Clinical Fellow – Adult Acute Care",
+   "employer": "Vanderbilt University Medical Center",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "new graduates",
+   "where": "Nashville, TN",
+   "states": [
+    "TN"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/vanderbilt-university-medical-center/speech-language-pathologist-clinical-fellow-adult-acute-care?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Speech-Language Pathologist Clinical Fellow – Pediatric Outpatient",
+   "employer": "Vanderbilt University Medical Center",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "new graduates",
+   "where": "Nashville, TN",
+   "states": [
+    "TN"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/vanderbilt-university-medical-center/speech-language-pathologist-clinical-fellow-pediatric-outpatient?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Speech Language Pathologist - CCC or CFY Candidates Welcome",
    "employer": "Aegis Therapies",
    "kinds": [
@@ -3295,6 +3366,20 @@
    ],
    "posted_on": "2026-12-07",
    "url": "https://carejobs.now/jobs/east-tennessee-childrens-hospital/respiratory-care-intern-part-time-evenings?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Speech-Language Pathologist Clinical Fellow – Pediatric Home Health",
+   "employer": "MedCare Pediatric Group",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "new graduates",
+   "where": "East Houston, Texas and 1 more",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/medcare-pediatric/speech-language-pathologist-clinical-fellow-pediatric-home-health?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Respiratory Care Extern",
@@ -3724,48 +3809,6 @@
    ],
    "posted_on": "2026-12-08",
    "url": "https://carejobs.now/jobs/mindpath-health/outpatient-therapist-full-time-college-student-young-adult-populations?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Therapist Internship * Unpaid*",
-   "employer": "First Steps Recovery",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Clovis, CA",
-   "states": [
-    "CA"
-   ],
-   "posted_on": "2026-10-20",
-   "url": "https://carejobs.now/jobs/first-steps-recovery/therapist-internship-unpaid?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Therapist Trainee - Internship/Practicum Student Opportunity (Unpaid)",
-   "employer": "First Steps Recovery",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Shingle Springs, CA",
-   "states": [
-    "CA"
-   ],
-   "posted_on": "2026-10-20",
-   "url": "https://carejobs.now/jobs/first-steps-recovery/therapist-trainee-internship-practicum-student-opportunity-unpaid?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Therapist - Unpaid Internship",
-   "employer": "First Steps Recovery",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Clovis, CA",
-   "states": [
-    "CA"
-   ],
-   "posted_on": "2026-10-20",
-   "url": "https://carejobs.now/jobs/first-steps-recovery/therapist-unpaid-internship?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Graduate Clinical Intern - Behavioral Health (unpaid)",
@@ -4205,6 +4248,20 @@
    "pay": "up to $25.00/hr",
    "posted_on": "2026-11-30",
    "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-stone-mountain-ga?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Intern - Therapist",
+   "employer": "Chris 180",
+   "kinds": [
+    "mental-health"
+   ],
+   "for": "students",
+   "where": "Atlanta, GA",
+   "states": [
+    "GA"
+   ],
+   "posted_on": "2026-10-19",
+   "url": "https://carejobs.now/jobs/chris-180/intern-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Intern Therapist, Idaho",
@@ -4717,6 +4774,21 @@
    "url": "https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-nampa-id-students-welcome-part-time-direct-care?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "🦉 Calling All Wise Owls: One Student Needs You | ABA Behavior Technician in Willingboro, NJ",
+   "employer": "OOS Management (LBAPS)",
+   "kinds": [
+    "mental-health"
+   ],
+   "for": "students",
+   "where": "Willingboro Township, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$20–$25/hr",
+   "posted_on": "2026-12-25",
+   "url": "https://carejobs.now/jobs/oos-management-lbaps/calling-all-wise-owls-one-student-needs-you-aba-behavior-technician-in-willingboro-nj?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Students Welcome: Part Time Behavior Technician in Matawan, NJ",
    "employer": "OOS Management (LBAPS)",
    "kinds": [
@@ -5129,21 +5201,6 @@
    "url": "https://carejobs.now/jobs/united-care-aba-new-york/fall-job-college-students-working-with-kids-with-autism-psych-social-work-education-majors?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Fall Job for College Students Working with Kids with Autism Psych Social Work Education Majors",
-   "employer": "United Care ABA-New York",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Brooklyn, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$20–$23/hr",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/united-care-aba-new-york/fall-job-for-college-students-working-with-kids-with-autism-psych-social-work-education?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Part Time Student Job Working with Kids with Autism Psych Social Work Education Majors",
    "employer": "United Care ABA-New York",
    "kinds": [
@@ -5304,18 +5361,18 @@
    "url": "https://carejobs.now/jobs/community-counseling-solutions/behavioral-health-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Student Social Work Clinical Placement - Rock Hill, SC",
-   "employer": "Fresenius Medical Care",
+   "title": "Internship/Practicum/field Experience - Behavioral health tech",
+   "employer": "ABA Support Services",
    "kinds": [
     "mental-health"
    ],
    "for": "students",
-   "where": "Rock Hill, SC",
+   "where": "Bethlehem, PA",
    "states": [
-    "SC"
+    "PA"
    ],
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/fresenius-medical-care/student-social-work-clinical-placement-rock-hill-sc?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+   "posted_on": "2026-10-20",
+   "url": "https://carejobs.now/jobs/aba-support-services/internship-practicum-field-experience-behavioral-health-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Clinical Therapist Intern, Path Services",
@@ -5415,21 +5472,6 @@
    ],
    "posted_on": "2026-12-10",
    "url": "https://carejobs.now/jobs/action-behavior-centers/student-analyst-graduate-level-rbt-san-antonio-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Registered Behavior Technician (RBT) - BCBA Trainee / Student Analyst",
-   "employer": "Alpaca Health",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Fort Worth, TX and 6 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$20–$30/hr",
-   "posted_on": "2026-12-03",
-   "url": "https://carejobs.now/jobs/alpaca-health/registered-behavior-technician-rbt-bcba-trainee-student-analyst?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Behavior Technician in Boardman, OR: Students Welcome, Part Time Direct Care With Bright Horizons ABA",
@@ -5565,621 +5607,6 @@
    "pay": "$22.00–$25.00/hr",
    "posted_on": "2026-11-30",
    "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-boardman-and-umatilla-or?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in New Caney, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Humble, TX and 1 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-26",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-new-caney-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Behavior Technician in Buda, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-buda-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Behavior Technician in Houston, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-houston-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Behavior Technician in Odessa, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-odessa-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Behavior Technician in Porter, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-porter-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Behavior Technician in Rosharon, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-rosharon-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Behavior Technician in San Marcos, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-san-marcos-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Behavior Technician in Spring, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-spring-tx-students-welcome-part-time-flexible-hours-with-great?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Direct Care Behavior Technician in Buda, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-buda-tx-students-welcome-part-time-flexible-hours-with?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Direct Care Behavior Technician in Houston, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-houston-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Direct Care Behavior Technician in Odessa, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-odessa-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Direct Care Behavior Technician in Porter, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-porter-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Direct Care Behavior Technician in Rosharon, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-rosharon-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Direct Care Behavior Technician in San Marcos, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-san-marcos-tx-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Direct Care Behavior Technician in Spring, TX: Students Welcome, Part Time Flexible Hours With Great Strides ABA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/direct-care-behavior-technician-in-spring-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Kid Heroes Wanted in Buda, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-buda-tx-behavior-technician-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Kid Heroes Wanted in Houston, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-houston-tx-behavior-technician-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Kid Heroes Wanted in Odessa, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-odessa-tx-behavior-technician-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Kid Heroes Wanted in Porter, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-porter-tx-behavior-technician-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Kid Heroes Wanted in Rosharon, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-rosharon-tx-behavior-technician-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Kid Heroes Wanted in San Marcos, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-san-marcos-tx-behavior-technician-students-welcome-part-time?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Kid Heroes Wanted in Spring, TX: Behavior Technician, Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/kid-heroes-wanted-in-spring-tx-behavior-technician-students-welcome-part-time-flexible?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Now Hiring Behavior Technician in Buda, TX: Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-buda-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Now Hiring Behavior Technician in Houston, TX: Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-houston-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Now Hiring Behavior Technician in Odessa, TX: Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-odessa-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Now Hiring Behavior Technician in Porter, TX: Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-porter-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Now Hiring Behavior Technician in Rosharon, TX: Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-rosharon-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Now Hiring Behavior Technician in San Marcos, TX: Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-san-marcos-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Now Hiring Behavior Technician in Spring, TX: Students Welcome, Part Time Flexible Hours",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/now-hiring-behavior-technician-in-spring-tx-students-welcome-part-time-flexible-hours?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Behavior Technician in San Marcos, TX | $22.00-$25.00/hr",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-behavior-technician-in-san-marcos-tx-22-00-25-00-hr?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician Across Texas",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX and 1 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-across-texas?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Conroe, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Conroe, TX and 1 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-conroe-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Cypress, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Cypress, TX and 1 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-cypress-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in El Paso, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "El Paso, TX and 1 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-el-paso-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Fort Worth, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Fort Worth, TX and 1 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-fort-worth-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Katy and nearby, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-katy-and-nearby-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Midland, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX and 1 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-midland-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Richmond, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX and 1 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-richmond-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in San Marcos and Harker Heights, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-san-marcos-and-harker-heights-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in San Marcos, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX and 1 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-san-marcos-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Spring, TX",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Katy, TX and 1 more",
-   "states": [
-    "TX"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-spring-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Board Certified Behavior Analyst (BCBA) – New & Early Career BCBAs Welcome",
@@ -6601,171 +6028,6 @@
    "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-mechanicsville-fredericksburg-and?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Students Welcome: Part Time Behavior Technician Across Washington",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Vancouver, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$17.50–$25/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-across-washington?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Bellingham, Redmond and Maple Valley, WA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Vancouver, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$19.32–$22.32/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-bellingham-redmond-and-maple-valley-wa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Bremerton, WA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Bremerton, WA and 1 more",
-   "states": [
-    "WA"
-   ],
-   "pay": "$19.32–$22.32/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-bremerton-wa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Chattaroy, WA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Chattaroy, WA and 1 more",
-   "states": [
-    "WA"
-   ],
-   "pay": "$19.32–$22.32/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-chattaroy-wa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in East Wenatchee, WA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Vancouver, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$19.32–$22.32/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-east-wenatchee-wa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Longview and Winlock, WA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Vancouver, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$19.32–$22.32/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-longview-and-winlock-wa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Longview, Puyallup and nearby, WA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Vancouver, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$19.32–$22.32/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-longview-puyallup-and-nearby-wa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Shelton, Silverdale and Bremerton, WA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Vancouver, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$19.32–$22.32/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-shelton-silverdale-and-bremerton-wa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Spanaway, WA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Spanaway, WA and 1 more",
-   "states": [
-    "WA"
-   ],
-   "pay": "$19.32–$22.32/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-spanaway-wa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Spokane, Spokane Valley and Chattaroy, WA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Vancouver, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$19.32–$22.32/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-spokane-spokane-valley-and-chattaroy-wa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Students Welcome: Part Time Behavior Technician in Spokane, WA",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Spokane, WA and 1 more",
-   "states": [
-    "WA"
-   ],
-   "pay": "$19.32–$22.32/hr",
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-spokane-wa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Pharmacist Intern Behavioral Health",
    "employer": "UnitedHealth Group",
    "kinds": [
@@ -6834,26 +6096,26 @@
     "pharmacy"
    ],
    "for": "students",
-   "where": "Anchorage, AK and 607 more",
+   "where": "Anchorage, AK and 606 more",
    "states": [
     "AK",
     "AZ",
     "CA",
     "FL",
     "GA",
-    "IL",
     "LA",
     "MA",
-    "MN",
     "MS",
     "NJ",
     "NM",
     "NY",
     "OH",
+    "OR",
+    "RI",
     "TN",
     "WI"
    ],
-   "posted_on": "2026-12-28",
+   "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
@@ -6863,23 +6125,60 @@
     "pharmacy"
    ],
    "for": "students",
-   "where": "Phoenix, AZ and 1695 more",
+   "where": "Phoenix, AZ and 1693 more",
    "states": [
     "AZ",
+    "CA",
     "FL",
     "GA",
-    "IN",
+    "IL",
     "MA",
     "MD",
     "MO",
     "NC",
-    "NJ",
     "NY",
     "SC",
     "VA"
    ],
-   "posted_on": "2026-12-28",
+   "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Technician Extern - Unpaid",
+   "employer": "Humana",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/humana/pharmacy-technician-extern-unpaid?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern Grad",
+   "employer": "Walgreens",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Phoenix, AZ and 407 more",
+   "states": [
+    "AZ",
+    "CA",
+    "CT",
+    "GA",
+    "IL",
+    "ME",
+    "MN",
+    "MO",
+    "TX",
+    "WA"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Student Intern",
@@ -6941,6 +6240,32 @@
    ],
    "posted_on": "2026-12-08",
    "url": "https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Graduate Intern (Non-US Education)",
+   "employer": "Walgreens",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Glendale, AZ and 126 more",
+   "states": [
+    "AZ",
+    "CA",
+    "DC",
+    "FL",
+    "IL",
+    "IN",
+    "MA",
+    "NC",
+    "NJ",
+    "OR",
+    "TX",
+    "WI"
+   ],
+   "pay": "$33.50–$82.30/hr",
+   "posted_on": "2026-11-26",
+   "url": "https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Extern",
@@ -7039,37 +6364,13 @@
    "url": "https://carejobs.now/jobs/baptist-health-arkansas/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Pharmacy Intern Grad",
-   "employer": "Walgreens",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "San Bernardino, CA and 408 more",
-   "states": [
-    "CA",
-    "CT",
-    "FL",
-    "GA",
-    "IL",
-    "ME",
-    "MN",
-    "MO",
-    "OK",
-    "TX",
-    "WA"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Foreign Pharmacy Grad - International Pharmacy Intern",
    "employer": "CVS Health",
    "kinds": [
     "pharmacy"
    ],
    "for": "students",
-   "where": "Rohnert Park, CA and 678 more",
+   "where": "Rohnert Park, CA and 679 more",
    "states": [
     "CA",
     "IN",
@@ -7082,7 +6383,7 @@
     "WA",
     "WV"
    ],
-   "posted_on": "2026-12-28",
+   "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
@@ -7092,14 +6393,13 @@
     "pharmacy"
    ],
    "for": "students",
-   "where": "Arroyo Grande, CA and 324 more",
+   "where": "Arroyo Grande, CA and 325 more",
    "states": [
     "CA",
-    "DC",
     "FL",
+    "GA",
     "IL",
     "MD",
-    "MN",
     "NC",
     "NY",
     "OH",
@@ -7108,8 +6408,23 @@
     "TX"
    ],
    "pay": "$23.10–$42/hr",
-   "posted_on": "2026-12-28",
+   "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern",
+   "employer": "Kaiser Permanente",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "South San Francisco, CA and 3 more",
+   "states": [
+    "CA"
+   ],
+   "pay": "$42.55–$44.77/hr",
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/kaiser-permanente/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern, Per Diem",
@@ -7230,31 +6545,6 @@
    "url": "https://carejobs.now/jobs/commonspirit-health/pharmacist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Pharmacy Graduate Intern (Non-US Education)",
-   "employer": "Walgreens",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "San Jose, CA and 126 more",
-   "states": [
-    "CA",
-    "DC",
-    "FL",
-    "IL",
-    "IN",
-    "MA",
-    "NC",
-    "NJ",
-    "OR",
-    "TX",
-    "WI"
-   ],
-   "pay": "$33.50–$82.30/hr",
-   "posted_on": "2026-11-26",
-   "url": "https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Intern Pharmacist-Per Diem",
    "employer": "AHMC Healthcare",
    "kinds": [
@@ -7285,21 +6575,6 @@
    "url": "https://carejobs.now/jobs/memorialcare/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Pharmacy Intern",
-   "employer": "Kaiser Permanente",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "San Jose, CA and 1 more",
-   "states": [
-    "CA"
-   ],
-   "pay": "$42.55–$44.77/hr",
-   "posted_on": "2026-11-23",
-   "url": "https://carejobs.now/jobs/kaiser-permanente/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Hospital Inpatient Pharmacy Intern",
    "employer": "Intermountain Health",
    "kinds": [
@@ -7311,7 +6586,7 @@
     "CO"
    ],
    "pay": "$25.19/hr",
-   "posted_on": "2026-12-22",
+   "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/intermountain-health/hospital-inpatient-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
@@ -7328,6 +6603,20 @@
    "pay": "$25.19/hr",
    "posted_on": "2026-12-21",
    "url": "https://carejobs.now/jobs/intermountain-health/hospital-pharmacy-intern-2?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern (Per Diem)",
+   "employer": "Hartford HealthCare",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Bridgeport, CT and 4 more",
+   "states": [
+    "CT"
+   ],
+   "posted_on": "2026-12-18",
+   "url": "https://carejobs.now/jobs/hartford-healthcare/pharmacy-intern-per-diem?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern",
@@ -7390,19 +6679,18 @@
    "url": "https://carejobs.now/jobs/childrens-national-hospital/pharmacy-intern-prn-as-needed?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Pharmacy Intern",
-   "employer": "AdventHealth",
+   "title": "Pharmacy Intern - Pharmacy - Per Diem - Flex - JDCH",
+   "employer": "Memorial Healthcare System (South Florida)",
    "kinds": [
     "pharmacy"
    ],
    "for": "students",
-   "where": "Orlando, FL",
+   "where": "Hollywood, FL",
    "states": [
     "FL"
    ],
-   "pay": "$16.79–$26.86/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/adventhealth/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/memorial-healthcare-system/pharmacy-intern-pharmacy-per-diem-flex-jdch?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern - Pharmacy - Per Diem - Days - MRHS",
@@ -7810,6 +7098,20 @@
    "url": "https://carejobs.now/jobs/southcoast-health-system/pharmacist-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Pharmacy Intern - Bad Axe, MI",
+   "employer": "Meijer",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Bad Axe, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/meijer/pharmacy-intern-bad-axe-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Pharmacy Intern - Livonia, MI",
    "employer": "Meijer",
    "kinds": [
@@ -8188,6 +7490,34 @@
    "url": "https://carejobs.now/jobs/firsthealth-of-the-carolinas/pharmacy-student-technician?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Intern - Pharmacist - Fargo, ND",
+   "employer": "Essentia Health",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Fargo, ND",
+   "states": [
+    "ND"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/essentia-health/intern-pharmacist-fargo-nd?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Inpatient Pharmacy Intern - Fargo, ND",
+   "employer": "Essentia Health",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Fargo, ND",
+   "states": [
+    "ND"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/essentia-health/inpatient-pharmacy-intern-fargo-nd?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Pharmacy Intern -Retail -Fargo",
    "employer": "Sanford Health",
    "kinds": [
@@ -8229,6 +7559,20 @@
    ],
    "posted_on": "2026-11-25",
    "url": "https://carejobs.now/jobs/vibra-healthcare/pharmacy-intern-part-time?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern",
+   "employer": "Cleveland Clinic",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Akron, OH and 1 more",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern",
@@ -8444,20 +7788,6 @@
    "url": "https://carejobs.now/jobs/giant-eagle/pharmacy-intern-chardon-giant-eagle?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Pharmacy Intern",
-   "employer": "Cleveland Clinic",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Garfield Heights, OH and 1 more",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-11-27",
-   "url": "https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Pharmacy Intern - Lorain, OH",
    "employer": "Meijer",
    "kinds": [
@@ -8570,20 +7900,6 @@
    "url": "https://carejobs.now/jobs/trihealth/pharmacy-intern-inpatient?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Pharmacy Intern - Inpatient",
-   "employer": "Cleveland Clinic",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Warrensville Heights, OH and 1 more",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-10-16",
-   "url": "https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern-inpatient?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Pharmacy Intern - Community Pharmacy",
    "employer": "Cleveland Clinic",
    "kinds": [
@@ -8596,6 +7912,20 @@
    ],
    "posted_on": "2026-10-07",
    "url": "https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern-community-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern - Inpatient",
+   "employer": "Cleveland Clinic",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Cleveland, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-10-07",
+   "url": "https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern-inpatient?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern - Inpatient, PRN",
@@ -8625,6 +7955,21 @@
    "pay": "$34.67/hr",
    "posted_on": "2026-12-10",
    "url": "https://carejobs.now/jobs/legacy-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern, Chartwell Infusion Pharmacy",
+   "employer": "UPMC",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Oakdale, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$20.80–$31.94/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/upmc/pharmacy-intern-chartwell-infusion-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern, Oakland Retail Pharmacies",
@@ -8967,6 +8312,21 @@
    ],
    "posted_on": "2026-12-01",
    "url": "https://carejobs.now/jobs/utmb-health/pharmacy-intern-legaci-program-inpatient-and-specialty-pharmacies?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern",
+   "employer": "Intermountain Health",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Riverton, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$23.58/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/intermountain-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Technician Trainee - Program Externship",
@@ -9342,6 +8702,20 @@
    "url": "https://carejobs.now/jobs/adventhealth/mammographer-assistant-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Radiology Technologist Intern, Diagnostic Radiology, PRN, Baptist Downtown",
+   "employer": "Baptist Health (Jacksonville)",
+   "kinds": [
+    "imaging"
+   ],
+   "for": "students",
+   "where": "Jacksonville, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/baptist-health-jacksonville/radiology-technologist-intern-diagnostic-radiology-prn-baptist-downtown?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "CT Technologist Intern",
    "employer": "BayCare Health System",
    "kinds": [
@@ -9513,6 +8887,51 @@
    "url": "https://carejobs.now/jobs/uw-health/professional-student-radiologic-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Radiology Extern",
+   "employer": "Advocate Health",
+   "kinds": [
+    "imaging"
+   ],
+   "for": "students",
+   "where": "Elgin, IL and 1 more",
+   "states": [
+    "IL",
+    "WI"
+   ],
+   "pay": "$19.80–$29.70/hr",
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/advocate-health/radiology-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "CT Extern",
+   "employer": "Advocate Health",
+   "kinds": [
+    "imaging"
+   ],
+   "for": "students",
+   "where": "Park Ridge, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$20.80–$31.20/hr",
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/advocate-health/ct-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Radiology Extern PRN",
+   "employer": "CHS (Community Health Systems)",
+   "kinds": [
+    "imaging"
+   ],
+   "for": "students",
+   "where": "La Porte, IN",
+   "states": [
+    "IN"
+   ],
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/chs-community-health-systems/radiology-extern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Student Radiologic Technologist",
    "employer": "Santa Cruz Community Health",
    "kinds": [
@@ -9614,20 +9033,6 @@
    ],
    "posted_on": "2026-11-05",
    "url": "https://carejobs.now/jobs/deaconess-health-system/mri-student?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Radiology PET Student Assistant",
-   "employer": "University of Iowa Health Care",
-   "kinds": [
-    "imaging"
-   ],
-   "for": "students",
-   "where": "Iowa City, IA",
-   "states": [
-    "IA"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/university-of-iowa-health-care/radiology-pet-student-assistant?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Student Transport - Interventional Radiology",
@@ -9800,20 +9205,6 @@
    "url": "https://carejobs.now/jobs/magnolia-regional-health-center/radiology-tech-student?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Student X-Ray Technician - Main Campus - Part Time",
-   "employer": "University of Mississippi Medical Center",
-   "kinds": [
-    "imaging"
-   ],
-   "for": "students",
-   "where": "Jackson, MS",
-   "states": [
-    "MS"
-   ],
-   "posted_on": "2026-11-19",
-   "url": "https://carejobs.now/jobs/university-of-mississippi-medical-center/student-x-ray-technician-main-campus-part-time?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "CT Tech Intern",
    "employer": "Singing River Health System",
    "kinds": [
@@ -9984,20 +9375,6 @@
    "url": "https://carejobs.now/jobs/dartmouth-health/radiology-tech-intern-radiology-diagnostic-per-diem?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "San Juan Health Partners Orthopedics PRN Radiology Intern",
-   "employer": "San Juan Regional Medical Center",
-   "kinds": [
-    "imaging"
-   ],
-   "for": "students",
-   "where": "Farmington, NM",
-   "states": [
-    "NM"
-   ],
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/san-juan-regional-medical-center/san-juan-health-partners-orthopedics-prn-radiology-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Student CT MR Technologist",
    "employer": "Cone Health",
    "kinds": [
@@ -10080,20 +9457,6 @@
    ],
    "posted_on": "2026-11-25",
    "url": "https://carejobs.now/jobs/the-christ-hospital-health-network/cardiac-cath-lab-radiology-technology-student-main-cardiac-cath-lab-prn-days-cincinnati-oh?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Radiology Technician Assistant (Student)",
-   "employer": "Madison Health",
-   "kinds": [
-    "imaging"
-   ],
-   "for": "students",
-   "where": "London, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-11-18",
-   "url": "https://carejobs.now/jobs/madison-health/radiology-technician-assistant-student?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Radiology Technologist Student- Diagnostic Imaging - St. Charles Hospital",
@@ -10355,20 +9718,6 @@
    "url": "https://carejobs.now/jobs/upmc/imaging-services-student-tech-upmc-washington?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Radiology Technologist Intern",
-   "employer": "Ballad Health",
-   "kinds": [
-    "imaging"
-   ],
-   "for": "students",
-   "where": "Greeneville, TN and 1 more",
-   "states": [
-    "TN"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/ballad-health/radiology-technologist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "CT Technologist Intern",
    "employer": "Ascension",
    "kinds": [
@@ -10382,20 +9731,6 @@
    "pay": "$16.89–$19.82/hr",
    "posted_on": "2026-12-07",
    "url": "https://carejobs.now/jobs/ascension/ct-technologist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "VIP Xray Technologist Student Tech",
-   "employer": "Vanderbilt University Medical Center",
-   "kinds": [
-    "imaging"
-   ],
-   "for": "students",
-   "where": "Nashville, TN",
-   "states": [
-    "TN"
-   ],
-   "posted_on": "2026-12-07",
-   "url": "https://carejobs.now/jobs/vanderbilt-university-medical-center/vip-xray-technologist-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Clinical Intern MRI",
@@ -10801,20 +10136,6 @@
    "url": "https://carejobs.now/jobs/rady-childrens-health/polysomnographic-technologist-new-grad-evening?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Student Dietitian Clinical Placement - Moreno Valley, CA",
-   "employer": "Fresenius Medical Care",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "students",
-   "where": "Moreno Valley, CA",
-   "states": [
-    "CA"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-moreno-valley-ca?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Student Dietitian Clinical Placement - Millsboro, DE",
    "employer": "Fresenius Medical Care",
    "kinds": [
@@ -10829,7 +10150,7 @@
    "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-millsboro-de?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Monitor Technician Extern- Medical/Surgical Telemetry- FT Days - MHW",
+   "title": "Monitor Tech Extern - Oncology - PT - Flex - MHW",
    "employer": "Memorial Healthcare System (South Florida)",
    "kinds": [
     "allied-health"
@@ -10839,8 +10160,8 @@
    "states": [
     "FL"
    ],
-   "posted_on": "2026-12-02",
-   "url": "https://carejobs.now/jobs/memorial-healthcare-system/monitor-technician-extern-medical-surgical-telemetry-ft-days-mhw?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/memorial-healthcare-system/monitor-tech-extern-oncology-pt-flex-mhw?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pastoral Services - Chaplain Intern",
@@ -11043,20 +10364,6 @@
    "url": "https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-rochester-minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Student Dietitian Clinical Placement - Clinton, MS",
-   "employer": "Fresenius Medical Care",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "students",
-   "where": "Clinton, MS",
-   "states": [
-    "MS"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-clinton-ms?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Student Dietitian Clinical Placement - Starkville, MS",
    "employer": "Fresenius Medical Care",
    "kinds": [
@@ -11145,20 +10452,6 @@
    "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-newark-nj?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Student dietician clinical placement - Albuquerque, NM",
-   "employer": "Fresenius Medical Care",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "students",
-   "where": "Albuquerque, NM",
-   "states": [
-    "NM"
-   ],
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietician-clinical-placement-albuquerque-nm?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "registered Dietitian new grads welcome",
    "employer": "Ocean Gardens Care Center",
    "kinds": [
@@ -11231,22 +10524,6 @@
    "specialty": "Dietitian",
    "posted_on": "2026-12-01",
    "url": "https://carejobs.now/jobs/the-emily-program/registered-dietitian-new-graduates-eligible?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Optometrist -Full Time -New grad incentive + Relocation Allowance! -North Olmsted, OH",
-   "employer": "Eye-to-Eye",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "new graduates",
-   "where": "North Olmsted, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$150,000/yr",
-   "specialty": "Optometrist",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-north-olmsted-oh?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Optometrist -Full Time -New grad incentive + Relocation Allowance! -Ontario, Ohio",
@@ -11324,20 +10601,6 @@
    "url": "https://carejobs.now/jobs/eye-to-eye/optometrist-sublease-opportunity-with-competitive-rent-flexible-schedule-new-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Student Dietitian Clinical Placement - Cordova, TN",
-   "employer": "Fresenius Medical Care",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "students",
-   "where": "Cordova, TN",
-   "states": [
-    "TN"
-   ],
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-cordova-tn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Clinical Research Intern",
    "employer": "Cook Children's",
    "kinds": [
@@ -11352,20 +10615,6 @@
    "url": "https://carejobs.now/jobs/cook-childrens/clinical-research-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Student Dietician Clinical Placement - Dallas, TX",
-   "employer": "Fresenius Medical Care",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "students",
-   "where": "Dallas, TX",
-   "states": [
-    "TX"
-   ],
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietician-clinical-placement-dallas-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Spiritual Care Chaplain Intern",
    "employer": "UMC Health System",
    "kinds": [
@@ -11378,20 +10627,6 @@
    ],
    "posted_on": "2026-12-18",
    "url": "https://carejobs.now/jobs/umc-health-system/spiritual-care-chaplain-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Student Dietitian Clinical Placement - Houston, TX",
-   "employer": "Fresenius Medical Care",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "students",
-   "where": "Houston, TX",
-   "states": [
-    "TX"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-houston-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pediatric Audiology Extern - Pediatric Hearing Institute - San Antonio, TX",
@@ -11663,13 +10898,13 @@
     "surgical-techs"
    ],
    "for": "students",
-   "where": "Laurium, MI and 7 more",
+   "where": "Iron River, MI and 8 more",
    "states": [
     "MI",
     "WI"
    ],
    "pay": "$16.00/hr",
-   "posted_on": "2026-12-18",
+   "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/aspirus/surgical-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
@@ -11889,6 +11124,21 @@
    "url": "https://carejobs.now/jobs/sentara-health/surgical-tech-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Surgical Technologist Student Resident",
+   "employer": "Providence",
+   "kinds": [
+    "surgical-techs"
+   ],
+   "for": "students",
+   "where": "Spokane, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$17.25–$23.89/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/providence/surgical-technologist-student-resident?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Surgery Tech Extern",
    "employer": "Marshall Health Network",
    "kinds": [
@@ -11931,6 +11181,336 @@
    "specialty": "Surg tech",
    "posted_on": "2026-12-04",
    "url": "https://carejobs.now/jobs/thedacare/surgical-technologist-experienced-new-grads-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant – Urban Medicine Fellowship Gap Intern",
+   "employer": "Christ Health Center",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Birmingham, AL",
+   "states": [
+    "AL"
+   ],
+   "posted_on": "2026-12-10",
+   "url": "https://carejobs.now/jobs/christ-health-center/medical-assistant-urban-medicine-fellowship-gap-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant - Physician and PA Career Pathway Intern",
+   "employer": "Yale New Haven Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "New London, CT and 1 more",
+   "states": [
+    "CT",
+    "RI"
+   ],
+   "pay": "$17–$27/hr",
+   "posted_on": "2026-12-02",
+   "url": "https://carejobs.now/jobs/yale-new-haven-health/medical-assistant-physician-and-pa-career-pathway-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant Intern",
+   "employer": "Beacon Health System",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "South Bend, IN and 2 more",
+   "states": [
+    "IN"
+   ],
+   "posted_on": "2026-12-11",
+   "url": "https://carejobs.now/jobs/beacon-health-system/medical-assistant-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant - Gap Student - Norwell/Plymouth, MA",
+   "employer": "South Shore Skin Center",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Norwell/Plymouth, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$20–$24/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/south-shore-skin-center/medical-assistant-gap-student-norwell-plymouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant - Gap Student - Norwell/Plymouth, MA",
+   "employer": "PhyNet Dermatology",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Norwell/Plymouth, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$20–$24/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/phynet-dermatology/medical-assistant-gap-student-norwell-plymouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant - Co-op",
+   "employer": "Beth Israel Lahey Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Chelsea, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$19.00–$21.00/hr",
+   "specialty": "MA",
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-co-op?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant Intern-2 - North Dartmouth, MA",
+   "employer": "Brown University Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "North Dartmouth, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-12-13",
+   "url": "https://carejobs.now/jobs/brown-university-health/medical-assistant-intern-2-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "MG Medical Assistant Student - Dartmouth, MA",
+   "employer": "Brown University Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Dartmouth, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-12-11",
+   "url": "https://carejobs.now/jobs/brown-university-health/mg-medical-assistant-student-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "MG Medical Assistant Student - North Dartmouth, MA",
+   "employer": "Brown University Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "North Dartmouth, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-12-11",
+   "url": "https://carejobs.now/jobs/brown-university-health/mg-medical-assistant-student-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant Intern-1 - North Dartmouth, MA",
+   "employer": "Brown University Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "North Dartmouth, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-12-10",
+   "url": "https://carejobs.now/jobs/brown-university-health/medical-assistant-intern-1-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant Student-1 - North Dartmouth, MA",
+   "employer": "Brown University Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "North Dartmouth, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-12-10",
+   "url": "https://carejobs.now/jobs/brown-university-health/medical-assistant-student-1-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant Student-2 - North Dartmouth, MA",
+   "employer": "Brown University Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "North Dartmouth, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2026-12-10",
+   "url": "https://carejobs.now/jobs/brown-university-health/medical-assistant-student-2-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "3011- Medical Assistant Extern - Lansing, MI",
+   "employer": "Advanced Dermatology and Cosmetic Surgery",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Lansing, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-12-18",
+   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/3011-medical-assistant-extern-lansing-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant Intern - Orthopaedics Ann Arbor",
+   "employer": "Trinity Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Ypsilanti, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-12-08",
+   "url": "https://carejobs.now/jobs/trinity-health/medical-assistant-intern-orthopaedics-ann-arbor?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant New Grad Float Pool",
+   "employer": "Corewell Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "new graduates",
+   "where": "Grand Rapids, MI",
+   "states": [
+    "MI"
+   ],
+   "specialty": "MA",
+   "posted_on": "2026-11-19",
+   "url": "https://carejobs.now/jobs/corewell-health/medical-assistant-new-grad-float-pool?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant Student - St. Louis Community College Cohort",
+   "employer": "St. Luke's Hospital (St. Louis)",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Chesterfield, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-11-24",
+   "url": "https://carejobs.now/jobs/st-lukes-hospital-st-louis/medical-assistant-student-st-louis-community-college-cohort?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant - New Graduate - Rochester, NY",
+   "employer": "Rochester Regional Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "new graduates",
+   "where": "Rochester, NY",
+   "states": [
+    "NY"
+   ],
+   "specialty": "MA",
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/rochester-regional-health/medical-assistant-new-graduate-rochester-ny?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Student Apprentice Medical Assistant / CVFM - Graystone / Full Time",
+   "employer": "Catawba Valley Health System",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Conover, NC",
+   "states": [
+    "NC"
+   ],
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/catawba-valley-health-system/student-apprentice-medical-assistant-cvfm-graystone-full-time?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Student Apprentice Medical Assistant / CVFM - Viewmont / PRN",
+   "employer": "Catawba Valley Health System",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Hickory, NC",
+   "states": [
+    "NC"
+   ],
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/catawba-valley-health-system/student-apprentice-medical-assistant-cvfm-viewmont-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Student Apprentice Medical Assistant / CVFM - Bethlehem / Full Time",
+   "employer": "Catawba Valley Health System",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Taylorsville, NC",
+   "states": [
+    "NC"
+   ],
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/catawba-valley-health-system/student-apprentice-medical-assistant-cvfm-bethlehem-full-time?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant Intern - Medical Assistant Training Program (Paid), Parma, 80 Hours - Cleveland, OH",
+   "employer": "The MetroHealth System",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Cleveland, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/the-metrohealth-system/medical-assistant-intern-medical-assistant-training-program-paid-parma-80-hours-cleveland?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Medical Assistant - Externship Applicants",
+   "employer": "Akron Children's",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Akron, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-11-24",
+   "url": "https://carejobs.now/jobs/akron-childrens/medical-assistant-externship-applicants?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "MG Medical Assistant Student - Providence, RI",
+   "employer": "Brown University Health",
+   "kinds": [
+    "medical-assistants"
+   ],
+   "for": "students",
+   "where": "Providence, RI",
+   "states": [
+    "RI"
+   ],
+   "posted_on": "2026-12-11",
+   "url": "https://carejobs.now/jobs/brown-university-health/mg-medical-assistant-student-providence-ri?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Patient Care Aide HS Student, Marshall Medical Centers North, Acute Care, PRN, Shift varies",
@@ -12231,292 +11811,6 @@
    "url": "https://carejobs.now/jobs/right-at-home-chattanooga/caregiver-healthcare-students-encouraged-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Medical Assistant – Urban Medicine Fellowship Gap Intern",
-   "employer": "Christ Health Center",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Birmingham, AL",
-   "states": [
-    "AL"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/christ-health-center/medical-assistant-urban-medicine-fellowship-gap-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant - Physician and PA Career Pathway Intern",
-   "employer": "Yale New Haven Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "New London, CT and 1 more",
-   "states": [
-    "CT",
-    "RI"
-   ],
-   "pay": "$17–$27/hr",
-   "posted_on": "2026-12-02",
-   "url": "https://carejobs.now/jobs/yale-new-haven-health/medical-assistant-physician-and-pa-career-pathway-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant Intern",
-   "employer": "Beacon Health System",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "South Bend, IN and 2 more",
-   "states": [
-    "IN"
-   ],
-   "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/beacon-health-system/medical-assistant-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant - Co-op",
-   "employer": "Beth Israel Lahey Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Chelsea, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$19.00–$21.00/hr",
-   "specialty": "MA",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-co-op?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "MG Medical Assistant Student - Dartmouth, MA",
-   "employer": "Brown University Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Dartmouth, MA",
-   "states": [
-    "MA"
-   ],
-   "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/brown-university-health/mg-medical-assistant-student-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "MG Medical Assistant Student - North Dartmouth, MA",
-   "employer": "Brown University Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "North Dartmouth, MA",
-   "states": [
-    "MA"
-   ],
-   "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/brown-university-health/mg-medical-assistant-student-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant Intern-1 - North Dartmouth, MA",
-   "employer": "Brown University Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "North Dartmouth, MA",
-   "states": [
-    "MA"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/brown-university-health/medical-assistant-intern-1-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant Intern-2 - North Dartmouth, MA",
-   "employer": "Brown University Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "North Dartmouth, MA",
-   "states": [
-    "MA"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/brown-university-health/medical-assistant-intern-2-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant Student-1 - North Dartmouth, MA",
-   "employer": "Brown University Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "North Dartmouth, MA",
-   "states": [
-    "MA"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/brown-university-health/medical-assistant-student-1-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant Student-2 - North Dartmouth, MA",
-   "employer": "Brown University Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "North Dartmouth, MA",
-   "states": [
-    "MA"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/brown-university-health/medical-assistant-student-2-north-dartmouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "3011- Medical Assistant Extern - Lansing, MI",
-   "employer": "Advanced Dermatology and Cosmetic Surgery",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Lansing, MI",
-   "states": [
-    "MI"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/advanced-dermatology-and-cosmetic-surgery/3011-medical-assistant-extern-lansing-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant Intern - Orthopaedics Ann Arbor",
-   "employer": "Trinity Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Ypsilanti, MI",
-   "states": [
-    "MI"
-   ],
-   "posted_on": "2026-12-08",
-   "url": "https://carejobs.now/jobs/trinity-health/medical-assistant-intern-orthopaedics-ann-arbor?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant New Grad Float Pool",
-   "employer": "Corewell Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "new graduates",
-   "where": "Grand Rapids, MI",
-   "states": [
-    "MI"
-   ],
-   "specialty": "MA",
-   "posted_on": "2026-11-19",
-   "url": "https://carejobs.now/jobs/corewell-health/medical-assistant-new-grad-float-pool?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant Student - St. Louis Community College Cohort",
-   "employer": "St. Luke's Hospital (St. Louis)",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Chesterfield, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/st-lukes-hospital-st-louis/medical-assistant-student-st-louis-community-college-cohort?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant - New Graduate - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "new graduates",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "specialty": "MA",
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/rochester-regional-health/medical-assistant-new-graduate-rochester-ny?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Student Apprentice Medical Assistant / CVFM - Graystone / Full Time",
-   "employer": "Catawba Valley Health System",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Conover, NC",
-   "states": [
-    "NC"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/catawba-valley-health-system/student-apprentice-medical-assistant-cvfm-graystone-full-time?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Student Apprentice Medical Assistant / CVFM - Viewmont / PRN",
-   "employer": "Catawba Valley Health System",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Hickory, NC",
-   "states": [
-    "NC"
-   ],
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/catawba-valley-health-system/student-apprentice-medical-assistant-cvfm-viewmont-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Student Apprentice Medical Assistant / CVFM - Bethlehem / Full Time",
-   "employer": "Catawba Valley Health System",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Taylorsville, NC",
-   "states": [
-    "NC"
-   ],
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/catawba-valley-health-system/student-apprentice-medical-assistant-cvfm-bethlehem-full-time?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant Intern - Medical Assistant Training Program (Paid), Parma, 80 Hours - Cleveland, OH",
-   "employer": "The MetroHealth System",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Cleveland, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/the-metrohealth-system/medical-assistant-intern-medical-assistant-training-program-paid-parma-80-hours-cleveland?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Assistant - Externship Applicants",
-   "employer": "Akron Children's",
-   "kinds": [
-    "medical-assistants"
-   ],
-   "for": "students",
-   "where": "Akron, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/akron-childrens/medical-assistant-externship-applicants?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Graduate Administrative Intern- Patient Access Organization (PAO)",
    "employer": "UCLA Health",
    "kinds": [
@@ -12618,6 +11912,20 @@
    "url": "https://carejobs.now/jobs/trihealth/pre-access-associate-prn-optional-open-to-xavier-students-only?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Transition to Practice Coordinator | FT Days",
+   "employer": "Methodist Le Bonheur Healthcare",
+   "kinds": [
+    "admin"
+   ],
+   "for": "new graduates",
+   "where": "Memphis, TN",
+   "states": [
+    "TN"
+   ],
+   "posted_on": "2026-11-30",
+   "url": "https://carejobs.now/jobs/methodist-le-bonheur-healthcare/transition-to-practice-coordinator-ft-days?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "MT/MLT Student - Lab - Staff Support",
    "employer": "Saint Bernards Medical Center",
    "kinds": [
@@ -12687,21 +11995,6 @@
    ],
    "posted_on": "2026-11-17",
    "url": "https://carejobs.now/jobs/singing-river-health-system/medical-laboratory-technician-mlt-intern-medical-laboratory-scientist-mls-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Medical Laboratory Technician (MLT) Student Extern - PRN",
-   "employer": "ECU Health",
-   "kinds": [
-    "lab"
-   ],
-   "for": "students",
-   "where": "Kenansville, NC",
-   "states": [
-    "NC"
-   ],
-   "pay": "$18.00–$23.31/hr",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/ecu-health/medical-laboratory-technician-mlt-student-extern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Med Lab Tech (MLT) Student, PRN",
