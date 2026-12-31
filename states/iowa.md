@@ -7,7 +7,7 @@ description: "16 open new graduate and student jobs outside nursing in Iowa, at 
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Therapy and rehabilitation
 
-**2 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Iowa. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Mental health and social work
 
-**3 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Iowa. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -34,11 +34,11 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Pharmacy
 
-**8 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in Iowa. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Hy-Vee | [Retail Pharmacy Intern](https://carejobs.now/jobs/hy-vee/retail-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cedar Rapids, IA and 2 more |  | Dec 28 |
+| Hy-Vee | [Retail Pharmacy Intern](https://carejobs.now/jobs/hy-vee/retail-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cedar Rapids, IA and 1 more |  | Dec 28 |
 | Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Coralville, IA and 93 more | $33.50-$82.30/hr | Dec 22 |
 | Trinity Health | [Pharmacist Intern](https://carejobs.now/jobs/trinity-health/pharmacist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | West Des Moines, IA and 1 more |  | Dec 17 |
 | UnityPoint Health | [Certified Pharmacy Technician - Pharmacist Student - Lutheran - PRN](https://carejobs.now/jobs/unitypoint-health/certified-pharmacy-technician-pharmacist-student-lutheran-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Des Moines, IA |  | Dec 16 |
@@ -49,7 +49,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Imaging
 
-**1 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Iowa. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (2), [Mental 
 
 ## Surgical technology
 
-**2 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Iowa. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/iowa?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

@@ -1,13 +1,13 @@
 ---
 title: "Speech Language Pathologist (SLP) Jobs (2027)"
-description: "38 open jobs whose title says speech language pathologist (SLP), with the place and the pay each posting states. Updated every day."
+description: "37 open jobs whose title says speech language pathologist (SLP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Speech Language Pathologist (SLP) Jobs (2027)
 
-**38 open jobs on this list whose title names this work, in 14 states. Updated Dec 30, 2026.**
+**37 open jobs on this list whose title names this work, in 13 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Speech language pathologist (SLP) jobs, all of them with filters](https://carejobs.now/occupations/speech-language-pathologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) · [All new graduate and student jobs outside nursing](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -26,7 +26,7 @@ description: "38 open jobs whose title says speech language pathologist (SLP), w
 | Aegis Therapies | [Speech Language Pathologist /CFY Fulltime](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-cfy-fulltime?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Columbus, GA |  | Dec 18 |
 | Aegis Therapies | [Speech Language Pathologist-SLP CFY or SLP-CCC - Part Time](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-cfy-or-slp-ccc-part-time?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Lincoln, MI |  | Dec 18 |
 | Aegis Therapies | [Speech Language Pathologist-SLP-CCC or SLP-CFY Fulltime](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-ccc-or-slp-cfy-fulltime?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Dowagiac, MI |  | Dec 18 |
-| Adena Health System | [Speech Pathologist (FT,100%)-CFY Adena Greenfield](https://carejobs.now/jobs/adena-health-system/speech-pathologist-ft-100-cfy-adena-greenfield?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Greenfield, OH | $37.39/hr | Dec 11 |
+| Adena Health System | [Speech Pathologist (FT,100%)-CFY avilable Adena Greenfield](https://carejobs.now/jobs/adena-health-system/speech-pathologist-ft-100-cfy-avilable-adena-greenfield?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Greenfield, OH | $37.39/hr | Dec 11 |
 | Adena Health System | [Speech Pathologist- Casual- CFY Adena Fayette Therapy](https://carejobs.now/jobs/adena-health-system/speech-pathologist-casual-cfy-adena-fayette-therapy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Washington Court House, OH | $60/hr | Dec 11 |
 | Adena Health System | [Speech Pathologist-School Setting- CFY Full time-Washington CH, Ohio](https://carejobs.now/jobs/adena-health-system/speech-pathologist-school-setting-cfy-full-time-washington-ch-ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Washington Court House, OH | $37.39/hr | Dec 11 |
 | One Therapy Network | [Mini Miracles SLP-CF](https://carejobs.now/jobs/one-therapy-network/mini-miracles-slp-cf?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Johnson City, TN |  | Dec 8 |
@@ -45,7 +45,6 @@ description: "38 open jobs whose title says speech language pathologist (SLP), w
 | Caring Angels Home Care | [Home Care SLP Clinical Fellow (CFY) $80,000.00 + 37 Days PTO + milage reimbursement + 401K Only 25 Visits Weekly](https://carejobs.now/jobs/caring-angels-home-care/home-care-slp-clinical-fellow-cfy-80-000-00-37-days-pto-milage-reimbursement-401k-only-25?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Mount Vernon, NY | $80,000/yr | Oct 29 |
 | Personal Touch Home Aides of New York | [Clinical Fellow (CFY)-Speech Language Pathologist](https://carejobs.now/jobs/personal-touch-home-aides-of-new-york/clinical-fellow-cfy-speech-language-pathologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Brooklyn, NY | $90,000-$95,000/yr | Oct 29 |
 | Personal Touch Home Aides of New York | [Speech Language Pathologist- Clinical Fellow (CFY)](https://carejobs.now/jobs/personal-touch-home-aides-of-new-york/speech-language-pathologist-clinical-fellow-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | New York, NY | $90,000-$95,000/yr | Oct 29 |
-| Riverstone Post Acute | [Speech Language Pathologist/CF SLP](https://carejobs.now/jobs/riverstone-post-acute/speech-language-pathologist-cf-slp?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Salina, KS | $48-$55/hr | Oct 29 |
 | South Mountain Rehab Center | [CF SLP](https://carejobs.now/jobs/south-mountain-rehab-center/cf-slp?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Boonsboro, MD | $42-$48/hr | Oct 29 |
 | Sterling Therapy Providers | [Speech Therapist/ Speech Language Pathologist (SLP) (CCC) or (CFY)](https://carejobs.now/jobs/sterling-therapy-providers/speech-therapist-speech-language-pathologist-slp-ccc-or-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Franconia, NH | $45-$58/hr | Oct 29 |
 | Therapy Smarts | [Speech-Language Pathologist - Clinical Fellow (CFY)](https://carejobs.now/jobs/therapy-smarts/speech-language-pathologist-clinical-fellow-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Durham, NC | $62,000-$64,000/yr | Oct 19 |

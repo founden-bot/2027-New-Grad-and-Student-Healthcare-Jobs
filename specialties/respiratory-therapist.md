@@ -5,9 +5,9 @@ description: "5 open jobs whose title says respiratory therapist (RT), with the 
 
 # Respiratory Therapist (RT) Jobs (2027)
 
-**5 open jobs on this list whose title names this work, in 5 states. Updated Dec 30, 2026.**
+**5 open jobs on this list whose title names this work, in 5 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Respiratory therapist (RT) jobs, all of them with filters](https://carejobs.now/occupations/respiratory-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list) · [All new graduate and student jobs outside nursing](../README.md) · [Other specialties](../README.md#by-specialty)
 

@@ -1,26 +1,27 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Texas (2027)"
-description: "46 open new graduate and student jobs outside nursing in Texas, at OOS Management (LBAPS), Universal Health Services, Action Behavior Centers and others, with the pay each posting states. Updated every day."
+description: "49 open new graduate and student jobs outside nursing in Texas, at OOS Management (LBAPS), Universal Health Services, Action Behavior Centers and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Texas (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Austin](../cities/austin-tx.md) (10), [Houston](../cities/houston-tx.md) (6), [Amarillo](../cities/amarillo-tx.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Mental health and social work](#mental-health-and-social-work) (17), [Pharmacy](#pharmacy) (9), [Imaging](#imaging) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (3), [Surgical technology](#surgical-technology) (2)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental health and social work](#mental-health-and-social-work) (17), [Pharmacy](#pharmacy) (11), [Imaging](#imaging) (7), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (2), [Surgical technology](#surgical-technology) (2)
 
 ## Therapy and rehabilitation
 
-**9 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**10 open in Texas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Methodist Health System (Dallas) | [Respiratory Student EXTERN - PRN](https://carejobs.now/jobs/methodist-health-system-dallas/respiratory-student-extern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dallas, Texas |  | Dec 30 |
 | MedCare Pediatric Group | [Speech-Language Pathologist Clinical Fellow – Pediatric Home Health](https://carejobs.now/jobs/medcare-pediatric/speech-language-pathologist-clinical-fellow-pediatric-home-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | East Houston, Texas and 1 more |  | Dec 29 |
 | Care Options for Kids | [Speech Language Pathologist - Clinical Fellow (CF)](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-clinical-fellow-cf?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Temple, TX and 13 more |  | Dec 17 |
 | Parkland Health | [Respiratory Care Extern](https://carejobs.now/jobs/parkland-health/respiratory-care-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | TX |  | Dec 11 |
@@ -33,7 +34,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Mental 
 
 ## Mental health and social work
 
-**17 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**17 open in Texas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -57,26 +58,29 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Mental 
 
 ## Pharmacy
 
-**9 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**11 open in Texas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Georgetown, TX and 325 more | $23.10-$42/hr | Dec 29 |
-| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Amarillo, TX and 407 more |  | Dec 29 |
-| Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dallas, TX and 24 more |  | Dec 22 |
+| Albertsons Companies | [Pharmacy Graduate Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Midland, TX and 25 more |  | Dec 30 |
+| Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Abilene, TX and 28 more |  | Dec 30 |
+| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Georgetown, TX and 328 more | $23.10-$42/hr | Dec 30 |
+| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dallas, TX and 123 more | $33.50-$82.30/hr | Dec 30 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Anthony, TX and 604 more |  | Dec 30 |
+| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Amarillo, TX and 408 more |  | Dec 30 |
 | Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lake Jackson, TX and 93 more | $33.50-$82.30/hr | Dec 22 |
 | Houston Methodist | [Pharmacy Intern - Houston, TX](https://carejobs.now/jobs/houston-methodist/pharmacy-intern-houston-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Houston, TX |  | Dec 18 |
 | Cook Children's | [Student Pharmacist](https://carejobs.now/jobs/cook-childrens/student-pharmacist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fort Worth, TX |  | Dec 6 |
 | Universal Health Services | [Pharmacist Intern PRN McAllen](https://carejobs.now/jobs/universal-health-services/pharmacist-intern-prn-mcallen?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | McAllen, TX |  | Dec 2 |
 | UTMB Health | [Pharmacy Intern - LEGACI Program - Inpatient and Specialty Pharmacies](https://carejobs.now/jobs/utmb-health/pharmacy-intern-legaci-program-inpatient-and-specialty-pharmacies?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | TX |  | Dec 1 |
-| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dallas, TX and 126 more | $33.50-$82.30/hr | Nov 26 |
 
 ## Imaging
 
-**6 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**7 open in Texas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Baylor Scott & White Health | [Imaging Student Technologist PRN](https://carejobs.now/jobs/baylor-scott-and-white-health/imaging-student-technologist-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dallas, TX |  | Dec 30 |
 | Ardent Health | [Clinical Intern MRI](https://carejobs.now/jobs/ardent-health/clinical-intern-mri?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Amarillo, TX |  | Dec 11 |
 | Universal Health Services | [Tech - Ultrasound (Student) PRN](https://carejobs.now/jobs/universal-health-services/tech-ultrasound-student-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Denison, TX |  | Dec 10 |
 | Prime Healthcare | [Student Extern - Cath Lab Tech](https://carejobs.now/jobs/prime-healthcare/student-extern-cath-lab-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Mesquite, TX |  | Dec 10 |
@@ -86,17 +90,16 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Mental 
 
 ## Optometry, nutrition and other fields
 
-**3 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Texas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Cook Children's | [Clinical Research Intern](https://carejobs.now/jobs/cook-childrens/clinical-research-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fort Worth, TX |  | Dec 28 |
-| UMC Health System | [Spiritual Care Chaplain Intern](https://carejobs.now/jobs/umc-health-system/spiritual-care-chaplain-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | TX |  | Dec 18 |
 | CHRISTUS Health | [Pediatric Audiology Extern - Pediatric Hearing Institute - San Antonio, TX](https://carejobs.now/jobs/christus-health/pediatric-audiology-extern-pediatric-hearing-institute-san-antonio-tx?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | San Antonio, TX |  | Nov 25 |
 
 ## Surgical technology
 
-**2 open in Texas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Texas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

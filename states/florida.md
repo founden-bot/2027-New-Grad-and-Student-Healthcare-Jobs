@@ -1,26 +1,27 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Florida (2027)"
-description: "47 open new graduate and student jobs outside nursing in Florida, at Harmony United Psychiatric Care, Memorial Healthcare System (South Florida), Baptist Health South Florida and others, with the pay each posting states. Updated every day."
+description: "49 open new graduate and student jobs outside nursing in Florida, at Harmony United Psychiatric Care, Memorial Healthcare System (South Florida), BayCare Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Florida (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Orlando](../cities/orlando-fl.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental health and social work](#mental-health-and-social-work) (10), [Pharmacy](#pharmacy) (9), [Imaging](#imaging) (8), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (4), [Surgical technology](#surgical-technology) (1), [Caregiving](#caregiving) (1), [Healthcare administration](#healthcare-administration) (3)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental health and social work](#mental-health-and-social-work) (10), [Pharmacy](#pharmacy) (10), [Imaging](#imaging) (8), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (4), [Surgical technology](#surgical-technology) (1), [Caregiving](#caregiving) (1), [Healthcare administration](#healthcare-administration) (3)
 
 ## Therapy and rehabilitation
 
-**11 open in Florida. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**12 open in Florida. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Memorial Healthcare System (South Florida) | [Respiratory Therapist Extern - Per Diem - MRH](https://carejobs.now/jobs/memorial-healthcare-system/respiratory-therapist-extern-per-diem-mrh?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Hollywood, FL |  | Dec 30 |
 | AdventHealth | [New Graduate Neonatal and Pediatric Respiratory Therapist](https://carejobs.now/jobs/adventhealth/new-graduate-neonatal-and-pediatric-respiratory-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Orlando, FL | $28.97-$53.88/hr | Dec 14 |
 | Select Medical | [Respiratory Therapist - New Graduate](https://carejobs.now/jobs/select-medical/respiratory-therapist-new-graduate?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Pensacola, FL and 2 more |  | Dec 12 |
 | Baptist Health South Florida | [Respiratory Therapist Intern, Respiratory Therapy, Per Diem, Varies](https://carejobs.now/jobs/baptist-health-south-florida/respiratory-therapist-intern-respiratory-therapy-per-diem-varies?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Miami, FL and 1 more |  | Dec 11 |
@@ -35,7 +36,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Mental health and social work
 
-**10 open in Florida. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**10 open in Florida. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -52,23 +53,24 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Pharmacy
 
-**9 open in Florida. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**10 open in Florida. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Jacksonville, FL and 1693 more |  | Dec 29 |
-| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lake Wales, FL and 325 more | $23.10-$42/hr | Dec 29 |
+| BayCare Health System | [Pharmacy Intern](https://carejobs.now/jobs/baycare-health-system/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Clearwater, FL and 2 more |  | Dec 30 |
+| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lake Wales, FL and 328 more | $23.10-$42/hr | Dec 30 |
+| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Sarasota, FL and 123 more | $33.50-$82.30/hr | Dec 30 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Brandon, FL and 604 more |  | Dec 30 |
 | Memorial Healthcare System (South Florida) | [Pharmacy Intern - Pharmacy - Per Diem - Flex - JDCH](https://carejobs.now/jobs/memorial-healthcare-system/pharmacy-intern-pharmacy-per-diem-flex-jdch?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Hollywood, FL |  | Dec 29 |
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Brandon, FL and 606 more |  | Dec 29 |
 | Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lakeland, FL and 21 more | $18-$31/hr | Dec 19 |
 | Select Medical | [Pharmacy Intern - PRN](https://carejobs.now/jobs/select-medical/pharmacy-intern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Tallahassee, FL and 4 more |  | Dec 15 |
 | Memorial Healthcare System (South Florida) | [Pharmacy Intern - Pharmacy - Per Diem - Days - MRHS](https://carejobs.now/jobs/memorial-healthcare-system/pharmacy-intern-pharmacy-per-diem-days-mrhs?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | FL |  | Dec 14 |
 | Baptist Health South Florida | [Pool Pharmacy Intern, Pharmacy, Per Diem, 02:30P-11P](https://carejobs.now/jobs/baptist-health-south-florida/pool-pharmacy-intern-pharmacy-per-diem-02-30p-11p?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Boca Raton, FL | $20.00/hr | Dec 7 |
-| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Sarasota, FL and 126 more | $33.50-$82.30/hr | Nov 26 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Jacksonville, FL and 1688 more |  | Oct 20 |
 
 ## Imaging
 
-**8 open in Florida. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in Florida. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -83,7 +85,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Optometry, nutrition and other fields
 
-**4 open in Florida. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Florida. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -94,7 +96,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Surgical technology
 
-**1 open in Florida. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Florida. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -102,7 +104,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Caregiving
 
-**1 open in Florida. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Florida. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -110,7 +112,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Healthcare administration
 
-**3 open in Florida. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Florida. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

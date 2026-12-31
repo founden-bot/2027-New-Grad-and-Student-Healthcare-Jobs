@@ -1,26 +1,27 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Maryland (2027)"
-description: "28 open new graduate and student jobs outside nursing in Maryland, at Adventist HealthCare, Ahead ABA, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "28 open new graduate and student jobs outside nursing in Maryland, at Adventist HealthCare, Ahead ABA, University of Maryland Medical System and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Maryland (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Baltimore](../cities/baltimore-md.md) (6), [Rockville](../cities/rockville-md.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (15), [Mental health and social work](#mental-health-and-social-work) (8), [Pharmacy](#pharmacy) (4), [Surgical technology](#surgical-technology) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (16), [Mental health and social work](#mental-health-and-social-work) (8), [Pharmacy](#pharmacy) (3), [Surgical technology](#surgical-technology) (1)
 
 ## Therapy and rehabilitation
 
-**15 open in Maryland. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/maryland?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**16 open in Maryland. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/maryland?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| University of Maryland Medical System | [Respiratory Intern PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/respiratory-intern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Baltimore, MD |  | Dec 31 |
 | FOX Rehabilitation | [Physical Therapist (New Grad Mentor Program) -Greater Odenton, MD](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-new-grad-mentor-program-greater-odenton-md?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Greater Odenton, MD |  | Dec 24 |
 | BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Baltimore, MD and 15 more |  | Dec 11 |
 | BAYADA Home Health Care | [New Grad Physical Therapist- Home Health Visits](https://carejobs.now/jobs/bayada/new-grad-physical-therapist-home-health-visits?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Gaithersburg, MD | $82,680-$98,280/yr | Dec 11 |
@@ -39,7 +40,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (15), [Mental
 
 ## Mental health and social work
 
-**8 open in Maryland. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/maryland?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in Maryland. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/maryland?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -54,18 +55,17 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (15), [Mental
 
 ## Pharmacy
 
-**4 open in Maryland. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/maryland?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Maryland. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/maryland?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Baltimore, MD and 1693 more |  | Dec 29 |
-| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Baltimore, MD and 325 more | $23.10-$42/hr | Dec 29 |
 | Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Columbia, MD and 21 more | $18-$31/hr | Dec 19 |
 | Johns Hopkins Medicine | [Pharmacy Intern Transplant - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/pharmacy-intern-transplant-baltimore-md?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Baltimore, MD | $18/hr | Nov 25 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Baltimore, MD and 1688 more |  | Oct 20 |
 
 ## Surgical technology
 
-**1 open in Maryland. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/maryland?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Maryland. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/maryland?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

@@ -1,21 +1,21 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Mississippi (2027)"
-description: "11 open new graduate and student jobs outside nursing in Mississippi, at Singing River Health System, American Addiction Centers, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
+description: "10 open new graduate and student jobs outside nursing in Mississippi, at Singing River Health System, American Addiction Centers, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Mississippi (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental health and social work](#mental-health-and-social-work) (1), [Pharmacy](#pharmacy) (2), [Imaging](#imaging) (3), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Surgical technology](#surgical-technology) (1), [Laboratory](#laboratory) (2)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental health and social work](#mental-health-and-social-work) (1), [Pharmacy](#pharmacy) (2), [Imaging](#imaging) (3), [Surgical technology](#surgical-technology) (1), [Laboratory](#laboratory) (2)
 
 ## Therapy and rehabilitation
 
-**1 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Mental health and social work
 
-**1 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -31,16 +31,16 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Pharmacy
 
-**2 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Brandon, MS and 606 more |  | Dec 29 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Brandon, MS and 604 more |  | Dec 30 |
 | Ochsner Health | [Pharmacist Student - OMC Hancock - PRN](https://carejobs.now/jobs/ochsner-health/pharmacist-student-omc-hancock-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bay St. Louis, MS |  | Nov 18 |
 
 ## Imaging
 
-**3 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -48,17 +48,9 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 | Baptist Memorial Health Care | [Technologist-Radiology Student](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-radiology-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Oxford, MS and 5 more |  | Nov 19 |
 | Singing River Health System | [CT Tech Intern](https://carejobs.now/jobs/singing-river-health-system/ct-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Gulfport, MS |  | Nov 17 |
 
-## Optometry, nutrition and other fields
-
-**1 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
-
-| Employer | Job | For | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|---|
-| Fresenius Medical Care | [Student Dietitian Clinical Placement - Starkville, MS](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-starkville-ms?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Starkville, MS |  | Dec 9 |
-
 ## Surgical technology
 
-**1 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -66,7 +58,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Laboratory
 
-**2 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/mississippi?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

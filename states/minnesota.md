@@ -7,7 +7,7 @@ description: "23 open new graduate and student jobs outside nursing in Minnesota
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Therapy and rehabilitation
 
-**6 open in Minnesota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Minnesota. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -25,12 +25,12 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 | Benedictine | [Physical Therapist (PT) - New Grads Welcome!](https://carejobs.now/jobs/benedictine/physical-therapist-pt-new-grads-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Winona, MN | $40-$54/hr | Dec 12 |
 | Mayo Clinic | [Undergraduate Intern - Clinical Exercise Physiologist - Cardiac](https://carejobs.now/jobs/mayo-clinic/undergraduate-intern-clinical-exercise-physiologist-cardiac?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Rochester, MN | $18.50/hr | Dec 11 |
 | Essentia Health | [Respiratory Care Intern - Duluth, MN](https://carejobs.now/jobs/essentia-health/respiratory-care-intern-duluth-mn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Duluth, MN |  | Nov 25 |
-| Evolve Therapy Services | [Occupational Therapist (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grad-friendly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Rochester, MN and 2 more | $40-$70/hr | Nov 19 |
+| Evolve Therapy Services | [Occupational Therapist (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grad-friendly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Rochester, MN and 1 more | $40-$70/hr | Nov 19 |
 | FOX Rehabilitation | [Physical Therapist (New Grad Mentor Program) - Greater Inver Grove Heights, MN](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-new-grad-mentor-program-greater-inver-grove-heights-mn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | MN | $60,000-$105,000/yr | Nov 17 |
 
 ## Mental health and social work
 
-**2 open in Minnesota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Minnesota. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -39,11 +39,11 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Pharmacy
 
-**8 open in Minnesota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in Minnesota. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | St. Anthony, MN and 407 more |  | Dec 29 |
+| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | St. Anthony, MN and 408 more |  | Dec 30 |
 | Hennepin Healthcare | [Pharmacist Intern - MTM Pharmacy](https://carejobs.now/jobs/hennepin-healthcare/pharmacist-intern-mtm-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Minneapolis, MN | $21.39-$24.68/hr | Dec 23 |
 | Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Duluth, MN and 93 more | $33.50-$82.30/hr | Dec 22 |
 | Fairview Health Services | [Student Pharmacist](https://carejobs.now/jobs/fairview-health-services/student-pharmacist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Maple Grove, MN and 1 more | $24-$26/hr | Dec 9 |
@@ -54,7 +54,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Imaging
 
-**2 open in Minnesota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Minnesota. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Optometry, nutrition and other fields
 
-**2 open in Minnesota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Minnesota. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Surgical technology
 
-**1 open in Minnesota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Minnesota. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -80,7 +80,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Caregiving
 
-**2 open in Minnesota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Minnesota. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

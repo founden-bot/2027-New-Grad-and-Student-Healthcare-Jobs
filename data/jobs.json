@@ -1,8 +1,8 @@
 {
  "source": "CareJobs.Now (https://carejobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-30",
- "note": "\"Posted on\" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.",
+ "updated": "2026-12-31",
+ "note": "\"Posted on\" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.",
  "open_jobs_by_state": {
   "Alabama": {
    "therapy-rehab": 6,
@@ -18,22 +18,22 @@
   "Arizona": {
    "therapy-rehab": 3,
    "mental-health": 2,
-   "pharmacy": 9,
+   "pharmacy": 8,
    "allied-health": 1
   },
   "Arkansas": {
    "therapy-rehab": 1,
    "mental-health": 1,
-   "pharmacy": 6,
+   "pharmacy": 5,
    "imaging": 3,
    "lab": 1
   },
   "California": {
    "therapy-rehab": 11,
-   "mental-health": 2,
+   "mental-health": 3,
    "pharmacy": 19,
    "imaging": 1,
-   "allied-health": 1,
+   "allied-health": 2,
    "caregivers": 8,
    "admin": 2,
    "dental": 2
@@ -55,16 +55,15 @@
   },
   "Delaware": {
    "therapy-rehab": 3,
-   "pharmacy": 1,
-   "allied-health": 1
+   "pharmacy": 1
   },
   "District of Columbia": {
-   "pharmacy": 3
+   "pharmacy": 2
   },
   "Florida": {
-   "therapy-rehab": 11,
+   "therapy-rehab": 12,
    "mental-health": 10,
-   "pharmacy": 9,
+   "pharmacy": 10,
    "imaging": 8,
    "allied-health": 4,
    "surgical-techs": 1,
@@ -91,10 +90,11 @@
    "imaging": 1
   },
   "Illinois": {
-   "mental-health": 8,
-   "pharmacy": 9,
+   "mental-health": 9,
+   "pharmacy": 8,
    "imaging": 3,
    "allied-health": 1,
+   "surgical-techs": 1,
    "lab": 2
   },
   "Indiana": {
@@ -102,7 +102,7 @@
    "pharmacy": 9,
    "imaging": 8,
    "allied-health": 2,
-   "surgical-techs": 2,
+   "surgical-techs": 3,
    "medical-assistants": 1
   },
   "Iowa": {
@@ -113,7 +113,7 @@
    "surgical-techs": 2
   },
   "Kansas": {
-   "therapy-rehab": 2,
+   "therapy-rehab": 1,
    "pharmacy": 3,
    "imaging": 2,
    "surgical-techs": 1
@@ -121,26 +121,26 @@
   "Kentucky": {
    "therapy-rehab": 6,
    "mental-health": 2,
-   "pharmacy": 4,
+   "pharmacy": 3,
    "imaging": 3,
    "allied-health": 2
   },
   "Louisiana": {
    "mental-health": 2,
-   "pharmacy": 3,
+   "pharmacy": 2,
    "imaging": 1
   },
   "Maine": {
    "pharmacy": 1
   },
   "Maryland": {
-   "therapy-rehab": 15,
+   "therapy-rehab": 16,
    "mental-health": 8,
-   "pharmacy": 4,
+   "pharmacy": 3,
    "surgical-techs": 1
   },
   "Massachusetts": {
-   "therapy-rehab": 10,
+   "therapy-rehab": 9,
    "mental-health": 2,
    "pharmacy": 6,
    "allied-health": 1,
@@ -149,8 +149,7 @@
   "Michigan": {
    "therapy-rehab": 9,
    "pharmacy": 9,
-   "imaging": 3,
-   "allied-health": 1,
+   "imaging": 4,
    "surgical-techs": 1,
    "medical-assistants": 3
   },
@@ -168,7 +167,6 @@
    "mental-health": 1,
    "pharmacy": 2,
    "imaging": 3,
-   "allied-health": 1,
    "surgical-techs": 1,
    "lab": 2
   },
@@ -176,8 +174,8 @@
    "therapy-rehab": 6,
    "mental-health": 1,
    "pharmacy": 8,
-   "imaging": 10,
-   "surgical-techs": 3,
+   "imaging": 11,
+   "surgical-techs": 1,
    "medical-assistants": 1
   },
   "Montana": {
@@ -201,7 +199,7 @@
   "New Jersey": {
    "therapy-rehab": 2,
    "mental-health": 9,
-   "pharmacy": 3,
+   "pharmacy": 2,
    "allied-health": 1,
    "dental": 1,
    "emts-paramedics": 1
@@ -209,13 +207,13 @@
   "New Mexico": {
    "therapy-rehab": 1,
    "mental-health": 5,
-   "pharmacy": 1,
+   "pharmacy": 3,
    "dental": 2
   },
   "New York": {
    "therapy-rehab": 22,
-   "mental-health": 25,
-   "pharmacy": 9,
+   "mental-health": 27,
+   "pharmacy": 7,
    "allied-health": 1,
    "surgical-techs": 2,
    "medical-assistants": 1
@@ -237,29 +235,29 @@
   "Ohio": {
    "therapy-rehab": 18,
    "mental-health": 3,
-   "pharmacy": 34,
-   "imaging": 6,
+   "pharmacy": 36,
+   "imaging": 7,
    "allied-health": 4,
    "medical-assistants": 2,
-   "caregivers": 2,
+   "caregivers": 1,
    "admin": 1
   },
   "Oklahoma": {
    "therapy-rehab": 3,
-   "pharmacy": 1,
+   "pharmacy": 2,
    "imaging": 6
   },
   "Oregon": {
    "therapy-rehab": 2,
    "mental-health": 1,
-   "pharmacy": 5,
+   "pharmacy": 4,
    "imaging": 1
   },
   "Pennsylvania": {
    "therapy-rehab": 22,
    "mental-health": 1,
-   "pharmacy": 15,
-   "imaging": 12,
+   "pharmacy": 16,
+   "imaging": 11,
    "allied-health": 1,
    "emts-paramedics": 1
   },
@@ -268,13 +266,13 @@
    "medical-assistants": 2
   },
   "South Carolina": {
-   "therapy-rehab": 11,
+   "therapy-rehab": 12,
    "pharmacy": 6,
    "surgical-techs": 2
   },
   "South Dakota": {
    "mental-health": 1,
-   "pharmacy": 4,
+   "pharmacy": 1,
    "allied-health": 2
   },
   "Tennessee": {
@@ -286,15 +284,15 @@
    "admin": 1
   },
   "Texas": {
-   "therapy-rehab": 9,
+   "therapy-rehab": 10,
    "mental-health": 17,
-   "pharmacy": 9,
-   "imaging": 6,
-   "allied-health": 3,
+   "pharmacy": 11,
+   "imaging": 7,
+   "allied-health": 2,
    "surgical-techs": 2
   },
   "Utah": {
-   "mental-health": 19,
+   "mental-health": 18,
    "pharmacy": 4
   },
   "Vermont": {
@@ -303,22 +301,22 @@
   "Virginia": {
    "therapy-rehab": 10,
    "mental-health": 8,
-   "pharmacy": 3,
+   "pharmacy": 2,
    "imaging": 6,
    "allied-health": 1,
    "surgical-techs": 1
   },
   "Washington": {
    "therapy-rehab": 1,
-   "pharmacy": 5,
-   "imaging": 1,
+   "pharmacy": 4,
+   "imaging": 2,
    "allied-health": 2,
    "surgical-techs": 1,
    "dental": 1
   },
   "West Virginia": {
    "therapy-rehab": 2,
-   "pharmacy": 2,
+   "pharmacy": 1,
    "imaging": 2,
    "surgical-techs": 1
   },
@@ -326,8 +324,8 @@
    "therapy-rehab": 12,
    "mental-health": 1,
    "pharmacy": 11,
-   "imaging": 14,
-   "allied-health": 7,
+   "imaging": 13,
+   "allied-health": 8,
    "surgical-techs": 4
   },
   "Wyoming": {
@@ -420,6 +418,20 @@
    "url": "https://carejobs.now/jobs/chs-community-health-systems/student-respiratory-tech-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Respiratory Therapy Student - Second Year PRN",
+   "employer": "LifePoint Health",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "students",
+   "where": "Lake Havasu City, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/lifepoint-health/respiratory-therapy-student-second-year-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "New Grad Physical Therapist, Home Health",
    "employer": "BAYADA Home Health Care",
    "kinds": [
@@ -453,20 +465,6 @@
    "specialty": "PT",
    "posted_on": "2026-12-11",
    "url": "https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Respiratory Therapy Student - Second Year",
-   "employer": "LifePoint Health",
-   "kinds": [
-    "therapy-rehab"
-   ],
-   "for": "students",
-   "where": "Lake Havasu City, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-12-02",
-   "url": "https://carejobs.now/jobs/lifepoint-health/respiratory-therapy-student-second-year?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Intern-Respiratory II",
@@ -938,10 +936,9 @@
     "therapy-rehab"
    ],
    "for": "new graduates",
-   "where": "Old Saybrook, CT and 2 more",
+   "where": "Old Saybrook, CT and 1 more",
    "states": [
     "CT",
-    "MA",
     "MN"
    ],
    "pay": "$40–$70/hr",
@@ -1029,6 +1026,20 @@
    "pay": "$40–$55/hr",
    "posted_on": "2026-11-17",
    "url": "https://carejobs.now/jobs/genesis-healthcare/speech-therapist-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Respiratory Therapist Extern - Per Diem - MRH",
+   "employer": "Memorial Healthcare System (South Florida)",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "students",
+   "where": "Hollywood, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/memorial-healthcare-system/respiratory-therapist-extern-per-diem-mrh?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "New Graduate Neonatal and Pediatric Respiratory Therapist",
@@ -1333,22 +1344,6 @@
    "url": "https://carejobs.now/jobs/prime-healthcare/student-respiratory-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Speech Language Pathologist/CF SLP",
-   "employer": "Riverstone Post Acute",
-   "kinds": [
-    "therapy-rehab"
-   ],
-   "for": "new graduates",
-   "where": "Salina, KS",
-   "states": [
-    "KS"
-   ],
-   "pay": "$48–$55/hr",
-   "specialty": "SLP",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/riverstone-post-acute/speech-language-pathologist-cf-slp?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Respiratory Intern",
    "employer": "UK King's Daughters",
    "kinds": [
@@ -1403,6 +1398,20 @@
    ],
    "posted_on": "2026-11-18",
    "url": "https://carejobs.now/jobs/mercy-health-ohio-kentucky/student-respiratory-therapist-lourdes-hospital-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Respiratory Intern PRN",
+   "employer": "University of Maryland Medical System",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "students",
+   "where": "Baltimore, MD",
+   "states": [
+    "MD"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://carejobs.now/jobs/university-of-maryland-medical-system/respiratory-intern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Physical Therapist (New Grad Mentor Program) -Greater Odenton, MD",
@@ -2280,6 +2289,7 @@
    "states": [
     "NY"
    ],
+   "pay": "$65–$68/hr",
    "posted_on": "2026-12-02",
    "url": "https://carejobs.now/jobs/theracare-of-new-york/clinical-fellow-cf-slp-queens-ny?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
@@ -2338,11 +2348,11 @@
     "therapy-rehab"
    ],
    "for": "new graduates",
-   "where": "Bronx, NY",
+   "where": "Bronx, NY and 1 more",
    "states": [
     "NY"
    ],
-   "pay": "$80–$135/hr",
+   "pay": "$60–$135/hr",
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/all-about-kids/licensed-speech-language-pathologist-or-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
@@ -2703,7 +2713,7 @@
    "url": "https://carejobs.now/jobs/the-christ-hospital-health-network/respiratory-therapy-student-main-respiratory-therapy-full-time-varies-cincinnati-oh?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Speech Pathologist (FT,100%)-CFY Adena Greenfield",
+   "title": "Speech Pathologist (FT,100%)-CFY avilable Adena Greenfield",
    "employer": "Adena Health System",
    "kinds": [
     "therapy-rehab"
@@ -2716,7 +2726,7 @@
    "pay": "$37.39/hr",
    "specialty": "SLP",
    "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/adena-health-system/speech-pathologist-ft-100-cfy-adena-greenfield?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+   "url": "https://carejobs.now/jobs/adena-health-system/speech-pathologist-ft-100-cfy-avilable-adena-greenfield?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Speech Pathologist-School Setting- CFY Full time-Washington CH, Ohio",
@@ -2851,6 +2861,21 @@
    ],
    "posted_on": "2026-11-11",
    "url": "https://carejobs.now/jobs/cascadia-healthcare/cf-speech-language-pathologist-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Respiratory Care Intern",
+   "employer": "UPMC",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "students",
+   "where": "Pittsburgh, PA and 1 more",
+   "states": [
+    "PA"
+   ],
+   "pay": "$19.95/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/upmc/respiratory-care-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "New Grad Physical Therapist, PT, Home Health",
@@ -3049,21 +3074,6 @@
    "url": "https://carejobs.now/jobs/nationwide-healthcare-services/physical-therapy-assistant-new-grads-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Respiratory Care Intern",
-   "employer": "UPMC",
-   "kinds": [
-    "therapy-rehab"
-   ],
-   "for": "students",
-   "where": "Farrell, PA",
-   "states": [
-    "PA"
-   ],
-   "pay": "$19.95/hr",
-   "posted_on": "2026-10-10",
-   "url": "https://carejobs.now/jobs/upmc/respiratory-care-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Physical Therapy Resident-Geriatric",
    "employer": "UPMC",
    "kinds": [
@@ -3240,6 +3250,22 @@
    "url": "https://carejobs.now/jobs/spartanburg-regional-healthcare-system/respiratory-care-associate-prn-student?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Occupational Therapist (New Grad Mentor Program) - Charleston, SC",
+   "employer": "FOX Rehabilitation",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "new graduates",
+   "where": "Charleston, SC",
+   "states": [
+    "SC"
+   ],
+   "pay": "$70,000–$101,000/yr",
+   "specialty": "OT",
+   "posted_on": "2026-11-17",
+   "url": "https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-new-grad-mentor-program-charleston-sc?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Occupational Therapist (New Grad Mentor Program) - Summerville, SC",
    "employer": "FOX Rehabilitation",
    "kinds": [
@@ -3372,6 +3398,20 @@
    ],
    "posted_on": "2026-12-07",
    "url": "https://carejobs.now/jobs/east-tennessee-childrens-hospital/respiratory-care-intern-part-time-evenings?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Respiratory Student EXTERN - PRN",
+   "employer": "Methodist Health System (Dallas)",
+   "kinds": [
+    "therapy-rehab"
+   ],
+   "for": "students",
+   "where": "Dallas, Texas",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/methodist-health-system-dallas/respiratory-student-extern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Speech-Language Pathologist Clinical Fellow – Pediatric Home Health",
@@ -3787,6 +3827,20 @@
    ],
    "posted_on": "2026-12-03",
    "url": "https://carejobs.now/jobs/universal-health-services/therapist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Intern Pre Licensed Therapist",
+   "employer": "Clarvida",
+   "kinds": [
+    "mental-health"
+   ],
+   "for": "students",
+   "where": "Tehachapi, CA",
+   "states": [
+    "CA"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/clarvida/intern-pre-licensed-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "ACTIVITY THERAPIST - Intern",
@@ -4222,7 +4276,7 @@
    "states": [
     "GA"
    ],
-   "posted_on": "2026-12-11",
+   "posted_on": "2026-12-13",
    "url": "https://carejobs.now/jobs/childrens-healthcare-of-atlanta/behavioral-mental-health-project-portfolio-team-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
@@ -4283,6 +4337,20 @@
    "pay": "$20/hr",
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/paradigm-treatment-centers/intern-therapist-idaho?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Clinical Therapist Internship - Oak Park, IL",
+   "employer": "Innovative Counseling Partners",
+   "kinds": [
+    "mental-health"
+   ],
+   "for": "students",
+   "where": "Oak Park, IL",
+   "states": [
+    "IL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/innovative-counseling-partners/clinical-therapist-internship-oak-park-il?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Family Therapist Intern",
@@ -4606,21 +4674,6 @@
    "url": "https://carejobs.now/jobs/advanced-behavioral-health/therapist-paid-clinical-internship?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Mental Health Therapist Internship",
-   "employer": "Sevita",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Brockton, MA and 4 more",
-   "states": [
-    "MA"
-   ],
-   "pay": "$15/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/sevita/mental-health-therapist-internship?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "2026 BHC 2nd year Internship Opportunity Behavioral Health Center",
    "employer": "Family Service Association - Fall River",
    "kinds": [
@@ -4633,6 +4686,21 @@
    ],
    "posted_on": "2026-12-09",
    "url": "https://carejobs.now/jobs/family-service-association-fall-river/2026-bhc-2nd-year-internship-opportunity-behavioral-health-center?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Mental Health Therapist Internship",
+   "employer": "Sevita",
+   "kinds": [
+    "mental-health"
+   ],
+   "for": "students",
+   "where": "Weymouth, MA and 4 more",
+   "states": [
+    "MA"
+   ],
+   "pay": "$15/hr",
+   "posted_on": "2026-11-26",
+   "url": "https://carejobs.now/jobs/sevita/mental-health-therapist-internship?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Mental Health Professional Intern – Redleaf Center/Mother-Baby Program",
@@ -5267,6 +5335,34 @@
    "url": "https://carejobs.now/jobs/synergy-homecare-new-york-ny/social-worker-recent-graduates-welcome-for-home-care-agency?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Clinical Internship/Externship 2027-2028 - Mental Health Counseling Track",
+   "employer": "Manhattan Psychology Group",
+   "kinds": [
+    "mental-health"
+   ],
+   "for": "students",
+   "where": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "posted_on": "2026-10-23",
+   "url": "https://carejobs.now/jobs/manhattan-psychology-group/clinical-internship-externship-2027-2028-mental-health-counseling-track?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Clinical Internship/Externship 2027-2028 - Mental Health Counseling Track",
+   "employer": "ARC Health Partners",
+   "kinds": [
+    "mental-health"
+   ],
+   "for": "students",
+   "where": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "posted_on": "2026-10-23",
+   "url": "https://carejobs.now/jobs/arc-health-partners/clinical-internship-externship-2027-2028-mental-health-counseling-track?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "New Graduate Primary Therapist - Rochester, NY",
    "employer": "Rochester Regional Health",
    "kinds": [
@@ -5885,21 +5981,6 @@
    "url": "https://carejobs.now/jobs/valley-behavioral-health/clinical-internship-behavioral-health-services?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Students Welcome: Part Time Behavior Technician in Clearfield, UT",
-   "employer": "OOS Management (LBAPS)",
-   "kinds": [
-    "mental-health"
-   ],
-   "for": "students",
-   "where": "Clearfield, UT and 1 more",
-   "states": [
-    "UT"
-   ],
-   "pay": "$22.00–$25.00/hr",
-   "posted_on": "2026-11-15",
-   "url": "https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-clearfield-ut?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Paid Therapist Internship",
    "employer": "Odyssey House",
    "kinds": [
@@ -6102,52 +6183,122 @@
     "pharmacy"
    ],
    "for": "students",
-   "where": "Anchorage, AK and 606 more",
+   "where": "Anchorage, AK and 604 more",
    "states": [
     "AK",
     "AZ",
     "CA",
     "FL",
     "GA",
-    "LA",
     "MA",
     "MS",
     "NJ",
     "NM",
     "NY",
     "OH",
+    "OK",
     "OR",
     "RI",
     "TN",
+    "TX",
     "WI"
    ],
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Pharmacy Intern",
-   "employer": "CVS Health",
+   "title": "Pharmacy Graduate Intern",
+   "employer": "Albertsons Companies",
    "kinds": [
     "pharmacy"
    ],
    "for": "students",
-   "where": "Phoenix, AZ and 1693 more",
+   "where": "Flagstaff, AZ and 25 more",
+   "states": [
+    "AZ",
+    "CA",
+    "CO",
+    "ID",
+    "MT",
+    "NE",
+    "NM",
+    "OR",
+    "TX",
+    "UT"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Student Intern",
+   "employer": "Albertsons Companies",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Scottsdale, AZ and 28 more",
+   "states": [
+    "AZ",
+    "CA",
+    "CO",
+    "ID",
+    "LA",
+    "MT",
+    "NM",
+    "TX",
+    "WA"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Graduate Intern (Non-US Education)",
+   "employer": "Walgreens",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Glendale, AZ and 123 more",
    "states": [
     "AZ",
     "CA",
     "FL",
+    "IL",
+    "IN",
+    "MA",
+    "NC",
+    "NJ",
+    "OR",
+    "TX",
+    "WI"
+   ],
+   "pay": "$33.50–$82.30/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern Grad",
+   "employer": "Walgreens",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Phoenix, AZ and 408 more",
+   "states": [
+    "AZ",
+    "CA",
+    "CT",
     "GA",
     "IL",
-    "MA",
-    "MD",
+    "ME",
+    "MN",
     "MO",
-    "NC",
-    "NY",
-    "SC",
-    "VA"
+    "PA",
+    "TX",
+    "WA"
    ],
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Technician Extern - Unpaid",
@@ -6162,50 +6313,6 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/humana/pharmacy-technician-extern-unpaid?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Pharmacy Intern Grad",
-   "employer": "Walgreens",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Phoenix, AZ and 407 more",
-   "states": [
-    "AZ",
-    "CA",
-    "CT",
-    "GA",
-    "IL",
-    "ME",
-    "MN",
-    "MO",
-    "TX",
-    "WA"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Pharmacy Student Intern",
-   "employer": "Albertsons Companies",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Scottsdale, AZ and 24 more",
-   "states": [
-    "AZ",
-    "CA",
-    "CO",
-    "ID",
-    "LA",
-    "MT",
-    "TX",
-    "WA"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern - PRN",
@@ -6226,54 +6333,6 @@
    "url": "https://carejobs.now/jobs/select-medical/pharmacy-intern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Pharmacy Graduate Intern",
-   "employer": "Albertsons Companies",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Peoria, AZ and 18 more",
-   "states": [
-    "AZ",
-    "CA",
-    "CO",
-    "ID",
-    "IL",
-    "MT",
-    "NE",
-    "OR",
-    "UT"
-   ],
-   "posted_on": "2026-12-08",
-   "url": "https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Pharmacy Graduate Intern (Non-US Education)",
-   "employer": "Walgreens",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Glendale, AZ and 126 more",
-   "states": [
-    "AZ",
-    "CA",
-    "DC",
-    "FL",
-    "IL",
-    "IN",
-    "MA",
-    "NC",
-    "NJ",
-    "OR",
-    "TX",
-    "WI"
-   ],
-   "pay": "$33.50–$82.30/hr",
-   "posted_on": "2026-11-26",
-   "url": "https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Pharmacy Extern",
    "employer": "Baptist Health (Arkansas)",
    "kinds": [
@@ -6286,20 +6345,6 @@
    ],
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/baptist-health-arkansas/pharmacy-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Pharmacy Intern",
-   "employer": "Arkansas Children's",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Little Rock, AR",
-   "states": [
-    "AR"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/arkansas-childrens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Summer Pharmacy Intern",
@@ -6376,20 +6421,14 @@
     "pharmacy"
    ],
    "for": "students",
-   "where": "Rohnert Park, CA and 679 more",
+   "where": "Rohnert Park, CA and 692 more",
    "states": [
     "CA",
     "IN",
-    "KY",
     "NC",
-    "NJ",
-    "NY",
-    "OR",
-    "VA",
-    "WA",
-    "WV"
+    "OH"
    ],
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
@@ -6399,13 +6438,12 @@
     "pharmacy"
    ],
    "for": "students",
-   "where": "Arroyo Grande, CA and 325 more",
+   "where": "Arroyo Grande, CA and 328 more",
    "states": [
     "CA",
     "FL",
     "GA",
     "IL",
-    "MD",
     "NC",
     "NY",
     "OH",
@@ -6414,7 +6452,7 @@
     "TX"
    ],
    "pay": "$23.10–$42/hr",
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
@@ -6424,7 +6462,7 @@
     "pharmacy"
    ],
    "for": "students",
-   "where": "South San Francisco, CA and 3 more",
+   "where": "South San Francisco, CA and 2 more",
    "states": [
     "CA"
    ],
@@ -6581,6 +6619,31 @@
    "url": "https://carejobs.now/jobs/memorialcare/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Pharmacy Intern",
+   "employer": "CVS Health",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Anaheim, CA and 1688 more",
+   "states": [
+    "CA",
+    "FL",
+    "GA",
+    "IL",
+    "MA",
+    "MD",
+    "MO",
+    "NC",
+    "NY",
+    "OH",
+    "SC",
+    "VA"
+   ],
+   "posted_on": "2026-10-20",
+   "url": "https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Hospital Inpatient Pharmacy Intern",
    "employer": "Intermountain Health",
    "kinds": [
@@ -6683,6 +6746,20 @@
    "pay": "$20.83–$34.71/hr",
    "posted_on": "2026-12-02",
    "url": "https://carejobs.now/jobs/childrens-national-hospital/pharmacy-intern-prn-as-needed?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern",
+   "employer": "BayCare Health System",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Clearwater, FL and 2 more",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/baycare-health-system/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern - Pharmacy - Per Diem - Flex - JDCH",
@@ -6874,7 +6951,7 @@
     "pharmacy"
    ],
    "for": "students",
-   "where": "Fort Wayne, IN and 38 more",
+   "where": "Beech Grove, IN and 38 more",
    "states": [
     "IN",
     "OH"
@@ -6890,11 +6967,10 @@
     "pharmacy"
    ],
    "for": "students",
-   "where": "Cedar Rapids, IA and 2 more",
+   "where": "Cedar Rapids, IA and 1 more",
    "states": [
     "IA",
-    "KS",
-    "NE"
+    "KS"
    ],
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/hy-vee/retail-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
@@ -7104,6 +7180,20 @@
    "url": "https://carejobs.now/jobs/southcoast-health-system/pharmacist-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Pharmacy Intern - Burton, MI",
+   "employer": "Meijer",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Burton, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/meijer/pharmacy-intern-burton-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Pharmacy Intern - Bad Axe, MI",
    "employer": "Meijer",
    "kinds": [
@@ -7188,20 +7278,6 @@
    "pay": "$33.50–$45.30/hr",
    "posted_on": "2026-11-18",
    "url": "https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education-55k-sign-on-bonus?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Pharmacy Intern - Battle Creek, MI",
-   "employer": "Meijer",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Battle Creek, MI",
-   "states": [
-    "MI"
-   ],
-   "posted_on": "2026-11-16",
-   "url": "https://carejobs.now/jobs/meijer/pharmacy-intern-battle-creek-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacist Intern - MTM Pharmacy",
@@ -7379,6 +7455,21 @@
    "url": "https://carejobs.now/jobs/bjc-healthcare/pharmacy-student-p2?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "New Grads and Retail Pharmacists Welcome - FT Inpatient Pharmacist - Central Nebraska Hospital - North Platte, NE",
+   "employer": "CompHealth",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "new graduates",
+   "where": "North Platte, NE",
+   "states": [
+    "NE"
+   ],
+   "specialty": "Clinical pharmacist",
+   "posted_on": "2026-11-23",
+   "url": "https://carejobs.now/jobs/comphealth/new-grads-and-retail-pharmacists-welcome-ft-inpatient-pharmacist-central-nebraska?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Student Intern (Per Diem) Pharmacy",
    "employer": "Universal Health Services",
    "kinds": [
@@ -7407,21 +7498,6 @@
    "pay": "$39.78/hr",
    "posted_on": "2026-12-22",
    "url": "https://carejobs.now/jobs/nyu-langone-health/pharmacy-intern-manhattan-langone-orthopedic-center?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Pharmacy Intern",
-   "employer": "NYU Langone Health",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "New York, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$39.78/hr",
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/nyu-langone-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern - Specialty Pharmacy",
@@ -7565,6 +7641,20 @@
    ],
    "posted_on": "2026-11-25",
    "url": "https://carejobs.now/jobs/vibra-healthcare/pharmacy-intern-part-time?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern - Springfield Regional Medical Center - PRN",
+   "employer": "Mercy Health (Ohio and Kentucky)",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Springfield, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/mercy-health-ohio-kentucky/pharmacy-intern-springfield-regional-medical-center-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern",
@@ -7864,20 +7954,6 @@
    "url": "https://carejobs.now/jobs/avita-health-system/inpatient-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Pharmacy Intern - Summer 2027",
-   "employer": "Cleveland Clinic",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Avon, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-11-21",
-   "url": "https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern-summer-2027?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Pharmacy Intern - Medication Reconciliation",
    "employer": "OhioHealth",
    "kinds": [
@@ -7961,6 +8037,20 @@
    "pay": "$34.67/hr",
    "posted_on": "2026-12-10",
    "url": "https://carejobs.now/jobs/legacy-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Pharmacy Intern - Pittsburgh, PA",
+   "employer": "Allegheny Health Network",
+   "kinds": [
+    "pharmacy"
+   ],
+   "for": "students",
+   "where": "Pittsburgh, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/allegheny-health-network/pharmacy-intern-pittsburgh-pa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern, Chartwell Infusion Pharmacy",
@@ -8094,20 +8184,6 @@
    "url": "https://carejobs.now/jobs/upmc/pharmacy-intern-pharmacy-students-encouraged-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Pharmacy Intern - Pittsburgh, PA",
-   "employer": "Allegheny Health Network",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Pittsburgh, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/allegheny-health-network/pharmacy-intern-pittsburgh-pa?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Pharmacy Intern - Monroeville, PA",
    "employer": "Allegheny Health Network",
    "kinds": [
@@ -8205,49 +8281,6 @@
    ],
    "posted_on": "2026-12-22",
    "url": "https://carejobs.now/jobs/avera-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Pharmacy Intern",
-   "employer": "Sanford Health",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Sioux Falls, SD",
-   "states": [
-    "SD"
-   ],
-   "pay": "$17.50–$23.00/hr",
-   "posted_on": "2026-11-17",
-   "url": "https://carejobs.now/jobs/sanford-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Pharmacy Technician - Pre-Pharmacy Intern",
-   "employer": "Sanford Health",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Sioux Falls, SD",
-   "states": [
-    "SD"
-   ],
-   "posted_on": "2026-11-16",
-   "url": "https://carejobs.now/jobs/sanford-health/pharmacy-technician-pre-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Pharmacy Intern | Retail",
-   "employer": "Avera Health",
-   "kinds": [
-    "pharmacy"
-   ],
-   "for": "students",
-   "where": "Sioux Falls, SD",
-   "states": [
-    "SD"
-   ],
-   "posted_on": "2026-10-07",
-   "url": "https://carejobs.now/jobs/avera-health/pharmacy-intern-retail?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Pharmacy Intern - PRN",
@@ -8821,6 +8854,21 @@
    "url": "https://carejobs.now/jobs/precision-imaging-centers/x-ray-tech-new-grad-s-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Radiology Technician Student Intern",
+   "employer": "AdventHealth",
+   "kinds": [
+    "imaging"
+   ],
+   "for": "students",
+   "where": "Calhoun, GA",
+   "states": [
+    "GA"
+   ],
+   "pay": "$14.28–$22.85/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/adventhealth/radiology-technician-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Rad Tech Student (PRN)",
    "employer": "Northeast Georgia Health System",
    "kinds": [
@@ -8847,20 +8895,6 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/piedmont-healthcare/rad-tech-student-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Radiology Tech Student Intern",
-   "employer": "Wellstar Health System",
-   "kinds": [
-    "imaging"
-   ],
-   "for": "students",
-   "where": "Griffin, GA",
-   "states": [
-    "GA"
-   ],
-   "posted_on": "2026-11-16",
-   "url": "https://carejobs.now/jobs/wellstar-health-system/radiology-tech-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "SAHS_Student Nuclear Medicine Technologist",
@@ -9125,6 +9159,20 @@
    "url": "https://carejobs.now/jobs/fmol-health/imaging-student?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "MRI Student Technologist",
+   "employer": "Trinity Health",
+   "kinds": [
+    "imaging"
+   ],
+   "for": "students",
+   "where": "Muskegon, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/trinity-health/mri-student-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Student Radiology Tech",
    "employer": "Henry Ford Health",
    "kinds": [
@@ -9367,6 +9415,20 @@
    "url": "https://carejobs.now/jobs/coxhealth/primary-adv-imaging-student-south-echocardiography-prn-day-shift?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Student Radiologic Technologist 2",
+   "employer": "Saint Francis Healthcare System",
+   "kinds": [
+    "imaging"
+   ],
+   "for": "students",
+   "where": "Cape Girardeau, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-10-19",
+   "url": "https://carejobs.now/jobs/saint-francis-healthcare-system/student-radiologic-technologist-2?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Radiology Tech Intern - Radiology - Diagnostic, Per Diem",
    "employer": "Dartmouth Health",
    "kinds": [
@@ -9393,6 +9455,20 @@
    ],
    "posted_on": "2026-12-20",
    "url": "https://carejobs.now/jobs/cone-health/student-ct-mr-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Ultrasound Student Technologist Asst/MVH/PRN",
+   "employer": "Premier Health",
+   "kinds": [
+    "imaging"
+   ],
+   "for": "students",
+   "where": "Dayton, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://carejobs.now/jobs/premier-health/ultrasound-student-technologist-asst-mvh-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "CT STUDENT TECHNOLOGIST - Cincinnati, OH",
@@ -9665,20 +9741,6 @@
    "url": "https://carejobs.now/jobs/upmc/imaging-services-student-tech-radiology-part-time?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Imaging Technologist Student II",
-   "employer": "Geisinger",
-   "kinds": [
-    "imaging"
-   ],
-   "for": "students",
-   "where": "Wilkes-Barre, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-11-20",
-   "url": "https://carejobs.now/jobs/geisinger/imaging-technologist-student-ii?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Imaging Services Student Tech/Imaging Services Tech Assistant (Casual) for current Radiology Students",
    "employer": "UPMC",
    "kinds": [
@@ -9737,6 +9799,20 @@
    "pay": "$16.89–$19.82/hr",
    "posted_on": "2026-12-07",
    "url": "https://carejobs.now/jobs/ascension/ct-technologist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Imaging Student Technologist PRN",
+   "employer": "Baylor Scott & White Health",
+   "kinds": [
+    "imaging"
+   ],
+   "for": "students",
+   "where": "Dallas, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/baylor-scott-and-white-health/imaging-student-technologist-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Clinical Intern MRI",
@@ -9896,6 +9972,21 @@
    "url": "https://carejobs.now/jobs/inova/radiology-extern-2?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Radiology Technician Student - Captial Medical Center",
+   "employer": "MultiCare Health System",
+   "kinds": [
+    "imaging"
+   ],
+   "for": "students",
+   "where": "Olympia, Washington",
+   "states": [
+    "WA"
+   ],
+   "pay": "$30.07/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/multicare-health-system/radiology-technician-student-captial-medical-center?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Radiology Technician Student - Tacoma General",
    "employer": "MultiCare Health System",
    "kinds": [
@@ -9979,20 +10070,6 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/aspirus/imaging-intern-imaging?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Imaging Intern - MRI",
-   "employer": "Aspirus Health",
-   "kinds": [
-    "imaging"
-   ],
-   "for": "students",
-   "where": "Wausau, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-12-08",
-   "url": "https://carejobs.now/jobs/aspirus/imaging-intern-mri?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Student Radiologic Technologist - Radiology",
@@ -10126,6 +10203,21 @@
    "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-phoenix-az?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Audiology Extern - Madera, CA",
+   "employer": "Valley Children's Healthcare",
+   "kinds": [
+    "allied-health"
+   ],
+   "for": "students",
+   "where": "Madera, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$24.15–$35.00/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/valley-childrens-healthcare/audiology-extern-madera-ca?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Polysomnographic Technologist, New Grad (Evening)",
    "employer": "Rady Children's Health",
    "kinds": [
@@ -10140,20 +10232,6 @@
    "specialty": "Sleep tech",
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/rady-childrens-health/polysomnographic-technologist-new-grad-evening?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Student Dietitian Clinical Placement - Millsboro, DE",
-   "employer": "Fresenius Medical Care",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "students",
-   "where": "Millsboro, DE",
-   "states": [
-    "DE"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-millsboro-de?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Monitor Tech Extern - Oncology - PT - Flex - MHW",
@@ -10326,20 +10404,6 @@
    "url": "https://carejobs.now/jobs/beth-israel-lahey-health/clinical-research-student-fried?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Polysomnographic Technologist Student",
-   "employer": "Corewell Health",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "students",
-   "where": "Macomb Township, MI",
-   "states": [
-    "MI"
-   ],
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/corewell-health/polysomnographic-technologist-student?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Optometrist -Full Time -New grad incentive + Relocation Allowance! -Albert Lea, Minnesota",
    "employer": "Eye-to-Eye",
    "kinds": [
@@ -10368,20 +10432,6 @@
    "specialty": "Optometrist",
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/eye-to-eye/optometrist-full-time-new-grad-incentive-relocation-allowance-rochester-minnesota?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Student Dietitian Clinical Placement - Starkville, MS",
-   "employer": "Fresenius Medical Care",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "students",
-   "where": "Starkville, MS",
-   "states": [
-    "MS"
-   ],
-   "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-starkville-ms?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Optometrist -Full Time -New grad incentive + Relocation Allowance! -Hastings, Nebraska",
@@ -10621,20 +10671,6 @@
    "url": "https://carejobs.now/jobs/cook-childrens/clinical-research-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
-   "title": "Spiritual Care Chaplain Intern",
-   "employer": "UMC Health System",
-   "kinds": [
-    "allied-health"
-   ],
-   "for": "students",
-   "where": "TX",
-   "states": [
-    "TX"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/umc-health-system/spiritual-care-chaplain-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
    "title": "Pediatric Audiology Extern - Pediatric Hearing Institute - San Antonio, TX",
    "employer": "CHRISTUS Health",
    "kinds": [
@@ -10677,6 +10713,21 @@
    "specialty": "Optometrist",
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/eye-to-eye/optometrist-sublease-opportunity-flexible-schedule-new-grad-incentive-wenatchee-washington?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Polysomnography Extern",
+   "employer": "Advocate Health",
+   "kinds": [
+    "allied-health"
+   ],
+   "for": "students",
+   "where": "Oconomowoc, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$19/hr",
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/advocate-health/polysomnography-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Clinical Dietitian - Inpatient - New Grads Welcome to Apply!",
@@ -10811,6 +10862,34 @@
    "url": "https://carejobs.now/jobs/wellstar-health-system/anesthesia-tech-intern-wmcg-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
+   "title": "Surgical Tech Student - Per Diem",
+   "employer": "Southern Illinois Healthcare",
+   "kinds": [
+    "surgical-techs"
+   ],
+   "for": "students",
+   "where": "Carbondale, IL",
+   "states": [
+    "IL"
+   ],
+   "posted_on": "2026-10-07",
+   "url": "https://carejobs.now/jobs/southern-illinois-healthcare/surgical-tech-student-per-diem?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
+   "title": "Student Certified Surgical Tech",
+   "employer": "Marion Health",
+   "kinds": [
+    "surgical-techs"
+   ],
+   "for": "students",
+   "where": "Marion, IN",
+   "states": [
+    "IN"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/marion-health/student-certified-surgical-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list"
+  },
+  {
    "title": "Certified Surgical Technologist Student (CST)",
    "employer": "Deaconess Health System",
    "kinds": [
@@ -10942,34 +11021,6 @@
    "pay": "$15.00/hr",
    "posted_on": "2026-12-03",
    "url": "https://carejobs.now/jobs/north-mississippi-health-services/surgical-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Surgical Technologist Extern-11",
-   "employer": "CoxHealth",
-   "kinds": [
-    "surgical-techs"
-   ],
-   "for": "students",
-   "where": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/coxhealth/surgical-technologist-extern-11?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "Surgical Technologist Extern",
-   "employer": "CoxHealth",
-   "kinds": [
-    "surgical-techs"
-   ],
-   "for": "students",
-   "where": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-11-30",
-   "url": "https://carejobs.now/jobs/coxhealth/surgical-technologist-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Surgical Technologist Extern",
@@ -11770,21 +11821,6 @@
    "pay": "$16.50–$18/hr",
    "posted_on": "2026-12-10",
    "url": "https://carejobs.now/jobs/bittersweet/2nd-shift-residential-dsp-pemberville-oh-bg-area-students-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list"
-  },
-  {
-   "title": "DSP - Autism Transition School - 1st Shift - Pemberville, OH ( BG Area - Students Welcome to Apply!) )",
-   "employer": "Bittersweet",
-   "kinds": [
-    "caregivers"
-   ],
-   "for": "students",
-   "where": "Pemberville, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$16.50–$17/hr",
-   "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/bittersweet/dsp-autism-transition-school-1st-shift-pemberville-oh-bg-area-students-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list"
   },
   {
    "title": "Caregiver (Healthcare Students Encouraged to Apply)",

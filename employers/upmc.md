@@ -5,14 +5,15 @@ description: "Open new graduate and student jobs outside nursing at UPMC, with t
 
 # UPMC: new graduate and student jobs outside nursing (2027)
 
-**24 open new graduate and student jobs outside nursing at UPMC on this list. Updated Dec 30, 2026.** [UPMC on CareJobs.Now](https://carejobs.now/employers/upmc?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
+**24 open new graduate and student jobs outside nursing at UPMC on this list. Updated Dec 31, 2026.** [UPMC on CareJobs.Now](https://carejobs.now/employers/upmc?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md)
 
 | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [Respiratory Care Intern](https://carejobs.now/jobs/upmc/respiratory-care-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA and 1 more | $19.95/hr | Dec 30 |
 | [Pharmacy Intern, Chartwell Infusion Pharmacy](https://carejobs.now/jobs/upmc/pharmacy-intern-chartwell-infusion-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Oakdale, PA | $20.80-$31.94/hr | Dec 29 |
 | [Pharmacy Intern, Oakland Retail Pharmacies](https://carejobs.now/jobs/upmc/pharmacy-intern-oakland-retail-pharmacies?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA | $20.80-$31.94/hr | Dec 28 |
 | [Imaging Services Student Tech / MRI / Casual](https://carejobs.now/jobs/upmc/imaging-services-student-tech-mri-casual?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Williamsport, PA | $20.38-$30.61/hr | Dec 23 |
@@ -27,7 +28,6 @@ description: "Open new graduate and student jobs outside nursing at UPMC, with t
 | [Imaging Services Student Tech/Imaging Services Tech Assistant (Casual) for current Radiology Students](https://carejobs.now/jobs/upmc/imaging-services-student-tech-imaging-services-tech-assistant-casual-for-current?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Erie, PA | $19.79-$29.52/hr | Nov 14 |
 | [Imaging Student Technologist](https://carejobs.now/jobs/upmc/imaging-student-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA | $19.99-$29.59/hr | Nov 7 |
 | [Respiratory Care Intern - UPMC Children's Hospital of Pittsburgh](https://carejobs.now/jobs/upmc/respiratory-care-intern-upmc-children-s-hospital-of-pittsburgh?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA | $20.55/hr | Nov 5 |
-| [Respiratory Care Intern](https://carejobs.now/jobs/upmc/respiratory-care-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Farrell, PA | $19.95/hr | Oct 10 |
 | [Emergency Medical Technician (EMT) Intern Paid Training](https://carejobs.now/jobs/upmc/emergency-medical-technician-emt-intern-paid-training?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Williamsport, PA | $20-$30.17/hr | Oct 7 |
 | [Imaging Services Student Tech- UPMC Washington](https://carejobs.now/jobs/upmc/imaging-services-student-tech-upmc-washington?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Washington, PA | $20.80-$31.94/hr | Oct 7 |
 | [Pharmacy Intern](https://carejobs.now/jobs/upmc/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA | $20.80-$31.94/hr | Oct 7 |

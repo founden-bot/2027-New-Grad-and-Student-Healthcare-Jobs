@@ -7,7 +7,7 @@ description: "20 open new graduate and student jobs outside nursing in Alabama, 
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Therapy and rehabilitation
 
-**6 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Pharmacy
 
-**4 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Imaging
 
-**7 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**7 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Optometry, nutrition and other fields
 
-**1 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Medical assisting
 
-**1 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Caregiving
 
-**1 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/alabama?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

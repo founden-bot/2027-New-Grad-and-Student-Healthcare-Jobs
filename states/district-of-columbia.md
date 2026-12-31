@@ -1,21 +1,20 @@
 ---
 title: "New Grad and Student Healthcare Jobs in District of Columbia (2027)"
-description: "3 open new graduate and student jobs outside nursing in District of Columbia, at Walgreens, Children's National Hospital, with the pay each posting states. Updated every day."
+description: "2 open new graduate and student jobs outside nursing in District of Columbia, at Children's National Hospital, Walgreens, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in District of Columbia (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-**3 open in District of Columbia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in District of Columbia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Washington, DC and 21 more | $18-$31/hr | Dec 19 |
 | Children's National Hospital | [Pharmacy Intern (PRN / As Needed)](https://carejobs.now/jobs/childrens-national-hospital/pharmacy-intern-prn-as-needed?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Washington, DC | $20.83-$34.71/hr | Dec 2 |
-| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Washington, DC and 126 more | $33.50-$82.30/hr | Nov 26 |
 

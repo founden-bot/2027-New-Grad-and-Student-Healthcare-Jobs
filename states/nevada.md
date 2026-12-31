@@ -7,7 +7,7 @@ description: "3 open new graduate and student jobs outside nursing in Nevada, at
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ Jump to: [Mental health and social work](#mental-health-and-social-work) (2), [P
 
 ## Mental health and social work
 
-**2 open in Nevada. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Nevada. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Jump to: [Mental health and social work](#mental-health-and-social-work) (2), [P
 
 ## Pharmacy
 
-**1 open in Nevada. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Nevada. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

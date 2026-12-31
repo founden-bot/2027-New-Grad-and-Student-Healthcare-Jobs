@@ -5,9 +5,9 @@ description: "Open new graduate and student jobs outside nursing at OOS Manageme
 
 # OOS Management (LBAPS): new graduate and student jobs outside nursing (2027)
 
-**70 open new graduate and student jobs outside nursing at OOS Management (LBAPS) on this list. Updated Dec 30, 2026.** [OOS Management (LBAPS) on CareJobs.Now](https://carejobs.now/employers/oos-management-lbaps?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
+**69 open new graduate and student jobs outside nursing at OOS Management (LBAPS) on this list. Updated Dec 31, 2026.** [OOS Management (LBAPS) on CareJobs.Now](https://carejobs.now/employers/oos-management-lbaps?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md)
 
@@ -82,4 +82,3 @@ description: "Open new graduate and student jobs outside nursing at OOS Manageme
 | [Students Welcome: Part Time Behavior Technician in Glastonbury, CT](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-glastonbury-ct?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Glastonbury, Connecticut and 2 more | $22.00-$25.00/hr | Nov 16 |
 | [Students Welcome: Part Time Behavior Technician in Lawrence, NY](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-lawrence-ny?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | All of New York State and 1 more | $17.00-$17.33/hr | Nov 16 |
 | [Students Welcome: Part Time Behavior Technician in Scotch Plains, NJ](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-scotch-plains-nj?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Scotch Plains Township, New Jersey | $22.00-$25.00/hr | Nov 16 |
-| [Students Welcome: Part Time Behavior Technician in Clearfield, UT](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-clearfield-ut?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Clearfield, UT and 1 more | $22.00-$25.00/hr | Nov 15 |

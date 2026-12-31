@@ -5,14 +5,15 @@ description: "Open new graduate and student jobs outside nursing at Trinity Heal
 
 # Trinity Health: new graduate and student jobs outside nursing (2027)
 
-**12 open new graduate and student jobs outside nursing at Trinity Health on this list. Updated Dec 30, 2026.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
+**13 open new graduate and student jobs outside nursing at Trinity Health on this list. Updated Dec 31, 2026.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md)
 
 | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| [MRI Student Technologist](https://carejobs.now/jobs/trinity-health/mri-student-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Muskegon, MI |  | Dec 30 |
 | [CT Tech Student](https://carejobs.now/jobs/trinity-health/ct-tech-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Ontario, OR and 1 more |  | Dec 22 |
 | [General X Ray Machine Operator - Radiology Students St. Ann's - Casual](https://carejobs.now/jobs/trinity-health/general-x-ray-machine-operator-radiology-students-st-ann-s-casual?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Westerville, OH |  | Dec 22 |
 | [General XRay Machine Operator Radiology Students - St. Ann's - Casual](https://carejobs.now/jobs/trinity-health/general-xray-machine-operator-radiology-students-st-ann-s-casual?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Westerville, OH |  | Dec 22 |

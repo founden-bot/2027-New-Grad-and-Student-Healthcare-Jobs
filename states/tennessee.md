@@ -7,7 +7,7 @@ description: "17 open new graduate and student jobs outside nursing in Tennessee
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Therapy and rehabilitation
 
-**6 open in Tennessee. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -28,11 +28,11 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Pharmacy
 
-**5 open in Tennessee. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**5 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Nashville, TN and 606 more |  | Dec 29 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Nashville, TN and 604 more |  | Dec 30 |
 | UnitedHealth Group | [Pharmacist Intern Behavioral Health](https://carejobs.now/jobs/unitedhealth-group/pharmacist-intern-behavioral-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Johnson City, TN and 3 more | $16-$25/hr | Dec 28 |
 | CHS (Community Health Systems) | [Pharmacy Intern - PRN](https://carejobs.now/jobs/chs-community-health-systems/pharmacy-intern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Knoxville, TN |  | Dec 23 |
 | Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Nashville, TN and 93 more | $33.50-$82.30/hr | Dec 22 |
@@ -40,7 +40,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Imaging
 
-**2 open in Tennessee. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Surgical technology
 
-**1 open in Tennessee. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Caregiving
 
-**2 open in Tennessee. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Healthcare administration
 
-**1 open in Tennessee. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

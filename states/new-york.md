@@ -1,23 +1,23 @@
 ---
 title: "New Grad and Student Healthcare Jobs in New York (2027)"
-description: "60 open new graduate and student jobs outside nursing in New York, at OOS Management (LBAPS), TheraCare of New York, CVS Health and others, with the pay each posting states. Updated every day."
+description: "60 open new graduate and student jobs outside nursing in New York, at OOS Management (LBAPS), TheraCare of New York, United Care ABA-New York and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in New York (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-By city: [New York](../cities/new-york-ny.md) (8), [Bronx](../cities/bronx-ny.md) (5)
+By city: [New York](../cities/new-york-ny.md) (8), [Bronx](../cities/bronx-ny.md) (6)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Mental health and social work](#mental-health-and-social-work) (25), [Pharmacy](#pharmacy) (9), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Surgical technology](#surgical-technology) (2), [Medical assisting](#medical-assisting) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Mental health and social work](#mental-health-and-social-work) (27), [Pharmacy](#pharmacy) (7), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Surgical technology](#surgical-technology) (2), [Medical assisting](#medical-assisting) (1)
 
 ## Therapy and rehabilitation
 
-**22 open in New York. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**22 open in New York. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -32,11 +32,11 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Mental
 | TheraCare of New York | [Clinical Fellow (CF/SLP) - Brooklyn, NY](https://carejobs.now/jobs/theracare-of-new-york/clinical-fellow-cf-slp-brooklyn-ny?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Brooklyn, NY |  | Dec 2 |
 | TheraCare of New York | [Clinical Fellow (CF/SLP) - Staten Island, NY](https://carejobs.now/jobs/theracare-of-new-york/clinical-fellow-cf-slp-staten-island-ny?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Staten Island, NY | $65-$68/hr | Dec 2 |
 | TheraCare of New York | [Clinical Fellow (CF/SLP) - Bronx, NY](https://carejobs.now/jobs/theracare-of-new-york/clinical-fellow-cf-slp-bronx-ny?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Bronx, NY |  | Dec 2 |
-| TheraCare of New York | [Clinical Fellow (CF/SLP) - Queens, NY](https://carejobs.now/jobs/theracare-of-new-york/clinical-fellow-cf-slp-queens-ny?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Queens, NY |  | Dec 2 |
+| TheraCare of New York | [Clinical Fellow (CF/SLP) - Queens, NY](https://carejobs.now/jobs/theracare-of-new-york/clinical-fellow-cf-slp-queens-ny?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Queens, NY | $65-$68/hr | Dec 2 |
 | WeCare Centers | [Clinical Fellow CFY Speech Language Pathologist SLP SOB $7500](https://carejobs.now/jobs/wecare-centers/clinical-fellow-cfy-speech-language-pathologist-slp-sob-7500?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Herkimer, NY | $38-$45/hr | Nov 11 |
 | New York Community Care | [Home Care Speech Language CFY $80,000.00 + Optional Chauffeur + 37 Days PTO - 25 Visits Weekly](https://carejobs.now/jobs/new-york-community-care/home-care-speech-language-cfy-80-000-00-optional-chauffeur-37-days-pto-25-visits-weekly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Queens, NY and 2 more | $80,000/yr | Nov 6 |
 | Caring Angels Home Care | [Home Care Speech Language CFY $80,000.00 + Optional Chauffeur + 37 Days PTO - 25 Visits Weekly](https://carejobs.now/jobs/caring-angels-home-care/home-care-speech-language-cfy-80-000-00-optional-chauffeur-37-days-pto-25-visits-weekly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | New York, NY | $80,000/yr | Nov 5 |
-| All About Kids | [Licensed Speech Language Pathologist or Clinical Fellow](https://carejobs.now/jobs/all-about-kids/licensed-speech-language-pathologist-or-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Bronx, NY | $80-$135/hr | Oct 29 |
+| All About Kids | [Licensed Speech Language Pathologist or Clinical Fellow](https://carejobs.now/jobs/all-about-kids/licensed-speech-language-pathologist-or-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Bronx, NY and 1 more | $60-$135/hr | Oct 29 |
 | All About Kids | [Speech Language Pathologist - Clinical Fellowship Position](https://carejobs.now/jobs/all-about-kids/speech-language-pathologist-clinical-fellowship-position?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Huntington Station, NY | $45-$64/hr | Oct 29 |
 | Cortlandt Healthcare | [Physical Therapy Assistant PTA New Grads Welcome](https://carejobs.now/jobs/cortlandt-healthcare/physical-therapy-assistant-pta-new-grads-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Cortlandt Manor, NY | $30-$38/hr | Oct 29 |
 | New York Community Care | [After-School Pediatric Field Clinical Fellow (SLP), Highest Pay in Industry, Low Productivity!](https://carejobs.now/jobs/new-york-community-care/after-school-pediatric-field-clinical-fellow-slp-highest-pay-in-industry-low-productivity?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Bronx, NY | $80,000/yr | Oct 29 |
@@ -46,7 +46,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Mental
 
 ## Mental health and social work
 
-**25 open in New York. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**27 open in New York. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -74,27 +74,27 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Mental
 | United Care ABA-New York | [Part Time Student Job Working with Kids with Autism Psych Social Work Majors](https://carejobs.now/jobs/united-care-aba-new-york/part-time-student-job-working-with-kids-with-autism-psych-social-work-majors?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bronx, NY | $20-$23/hr | Oct 29 |
 | United Care ABA-New York | [Student Job Working with Kids with Autism Psych Social Work Education Majors](https://carejobs.now/jobs/united-care-aba-new-york/student-job-working-with-kids-with-autism-psych-social-work-education-majors?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Ossining, NY and 4 more | $20-$23/hr | Oct 29 |
 | SYNERGY HomeCare (New York, NY) | [Social Worker (Recent Graduates Welcome) for Home Care Agency](https://carejobs.now/jobs/synergy-homecare-new-york-ny/social-worker-recent-graduates-welcome-for-home-care-agency?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | New York, NY |  | Oct 29 |
+| Manhattan Psychology Group | [Clinical Internship/Externship 2027-2028 - Mental Health Counseling Track](https://carejobs.now/jobs/manhattan-psychology-group/clinical-internship-externship-2027-2028-mental-health-counseling-track?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | New York, NY |  | Oct 23 |
+| ARC Health Partners | [Clinical Internship/Externship 2027-2028 - Mental Health Counseling Track](https://carejobs.now/jobs/arc-health-partners/clinical-internship-externship-2027-2028-mental-health-counseling-track?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | New York, NY |  | Oct 23 |
 | Rochester Regional Health | [New Graduate Primary Therapist - Rochester, NY](https://carejobs.now/jobs/rochester-regional-health/new-graduate-primary-therapist-rochester-ny?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Rochester, NY |  | Oct 19 |
 
 ## Pharmacy
 
-**9 open in New York. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**7 open in New York. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Brooklyn, NY and 679 more |  | Dec 29 |
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bronx, NY and 1693 more |  | Dec 29 |
-| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | New York, NY and 325 more | $23.10-$42/hr | Dec 29 |
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Manhasset, NY and 606 more |  | Dec 29 |
+| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bronx, NY and 328 more | $23.10-$42/hr | Dec 30 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Manhasset, NY and 604 more |  | Dec 30 |
 | NYU Langone Health | [Pharmacy Intern - Manhattan, Langone Orthopedic Center](https://carejobs.now/jobs/nyu-langone-health/pharmacy-intern-manhattan-langone-orthopedic-center?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | New York, NY | $39.78/hr | Dec 22 |
-| NYU Langone Health | [Pharmacy Intern](https://carejobs.now/jobs/nyu-langone-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | New York, NY | $39.78/hr | Dec 18 |
 | CVS Health | [Pharmacy Intern - Specialty Pharmacy](https://carejobs.now/jobs/cvs-health/pharmacy-intern-specialty-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | New York, NY | $16.00-$22.00/hr | Nov 19 |
 | Walgreens | [Duane Reade Pharmacy Intern](https://carejobs.now/jobs/walgreens/duane-reade-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Queens, New York and 3 more |  | Nov 6 |
 | Pharmko | [Pharmacist Graduate Intern](https://carejobs.now/jobs/pharmko/pharmacist-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lawrence, NY | $26-$28/hr | Oct 29 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bronx, NY and 1688 more |  | Oct 20 |
 
 ## Optometry, nutrition and other fields
 
-**1 open in New York. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in New York. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -102,7 +102,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Mental
 
 ## Surgical technology
 
-**2 open in New York. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in New York. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -111,7 +111,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (22), [Mental
 
 ## Medical assisting
 
-**1 open in New York. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in New York. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/new-york?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

@@ -7,15 +7,15 @@ description: "26 open new graduate and student jobs outside nursing in Michigan,
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmacy](#pharmacy) (9), [Imaging](#imaging) (3), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Surgical technology](#surgical-technology) (1), [Medical assisting](#medical-assisting) (3)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmacy](#pharmacy) (9), [Imaging](#imaging) (4), [Surgical technology](#surgical-technology) (1), [Medical assisting](#medical-assisting) (3)
 
 ## Therapy and rehabilitation
 
-**9 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -31,10 +31,11 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 
 ## Pharmacy
 
-**9 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Meijer | [Pharmacy Intern - Burton, MI](https://carejobs.now/jobs/meijer/pharmacy-intern-burton-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Burton, MI |  | Dec 30 |
 | Meijer | [Pharmacy Intern - Bad Axe, MI](https://carejobs.now/jobs/meijer/pharmacy-intern-bad-axe-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bad Axe, MI |  | Dec 29 |
 | Meijer | [Pharmacy Intern - Livonia, MI](https://carejobs.now/jobs/meijer/pharmacy-intern-livonia-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Livonia, MI |  | Dec 28 |
 | Trinity Health | [Pharmacy Intern](https://carejobs.now/jobs/trinity-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Ann Arbor, MI and 2 more |  | Dec 22 |
@@ -43,29 +44,21 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 | Walgreens | [Pharmacy Intern Grad - Sign-On Bonus & Relocation Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-relocation-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Alpena, MI and 10 more | $33.50-$45.30/hr | Dec 2 |
 | Walgreens | [Pharmacy Graduate Intern (Non-US Education) - $100k Sign-On Bonus](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education-100k-sign-on-bonus?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Sault Ste. Marie, Michigan and 2 more | $33.50-$45.30/hr | Nov 18 |
 | Walgreens | [Pharmacy Graduate Intern (Non-US Education) - $55k Sign-On Bonus](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education-55k-sign-on-bonus?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Traverse City, Michigan and 6 more | $33.50-$45.30/hr | Nov 18 |
-| Meijer | [Pharmacy Intern - Battle Creek, MI](https://carejobs.now/jobs/meijer/pharmacy-intern-battle-creek-mi?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Battle Creek, MI |  | Nov 16 |
 
 ## Imaging
 
-**3 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Trinity Health | [MRI Student Technologist](https://carejobs.now/jobs/trinity-health/mri-student-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Muskegon, MI |  | Dec 30 |
 | Henry Ford Health | [Student Radiology Tech](https://carejobs.now/jobs/henry-ford-health/student-radiology-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Jackson, MI and 1 more |  | Dec 17 |
 | Corewell Health | [Ultrasound Student Tech](https://carejobs.now/jobs/corewell-health/ultrasound-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Greenville, MI |  | Dec 4 |
 | Henry Ford Health | [Radiation Therapist-Student](https://carejobs.now/jobs/henry-ford-health/radiation-therapist-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Detroit, MI |  | Dec 3 |
 
-## Optometry, nutrition and other fields
-
-**1 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
-
-| Employer | Job | For | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|---|
-| Corewell Health | [Polysomnographic Technologist Student](https://carejobs.now/jobs/corewell-health/polysomnographic-technologist-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Macomb Township, MI |  | Dec 15 |
-
 ## Surgical technology
 
-**1 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -73,7 +66,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 
 ## Medical assisting
 
-**3 open in Michigan. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

@@ -7,7 +7,7 @@ description: "6 open new graduate and student jobs outside nursing in Idaho, at 
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Therapy and rehabilitation
 
-**1 open in Idaho. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Idaho. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Mental health and social work
 
-**1 open in Idaho. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/idaho?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Idaho. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/idaho?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -31,17 +31,17 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Pharmacy
 
-**3 open in Idaho. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/idaho?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Idaho. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/idaho?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Idaho Falls, ID and 24 more |  | Dec 22 |
+| Albertsons Companies | [Pharmacy Graduate Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pocatello, ID and 25 more |  | Dec 30 |
+| Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Idaho Falls, ID and 28 more |  | Dec 30 |
 | Trinity Health | [Pharmacist Intern](https://carejobs.now/jobs/trinity-health/pharmacist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Boise, ID and 1 more |  | Dec 17 |
-| Albertsons Companies | [Pharmacy Graduate Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pocatello, ID and 18 more |  | Dec 8 |
 
 ## Imaging
 
-**1 open in Idaho. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/idaho?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Idaho. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/idaho?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

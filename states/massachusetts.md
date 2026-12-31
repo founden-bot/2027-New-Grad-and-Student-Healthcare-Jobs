@@ -1,23 +1,23 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Massachusetts (2027)"
-description: "28 open new graduate and student jobs outside nursing in Massachusetts, at Brown University Health, Beth Israel Lahey Health, Evolve Therapy Services and others, with the pay each posting states. Updated every day."
+description: "27 open new graduate and student jobs outside nursing in Massachusetts, at Brown University Health, Beth Israel Lahey Health, Evolve Therapy Services and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Massachusetts (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [North Dartmouth](../cities/north-dartmouth-ma.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Medical assisting](#medical-assisting) (9)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Medical assisting](#medical-assisting) (9)
 
 ## Therapy and rehabilitation
 
-**10 open in Massachusetts. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Massachusetts. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -27,36 +27,35 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental
 | Tufts Medicine | [Outpatient Physical Therapist, Full Time and Part Time- New Grads Welcome to Apply!](https://carejobs.now/jobs/tufts-medicine/outpatient-physical-therapist-full-time-and-part-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Melrose, MA | $72,372-$90,465/yr | Dec 10 |
 | Life Care Centers of America | [Physical Therapist (PT) - New Grads Welcome](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt-new-grads-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Scituate, MA | $40-$53/hr | Dec 4 |
 | Holyoke Medical Center | [Respiratory Therapy Intern - Limited Permit](https://carejobs.now/jobs/holyoke-medical-center/respiratory-therapy-intern-limited-permit?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Holyoke, MA | $23.14-$34.54/hr | Nov 25 |
-| Evolve Therapy Services | [Occupational Therapist (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grad-friendly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Leominster, MA and 2 more | $40-$70/hr | Nov 19 |
 | Evolve Therapy Services | [Occupational Therapy Assistant (New Grads Encouraged to Apply)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-grads-encouraged-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Worcester, MA | $30-$40/hr | Nov 19 |
 | Genesis HealthCare | [Speech Therapist - Clinical Fellow](https://carejobs.now/jobs/genesis-healthcare/speech-therapist-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Lenox, MA and 2 more | $40-$55/hr | Nov 17 |
 | Beth Israel Lahey Health | [40 hpw Physical Therapist, Outpatient - New Grad Welcome to Apply!](https://carejobs.now/jobs/beth-israel-lahey-health/40-hpw-physical-therapist-outpatient-new-grad-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Plymouth, MA | $41.94-$64.92/hr | Oct 7 |
 
 ## Mental health and social work
 
-**2 open in Massachusetts. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Massachusetts. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Sevita | [Mental Health Therapist Internship](https://carejobs.now/jobs/sevita/mental-health-therapist-internship?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Brockton, MA and 4 more | $15/hr | Dec 22 |
 | Family Service Association - Fall River | [2026 BHC 2nd year Internship Opportunity Behavioral Health Center](https://carejobs.now/jobs/family-service-association-fall-river/2026-bhc-2nd-year-internship-opportunity-behavioral-health-center?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fall River, MA |  | Dec 9 |
+| Sevita | [Mental Health Therapist Internship](https://carejobs.now/jobs/sevita/mental-health-therapist-internship?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Weymouth, MA and 4 more | $15/hr | Nov 26 |
 
 ## Pharmacy
 
-**6 open in Massachusetts. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Massachusetts. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Kingston, MA and 1693 more |  | Dec 29 |
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Medway, MA and 606 more |  | Dec 29 |
+| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Medway, MA and 123 more | $33.50-$82.30/hr | Dec 30 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Medway, MA and 604 more |  | Dec 30 |
 | Beth Israel Lahey Health | [Outpatient Pharmacy Intern](https://carejobs.now/jobs/beth-israel-lahey-health/outpatient-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Boston, MA | $21.00/hr | Dec 24 |
 | UMass Memorial Health | [Cert Pharmacy Tech or Pharmacy Intern MRMC - Per DIem](https://carejobs.now/jobs/umass-memorial-health/cert-pharmacy-tech-or-pharmacy-intern-mrmc-per-diem?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Milford, MA |  | Dec 3 |
-| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Medway, MA and 126 more | $33.50-$82.30/hr | Nov 26 |
 | Southcoast Health System | [Pharmacist-Student-Tech](https://carejobs.now/jobs/southcoast-health-system/pharmacist-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fall River, MA | $16.89-$24.24/hr | Nov 25 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Kingston, MA and 1688 more |  | Oct 20 |
 
 ## Optometry, nutrition and other fields
 
-**1 open in Massachusetts. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Massachusetts. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -64,7 +63,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental
 
 ## Medical assisting
 
-**9 open in Massachusetts. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Massachusetts. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/massachusetts?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

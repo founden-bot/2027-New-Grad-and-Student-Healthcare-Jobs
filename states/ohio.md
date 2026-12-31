@@ -1,23 +1,23 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Ohio (2027)"
-description: "70 open new graduate and student jobs outside nursing in Ohio, at The Christ Hospital Health Network, Cleveland Clinic, Evolve Therapy Services and others, with the pay each posting states. Updated every day."
+description: "72 open new graduate and student jobs outside nursing in Ohio, at The Christ Hospital Health Network, Evolve Therapy Services, Mercy Health (Ohio and Kentucky) and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Ohio (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Cincinnati](../cities/cincinnati-oh.md) (8), [Cleveland](../cities/cleveland-oh.md) (7)
+By city: [Cincinnati](../cities/cincinnati-oh.md) (8), [Cleveland](../cities/cleveland-oh.md) (7), [Dayton](../cities/dayton-oh.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (18), [Mental health and social work](#mental-health-and-social-work) (3), [Pharmacy](#pharmacy) (34), [Imaging](#imaging) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (4), [Medical assisting](#medical-assisting) (2), [Caregiving](#caregiving) (2), [Healthcare administration](#healthcare-administration) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (18), [Mental health and social work](#mental-health-and-social-work) (3), [Pharmacy](#pharmacy) (36), [Imaging](#imaging) (7), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (4), [Medical assisting](#medical-assisting) (2), [Caregiving](#caregiving) (1), [Healthcare administration](#healthcare-administration) (1)
 
 ## Therapy and rehabilitation
 
-**18 open in Ohio. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**18 open in Ohio. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (18), [Mental
 | The Christ Hospital Health Network | [Respiratory Therapy Student - Main Respiratory Therapy - Full Time - Varies - Cincinnati, OH](https://carejobs.now/jobs/the-christ-hospital-health-network/respiratory-therapy-student-main-respiratory-therapy-full-time-varies-cincinnati-oh?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cincinnati, OH |  | Dec 16 |
 | Evolve Therapy Services | [Physical Therapist (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-new-grad-friendly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Coal Grove, OH and 2 more |  | Dec 15 |
 | Select Medical | [Respiratory Therapist - New Graduate](https://carejobs.now/jobs/select-medical/respiratory-therapist-new-graduate?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Columbus, OH and 2 more |  | Dec 12 |
-| Adena Health System | [Speech Pathologist (FT,100%)-CFY Adena Greenfield](https://carejobs.now/jobs/adena-health-system/speech-pathologist-ft-100-cfy-adena-greenfield?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Greenfield, OH | $37.39/hr | Dec 11 |
+| Adena Health System | [Speech Pathologist (FT,100%)-CFY avilable Adena Greenfield](https://carejobs.now/jobs/adena-health-system/speech-pathologist-ft-100-cfy-avilable-adena-greenfield?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Greenfield, OH | $37.39/hr | Dec 11 |
 | Adena Health System | [Speech Pathologist-School Setting- CFY Full time-Washington CH, Ohio](https://carejobs.now/jobs/adena-health-system/speech-pathologist-school-setting-cfy-full-time-washington-ch-ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Washington Court House, OH | $37.39/hr | Dec 11 |
 | Adena Health System | [Speech Pathologist- Casual- CFY Adena Fayette Therapy](https://carejobs.now/jobs/adena-health-system/speech-pathologist-casual-cfy-adena-fayette-therapy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Washington Court House, OH | $60/hr | Dec 11 |
 | TriHealth | [Respiratory Therapy Technician Student- Optional - PRN](https://carejobs.now/jobs/trihealth/respiratory-therapy-technician-student-optional-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Montgomery, OH |  | Dec 8 |
@@ -42,7 +42,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (18), [Mental
 
 ## Mental health and social work
 
-**3 open in Ohio. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Ohio. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -52,13 +52,15 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (18), [Mental
 
 ## Pharmacy
 
-**34 open in Ohio. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**36 open in Ohio. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Uniontown, OH and 692 more |  | Dec 30 |
+| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Sylvania, OH and 328 more | $23.10-$42/hr | Dec 30 |
+| Mercy Health (Ohio and Kentucky) | [Pharmacy Intern - Springfield Regional Medical Center - PRN](https://carejobs.now/jobs/mercy-health-ohio-kentucky/pharmacy-intern-springfield-regional-medical-center-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Springfield, OH |  | Dec 30 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dayton, OH and 604 more |  | Dec 30 |
 | Cleveland Clinic | [Pharmacy Intern](https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Akron, OH and 1 more |  | Dec 29 |
-| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chillicothe, OH and 325 more | $23.10-$42/hr | Dec 29 |
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dayton, OH and 606 more |  | Dec 29 |
 | Giant Eagle | [Pharmacy Intern](https://carejobs.now/jobs/giant-eagle/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cleveland, OH and 44 more |  | Dec 28 |
 | UnitedHealth Group | [Pharmacist Intern Behavioral Health](https://carejobs.now/jobs/unitedhealth-group/pharmacist-intern-behavioral-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Coal Grove, OH and 3 more | $16-$25/hr | Dec 28 |
 | Meijer | [Pharmacy Intern - Kent, OH](https://carejobs.now/jobs/meijer/pharmacy-intern-kent-oh?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Kent, OH |  | Dec 23 |
@@ -83,20 +85,21 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (18), [Mental
 | Trinity Health | [Pharmacy Intern - Mount Carmel Outpatient Pharmacy (P1/P2)](https://carejobs.now/jobs/trinity-health/pharmacy-intern-mount-carmel-outpatient-pharmacy-p1-p2?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Westerville, OH |  | Nov 24 |
 | University Hospitals | [Pharmacy Intern - Central Fill Mail Order Pharmacy](https://carejobs.now/jobs/university-hospitals/pharmacy-intern-central-fill-mail-order-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Warrensville Heights, OH |  | Nov 24 |
 | Avita Health System | [Inpatient Pharmacy Intern](https://carejobs.now/jobs/avita-health-system/inpatient-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Galion, OH |  | Nov 23 |
-| Cleveland Clinic | [Pharmacy Intern - Summer 2027](https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern-summer-2027?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Avon, OH |  | Nov 21 |
 | OhioHealth | [Pharmacy Intern - Medication Reconciliation](https://carejobs.now/jobs/ohiohealth/pharmacy-intern-medication-reconciliation?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Marion, OH |  | Nov 20 |
 | Walgreens | [Pharmacy Intern Grad - $100k Sign-On Bonus](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-100k-sign-on-bonus?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Delaware, OH and 38 more | $33.50-$45.30/hr | Nov 19 |
 | TriHealth | [Pharmacy Intern - Inpatient](https://carejobs.now/jobs/trihealth/pharmacy-intern-inpatient?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cincinnati, OH |  | Oct 23 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Hartville, OH and 1688 more |  | Oct 20 |
 | Cleveland Clinic | [Pharmacy Intern - Community Pharmacy](https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern-community-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Independence, OH |  | Oct 7 |
 | Cleveland Clinic | [Pharmacy Intern - Inpatient](https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern-inpatient?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cleveland, OH |  | Oct 7 |
 | Cleveland Clinic | [Pharmacy Intern - Inpatient, PRN](https://carejobs.now/jobs/cleveland-clinic/pharmacy-intern-inpatient-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Medina, OH and 1 more |  | Oct 7 |
 
 ## Imaging
 
-**6 open in Ohio. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**7 open in Ohio. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Premier Health | [Ultrasound Student Technologist Asst/MVH/PRN](https://carejobs.now/jobs/premier-health/ultrasound-student-technologist-asst-mvh-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dayton, OH |  | Dec 31 |
 | The Christ Hospital Health Network | [CT STUDENT TECHNOLOGIST - Cincinnati, OH](https://carejobs.now/jobs/the-christ-hospital-health-network/ct-student-technologist-cincinnati-oh?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cincinnati, OH |  | Dec 23 |
 | Trinity Health | [General X Ray Machine Operator - Radiology Students St. Ann's - Casual](https://carejobs.now/jobs/trinity-health/general-x-ray-machine-operator-radiology-students-st-ann-s-casual?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Westerville, OH |  | Dec 22 |
 | Trinity Health | [General XRay Machine Operator Radiology Students - St. Ann's - Casual](https://carejobs.now/jobs/trinity-health/general-xray-machine-operator-radiology-students-st-ann-s-casual?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Westerville, OH |  | Dec 22 |
@@ -106,7 +109,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (18), [Mental
 
 ## Optometry, nutrition and other fields
 
-**4 open in Ohio. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Ohio. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -117,7 +120,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (18), [Mental
 
 ## Medical assisting
 
-**2 open in Ohio. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Ohio. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -126,16 +129,15 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (18), [Mental
 
 ## Caregiving
 
-**2 open in Ohio. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Ohio. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Bittersweet | [2nd Shift Residential DSP -- Pemberville, OH ( BG Area - Students Welcome to Apply!)](https://carejobs.now/jobs/bittersweet/2nd-shift-residential-dsp-pemberville-oh-bg-area-students-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pemberville, OH | $16.50-$18/hr | Dec 10 |
-| Bittersweet | [DSP - Autism Transition School - 1st Shift - Pemberville, OH ( BG Area - Students Welcome to Apply!) )](https://carejobs.now/jobs/bittersweet/dsp-autism-transition-school-1st-shift-pemberville-oh-bg-area-students-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pemberville, OH | $16.50-$17/hr | Dec 9 |
 
 ## Healthcare administration
 
-**1 open in Ohio. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Ohio. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

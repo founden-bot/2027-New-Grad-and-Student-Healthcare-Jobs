@@ -1,21 +1,21 @@
 ---
 title: "New Grad and Student Healthcare Jobs in New Mexico (2027)"
-description: "9 open new graduate and student jobs outside nursing in New Mexico, at Presbyterian Medical Services, Eating Disorders Treatment Center, Hero Practice Services and others, with the pay each posting states. Updated every day."
+description: "11 open new graduate and student jobs outside nursing in New Mexico, at Albertsons Companies, Presbyterian Medical Services, Eating Disorders Treatment Center and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in New Mexico (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental health and social work](#mental-health-and-social-work) (5), [Pharmacy](#pharmacy) (1), [Dental](#dental) (2)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental health and social work](#mental-health-and-social-work) (5), [Pharmacy](#pharmacy) (3), [Dental](#dental) (2)
 
 ## Therapy and rehabilitation
 
-**1 open in New Mexico. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-mexico?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in New Mexico. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-mexico?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Mental health and social work
 
-**5 open in New Mexico. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-mexico?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**5 open in New Mexico. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-mexico?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -35,15 +35,17 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Pharmacy
 
-**1 open in New Mexico. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-mexico?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in New Mexico. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-mexico?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Las Cruces, NM and 606 more |  | Dec 29 |
+| Albertsons Companies | [Pharmacy Graduate Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Albuquerque, NM and 25 more |  | Dec 30 |
+| Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Los Lunas, NM and 28 more |  | Dec 30 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Las Cruces, NM and 604 more |  | Dec 30 |
 
 ## Dental
 
-**2 open in New Mexico. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-mexico?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in New Mexico. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/new-mexico?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

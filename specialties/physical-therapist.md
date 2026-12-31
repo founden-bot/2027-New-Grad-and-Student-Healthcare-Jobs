@@ -5,9 +5,9 @@ description: "39 open jobs whose title says physical therapist (PT), with the pl
 
 # Physical Therapist (PT) Jobs (2027)
 
-**39 open jobs on this list whose title names this work, in 21 states. Updated Dec 30, 2026.**
+**39 open jobs on this list whose title names this work, in 21 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Physical therapist (PT) jobs, all of them with filters](https://carejobs.now/occupations/physical-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list) · [All new graduate and student jobs outside nursing](../README.md) · [Other specialties](../README.md#by-specialty)
 

@@ -1,21 +1,21 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Virginia (2027)"
-description: "29 open new graduate and student jobs outside nursing in Virginia, at OOS Management (LBAPS), Sentara Health, CVS Health and others, with the pay each posting states. Updated every day."
+description: "28 open new graduate and student jobs outside nursing in Virginia, at OOS Management (LBAPS), Sentara Health, Carilion Clinic and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Virginia (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental health and social work](#mental-health-and-social-work) (8), [Pharmacy](#pharmacy) (3), [Imaging](#imaging) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Surgical technology](#surgical-technology) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental health and social work](#mental-health-and-social-work) (8), [Pharmacy](#pharmacy) (2), [Imaging](#imaging) (6), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Surgical technology](#surgical-technology) (1)
 
 ## Therapy and rehabilitation
 
-**10 open in Virginia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**10 open in Virginia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental
 
 ## Mental health and social work
 
-**8 open in Virginia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in Virginia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -47,17 +47,16 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental
 
 ## Pharmacy
 
-**3 open in Virginia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Virginia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Midlothian, VA and 679 more |  | Dec 29 |
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Richmond, VA and 1693 more |  | Dec 29 |
 | VCU Health | [Pharmacy Student](https://carejobs.now/jobs/vcu-health/pharmacy-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Richmond, VA |  | Dec 10 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Richmond, VA and 1688 more |  | Oct 20 |
 
 ## Imaging
 
-**6 open in Virginia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Virginia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -70,7 +69,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental
 
 ## Optometry, nutrition and other fields
 
-**1 open in Virginia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Virginia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -78,7 +77,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Mental
 
 ## Surgical technology
 
-**1 open in Virginia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Virginia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/virginia?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

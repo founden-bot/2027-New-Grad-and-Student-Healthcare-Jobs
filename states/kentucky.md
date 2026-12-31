@@ -1,23 +1,23 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Kentucky (2027)"
-description: "17 open new graduate and student jobs outside nursing in Kentucky, at Norton Healthcare, St. Elizabeth Healthcare, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "16 open new graduate and student jobs outside nursing in Kentucky, at Norton Healthcare, St. Elizabeth Healthcare, Universal Health Services and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Kentucky (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Louisville](../cities/louisville-ky.md) (6)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (4), [Imaging](#imaging) (3), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (2)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (3), [Imaging](#imaging) (3), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (2)
 
 ## Therapy and rehabilitation
 
-**6 open in Kentucky. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/kentucky?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Kentucky. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/kentucky?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Mental health and social work
 
-**2 open in Kentucky. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/kentucky?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Kentucky. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/kentucky?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -39,18 +39,17 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Pharmacy
 
-**4 open in Kentucky. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/kentucky?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Kentucky. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/kentucky?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Flatwoods, KY and 679 more |  | Dec 29 |
 | Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lexington, KY and 93 more | $33.50-$82.30/hr | Dec 22 |
 | Humana | [Pharmacy Go-To-Market Intern - Summer 2027](https://carejobs.now/jobs/humana/pharmacy-go-to-market-intern-summer-2027?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Louisville, KY | $37,440-$96,800/yr | Dec 10 |
 | St. Elizabeth Healthcare | [Pharmacy Technician Academy Student](https://carejobs.now/jobs/st-elizabeth-healthcare/pharmacy-technician-academy-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Edgewood, Kentucky |  | Dec 1 |
 
 ## Imaging
 
-**3 open in Kentucky. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/kentucky?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Kentucky. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/kentucky?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -60,7 +59,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Optometry, nutrition and other fields
 
-**2 open in Kentucky. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/kentucky?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Kentucky. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/kentucky?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

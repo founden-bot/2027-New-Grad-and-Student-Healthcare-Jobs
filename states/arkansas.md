@@ -1,21 +1,21 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Arkansas (2027)"
-description: "12 open new graduate and student jobs outside nursing in Arkansas, at Baptist Health (Arkansas), Baptist Memorial Health Care, Unity Health and others, with the pay each posting states. Updated every day."
+description: "11 open new graduate and student jobs outside nursing in Arkansas, at Baptist Health (Arkansas), Baptist Memorial Health Care, Unity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Arkansas (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental health and social work](#mental-health-and-social-work) (1), [Pharmacy](#pharmacy) (6), [Imaging](#imaging) (3), [Laboratory](#laboratory) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental health and social work](#mental-health-and-social-work) (1), [Pharmacy](#pharmacy) (5), [Imaging](#imaging) (3), [Laboratory](#laboratory) (1)
 
 ## Therapy and rehabilitation
 
-**1 open in Arkansas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arkansas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Arkansas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arkansas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Mental health and social work
 
-**1 open in Arkansas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arkansas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Arkansas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arkansas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -31,12 +31,11 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Pharmacy
 
-**6 open in Arkansas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arkansas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**5 open in Arkansas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arkansas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Baptist Health (Arkansas) | [Pharmacy Extern](https://carejobs.now/jobs/baptist-health-arkansas/pharmacy-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Little Rock, AR and 1 more |  | Dec 28 |
-| Arkansas Children's | [Pharmacy Intern](https://carejobs.now/jobs/arkansas-childrens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Little Rock, AR |  | Dec 23 |
 | Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Little Rock, AR and 21 more | $18-$31/hr | Dec 19 |
 | University of Arkansas for Medical Sciences | [Pharmacy Intern/Student Employee PRN – UAMS Health Benton/Bryant](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/pharmacy-intern-student-employee-prn-uams-health-benton-bryant?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | AR and 1 more |  | Dec 10 |
 | Unity Health | [Pharmacy Intern, PRN](https://carejobs.now/jobs/unity-health/pharmacy-intern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Searcy, AR | $17.50-$25/hr | Dec 2 |
@@ -44,7 +43,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Imaging
 
-**3 open in Arkansas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arkansas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Arkansas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arkansas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -54,7 +53,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Mental 
 
 ## Laboratory
 
-**1 open in Arkansas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arkansas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Arkansas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/arkansas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

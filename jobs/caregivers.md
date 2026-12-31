@@ -1,32 +1,31 @@
 ---
 title: "Caregiving Jobs for New Graduates and Students (2027)"
-description: "20 open jobs for new graduates and students: caregiving, by state, with the pay each posting states. Updated every day."
+description: "19 open jobs for new graduates and students: caregiving, by state, with the pay each posting states. Updated every day."
 ---
 
 # Caregiving Jobs for New Graduates and Students (2027)
 
-**20 open in 8 states. Updated Dec 30, 2026.** [All of them, with filters](https://carejobs.now/healthcare-internships?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**19 open in 8 states. Updated Dec 31, 2026.** [All of them, with filters](https://carejobs.now/healthcare-internships?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
 ## By state
 
-[Alabama](../states/alabama.md) (1), [California](../states/california.md) (8), [Connecticut](../states/connecticut.md) (1), [Florida](../states/florida.md) (1), [Georgia](../states/georgia.md) (3), [Minnesota](../states/minnesota.md) (2), [Ohio](../states/ohio.md) (2), [Tennessee](../states/tennessee.md) (2)
+[Alabama](../states/alabama.md) (1), [California](../states/california.md) (8), [Connecticut](../states/connecticut.md) (1), [Florida](../states/florida.md) (1), [Georgia](../states/georgia.md) (3), [Minnesota](../states/minnesota.md) (2), [Ohio](../states/ohio.md) (1), [Tennessee](../states/tennessee.md) (2)
 
 ## Jobs
 
-20 of them.
+19 of them.
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Care Connect at Home | [Know a caring CNA or HHA in Boca or Delray? Tag them or share this post! ❤️ We’re looking for local caregivers for convenient 4-hour shifts right here in Boca Raton & Delray Beach. It’s the ideal setup for a parent, student, or semi-retired pro who wants](https://carejobs.now/jobs/care-connect-at-home/know-a-caring-cna-or-hha-in-boca-or-delray-tag-them-or-share-this-post-we-re-looking-for?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Boca Raton, FL |  | Dec 28 |
 | Huntsville Hospital Health System | [Patient Care Aide HS Student, Marshall Medical Centers North, Acute Care, PRN, Shift varies](https://carejobs.now/jobs/hh-health-system/patient-care-aide-hs-student-marshall-medical-centers-north-acute-care-prn-shift-varies?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Guntersville, AL |  | Dec 15 |
 | Bittersweet | [2nd Shift Residential DSP -- Pemberville, OH ( BG Area - Students Welcome to Apply!)](https://carejobs.now/jobs/bittersweet/2nd-shift-residential-dsp-pemberville-oh-bg-area-students-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pemberville, OH | $16.50-$18/hr | Dec 10 |
-| Bittersweet | [DSP - Autism Transition School - 1st Shift - Pemberville, OH ( BG Area - Students Welcome to Apply!) )](https://carejobs.now/jobs/bittersweet/dsp-autism-transition-school-1st-shift-pemberville-oh-bg-area-students-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pemberville, OH | $16.50-$17/hr | Dec 9 |
 | Comfort Keepers of North Georgia | [Caregiver - Student](https://carejobs.now/jobs/comfort-keepers-of-north-georgia/caregiver-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Ball Ground, GA | $17-$20/hr | Dec 9 |
 | Comfort Keepers of North Georgia | [Caregiver - Students](https://carejobs.now/jobs/comfort-keepers-of-north-georgia/caregiver-students?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dawsonville, GA | $17-$20/hr | Dec 9 |
 | Comfort Keepers of North Georgia | [Students - In-Home Caregivers Wanted/ Cumming](https://carejobs.now/jobs/comfort-keepers-of-north-georgia/students-in-home-caregivers-wanted-cumming?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cumming, GA | $16-$20/hr | Dec 9 |
