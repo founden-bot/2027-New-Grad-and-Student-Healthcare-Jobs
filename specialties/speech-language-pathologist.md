@@ -1,11 +1,11 @@
 ---
 title: "Speech Language Pathologist (SLP) Jobs (2027)"
-description: "32 open jobs whose title says speech language pathologist (SLP), with the place and the pay each posting states. Updated every day."
+description: "38 open jobs whose title says speech language pathologist (SLP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Speech Language Pathologist (SLP) Jobs (2027)
 
-**32 open jobs on this list whose title names this work, in 14 states. Updated Dec 30, 2026.**
+**38 open jobs on this list whose title names this work, in 14 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -38,10 +38,16 @@ description: "32 open jobs whose title says speech language pathologist (SLP), w
 | KidsCare Home Health | [Speech Language Pathologist (CCC/CFY)](https://carejobs.now/jobs/kidscare-home-health/speech-language-pathologist-ccc-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Von Ormy, TX |  | Nov 28 |
 | Adena Health System | [Speech Pathologist (FT,100%)-CFY Adena Pike- Waverly Ohio](https://carejobs.now/jobs/adena-health-system/speech-pathologist-ft-100-cfy-adena-pike-waverly-ohio?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Waverly, OH | $37.39/hr | Nov 27 |
 | PruittHealth | [Speech Therapist or CFY SNF Augusta](https://carejobs.now/jobs/pruitthealth/speech-therapist-or-cfy-snf-augusta?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Augusta, GA | up to $130,000/yr | Nov 20 |
+| WeCare Centers | [Clinical Fellow CFY Speech Language Pathologist SLP SOB $7500](https://carejobs.now/jobs/wecare-centers/clinical-fellow-cfy-speech-language-pathologist-slp-sob-7500?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Herkimer, NY | $38-$45/hr | Nov 11 |
 | New York Community Care | [Home Care Speech Language CFY $80,000.00 + Optional Chauffeur + 37 Days PTO - 25 Visits Weekly](https://carejobs.now/jobs/new-york-community-care/home-care-speech-language-cfy-80-000-00-optional-chauffeur-37-days-pto-25-visits-weekly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Queens, NY and 2 more | $80,000/yr | Nov 6 |
 | Caring Angels Home Care | [Home Care Speech Language CFY $80,000.00 + Optional Chauffeur + 37 Days PTO - 25 Visits Weekly](https://carejobs.now/jobs/caring-angels-home-care/home-care-speech-language-cfy-80-000-00-optional-chauffeur-37-days-pto-25-visits-weekly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | New York, NY | $80,000/yr | Nov 5 |
+| All About Kids | [Speech Language Pathologist - Clinical Fellowship Position](https://carejobs.now/jobs/all-about-kids/speech-language-pathologist-clinical-fellowship-position?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Huntington Station, NY | $45-$64/hr | Oct 29 |
+| Caring Angels Home Care | [Home Care SLP Clinical Fellow (CFY) $80,000.00 + 37 Days PTO + milage reimbursement + 401K Only 25 Visits Weekly](https://carejobs.now/jobs/caring-angels-home-care/home-care-slp-clinical-fellow-cfy-80-000-00-37-days-pto-milage-reimbursement-401k-only-25?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Mount Vernon, NY | $80,000/yr | Oct 29 |
+| Personal Touch Home Aides of New York | [Clinical Fellow (CFY)-Speech Language Pathologist](https://carejobs.now/jobs/personal-touch-home-aides-of-new-york/clinical-fellow-cfy-speech-language-pathologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Brooklyn, NY | $90,000-$95,000/yr | Oct 29 |
+| Personal Touch Home Aides of New York | [Speech Language Pathologist- Clinical Fellow (CFY)](https://carejobs.now/jobs/personal-touch-home-aides-of-new-york/speech-language-pathologist-clinical-fellow-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | New York, NY | $90,000-$95,000/yr | Oct 29 |
 | Riverstone Post Acute | [Speech Language Pathologist/CF SLP](https://carejobs.now/jobs/riverstone-post-acute/speech-language-pathologist-cf-slp?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Salina, KS | $48-$55/hr | Oct 29 |
 | South Mountain Rehab Center | [CF SLP](https://carejobs.now/jobs/south-mountain-rehab-center/cf-slp?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Boonsboro, MD | $42-$48/hr | Oct 29 |
 | Sterling Therapy Providers | [Speech Therapist/ Speech Language Pathologist (SLP) (CCC) or (CFY)](https://carejobs.now/jobs/sterling-therapy-providers/speech-therapist-speech-language-pathologist-slp-ccc-or-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Franconia, NH | $45-$58/hr | Oct 29 |
+| Therapy Smarts | [Speech-Language Pathologist - Clinical Fellow (CFY)](https://carejobs.now/jobs/therapy-smarts/speech-language-pathologist-clinical-fellow-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Durham, NC | $62,000-$64,000/yr | Oct 19 |
 | Adventist HealthCare | [Speech Language Pathologist (SLP), Inpatient Rehabilitation, New Grad Opportunity](https://carejobs.now/jobs/adventist-healthcare/speech-language-pathologist-slp-inpatient-rehabilitation-new-grad-opportunity?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Rockville, MD and 1 more | $34.58-$51.87/hr | Oct 7 |
 | Adventist HealthCare | [Speech Language Pathologist (SLP), Outpatient Rehabilitation, New Grad Opportunity](https://carejobs.now/jobs/adventist-healthcare/speech-language-pathologist-slp-outpatient-rehabilitation-new-grad-opportunity?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Rockville, MD and 1 more | $34.58-$51.87/hr | Oct 7 |

@@ -91,7 +91,7 @@ Jump to: [by kind of job](#by-kind-of-job), [by state](#by-state), [by city](#by
 
 ## By specialty
 
-[Physical therapist (PT)](specialties/physical-therapist.md) (39), [Speech language pathologist (SLP)](specialties/speech-language-pathologist.md) (32), [Occupational therapist (OT)](specialties/occupational-therapist.md) (20), [Optometrist](specialties/optometrist.md) (17), [Occupational therapy assistant (COTA)](specialties/occupational-therapy-assistant.md) (10), [Physical therapist assistant (PTA)](specialties/physical-therapist-assistant.md) (8), [Respiratory therapist (RT)](specialties/respiratory-therapist.md) (5)
+[Physical therapist (PT)](specialties/physical-therapist.md) (39), [Speech language pathologist (SLP)](specialties/speech-language-pathologist.md) (38), [Occupational therapist (OT)](specialties/occupational-therapist.md) (20), [Optometrist](specialties/optometrist.md) (17), [Occupational therapy assistant (COTA)](specialties/occupational-therapy-assistant.md) (10), [Physical therapist assistant (PTA)](specialties/physical-therapist-assistant.md) (8), [Respiratory therapist (RT)](specialties/respiratory-therapist.md) (5)
 
 The counts are of the jobs on this list whose title names the work.
 
