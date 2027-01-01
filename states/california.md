@@ -1,26 +1,27 @@
 ---
 title: "New Grad and Student Healthcare Jobs in California (2027)"
-description: "48 open new graduate and student jobs outside nursing in California, at A Place at Home Encinitas, Almond View Care Center, CVS Health and others, with the pay each posting states. Updated every day."
+description: "46 open new graduate and student jobs outside nursing in California, at A Place at Home Encinitas, Almond View Care Center, Walgreens and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in California (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental health and social work](#mental-health-and-social-work) (3), [Pharmacy](#pharmacy) (19), [Imaging](#imaging) (1), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (2), [Caregiving](#caregiving) (8), [Healthcare administration](#healthcare-administration) (2), [Dental](#dental) (2)
+By city: [Los Angeles](../cities/los-angeles-ca.md) (5)
+
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (10), [Pharmacy](#pharmacy) (18), [Mental health and social work](#mental-health-and-social-work) (3), [Imaging](#imaging) (1), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (3), [Caregiving](#caregiving) (7), [Healthcare administration](#healthcare-administration) (2), [Dental](#dental) (2)
 
 ## Therapy and rehabilitation
 
-**11 open in California. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**10 open in California. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Proficio Therapy Services | [Speech Language Pathologist- Clinical Fellow: Fairfield, CA](https://carejobs.now/jobs/proficio-therapy-services/speech-language-pathologist-clinical-fellow-fairfield-ca?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Fairfield, CA | $80,000-$90,000/yr | Dec 21 |
-| Sutter Health | [Physical Therapist Resident](https://carejobs.now/jobs/sutter-health/physical-therapist-resident?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Santa Barbara, CA | $99,840/yr | Dec 14 |
 | Coury & Buehler Physical Therapy | [Physical Therapy Aide Internship](https://carejobs.now/jobs/coury-and-buehler-physical-therapy/physical-therapy-aide-internship?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Irvine, CA |  | Dec 12 |
 | Rolling Hills Care Center | [Speech Therapist CFY RPE](https://carejobs.now/jobs/rolling-hills-care-center/speech-therapist-cfy-rpe?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Selma, CA |  | Dec 4 |
 | Rolling Hills Care Center | [Speech Therapist CFYs RPE](https://carejobs.now/jobs/rolling-hills-care-center/speech-therapist-cfys-rpe?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Selma, CA |  | Dec 4 |
@@ -31,30 +32,18 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 | Almond View Care Center | [Physical Therapist Assistant. Sign on Bonus New Grads Welcome! (Full Time, Part Time, PRN)](https://carejobs.now/jobs/almond-view-care-center/physical-therapist-assistant-sign-on-bonus-new-grads-welcome-full-time-part-time-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Williams, CA |  | Oct 29 |
 | Almond View Care Center | [Physical Therapist. Sign on BONUS! New Grads Welcome! (Full Time, Part Time, PRN)](https://carejobs.now/jobs/almond-view-care-center/physical-therapist-sign-on-bonus-new-grads-welcome-full-time-part-time-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Williams, CA |  | Oct 29 |
 
-## Mental health and social work
-
-**3 open in California. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
-
-| Employer | Job | For | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|---|
-| Clarvida | [Intern Pre Licensed Therapist](https://carejobs.now/jobs/clarvida/intern-pre-licensed-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Tehachapi, CA |  | Dec 29 |
-| Universal Health Services | [ACTIVITY THERAPIST - Intern](https://carejobs.now/jobs/universal-health-services/activity-therapist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chino, CA |  | Dec 8 |
-| Mindpath Health | [Outpatient Therapist - Full-Time - College Student & Young Adult Populations](https://carejobs.now/jobs/mindpath-health/outpatient-therapist-full-time-college-student-young-adult-populations?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Santa Cruz, CA and 6 more |  | Dec 8 |
-
 ## Pharmacy
 
-**19 open in California. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**18 open in California. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | San Jose, CA and 123 more | $33.50-$82.30/hr | Dec 31 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | American Canyon, CA and 605 more |  | Dec 31 |
+| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Sacramento, CA and 416 more |  | Dec 31 |
 | Albertsons Companies | [Pharmacy Graduate Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pleasanton, CA and 25 more |  | Dec 30 |
 | Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fairfield, CA and 28 more |  | Dec 30 |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Rohnert Park, CA and 692 more |  | Dec 30 |
 | CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Arroyo Grande, CA and 328 more | $23.10-$42/hr | Dec 30 |
-| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | San Jose, CA and 123 more | $33.50-$82.30/hr | Dec 30 |
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | American Canyon, CA and 604 more |  | Dec 30 |
-| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Sacramento, CA and 408 more |  | Dec 30 |
-| Kaiser Permanente | [Pharmacy Intern](https://carejobs.now/jobs/kaiser-permanente/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | South San Francisco, CA and 2 more | $42.55-$44.77/hr | Dec 23 |
 | PIH Health | [Pharmacy Intern, Per Diem](https://carejobs.now/jobs/pih-health/pharmacy-intern-per-diem?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Downey, CA |  | Dec 23 |
 | Kaiser Permanente | [Intern Pharmacist](https://carejobs.now/jobs/kaiser-permanente/intern-pharmacist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Downey, CA and 7 more | $37.53-$39.17/hr | Dec 23 |
 | Sutter Health | [Intern, Clinical Pharmacist Year 1](https://carejobs.now/jobs/sutter-health/intern-clinical-pharmacist-year-1?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Roseville, CA | $36.00/hr | Dec 23 |
@@ -65,11 +54,22 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 | CommonSpirit Health | [Pharmacist Intern](https://carejobs.now/jobs/commonspirit-health/pharmacist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Los Angeles, CA | $33.42-$41.77/hr | Dec 2 |
 | AHMC Healthcare | [Intern Pharmacist-Per Diem](https://carejobs.now/jobs/ahmc-healthcare/intern-pharmacist-per-diem?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Anaheim, CA | $26.00+/hr | Nov 26 |
 | MemorialCare | [Pharmacy Intern](https://carejobs.now/jobs/memorialcare/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Long Beach, CA | $26.50/hr | Nov 26 |
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Anaheim, CA and 1688 more |  | Oct 20 |
+| Kaiser Permanente | [Pharmacy Intern](https://carejobs.now/jobs/kaiser-permanente/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | San Jose, CA and 1 more | $42.55-$44.77/hr | Nov 23 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Los Angeles, CA and 1680 more |  | Nov 21 |
+
+## Mental health and social work
+
+**3 open in California. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+
+| Employer | Job | For | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|---|
+| Clarvida | [Intern Pre Licensed Therapist](https://carejobs.now/jobs/clarvida/intern-pre-licensed-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Tehachapi, CA |  | Dec 29 |
+| Universal Health Services | [ACTIVITY THERAPIST - Intern](https://carejobs.now/jobs/universal-health-services/activity-therapist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chino, CA |  | Dec 8 |
+| Mindpath Health | [Outpatient Therapist - Full-Time - College Student & Young Adult Populations](https://carejobs.now/jobs/mindpath-health/outpatient-therapist-full-time-college-student-young-adult-populations?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Santa Cruz, CA and 6 more |  | Dec 8 |
 
 ## Imaging
 
-**1 open in California. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in California. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -77,16 +77,17 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Optometry, nutrition and other fields
 
-**2 open in California. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in California. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Fresenius Medical Care | [Student Dietitian Clinical Placement - Oxnard, CA](https://carejobs.now/jobs/fresenius-medical-care/student-dietitian-clinical-placement-oxnard-ca?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Oxnard, CA |  | Dec 31 |
 | Valley Children's Healthcare | [Audiology Extern - Madera, CA](https://carejobs.now/jobs/valley-childrens-healthcare/audiology-extern-madera-ca?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Madera, CA | $24.15-$35.00/hr | Dec 30 |
 | Rady Children's Health | [Polysomnographic Technologist, New Grad (Evening)](https://carejobs.now/jobs/rady-childrens-health/polysomnographic-technologist-new-grad-evening?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Mission Viejo, CA | $30.94-$51.05/hr | Dec 23 |
 
 ## Caregiving
 
-**8 open in California. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**7 open in California. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -97,11 +98,10 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 | A Place at Home Encinitas | [Patient Caregiver Jobs for Nursing and Pre-Med Students (Monday-Friday, 10am to 2pm)](https://carejobs.now/jobs/a-place-at-home-encinitas/patient-caregiver-jobs-for-nursing-and-pre-med-students-monday-friday-10am-to-2pm?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Encinitas, CA | $19/hr | Oct 29 |
 | A Place at Home Encinitas | [Patient Caregiver Jobs for Nursing and Pre-Med Students (MWF 7am - 4pm)](https://carejobs.now/jobs/a-place-at-home-encinitas/patient-caregiver-jobs-for-nursing-and-pre-med-students-mwf-7am-4pm?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | San Diego, CA | $19/hr | Oct 29 |
 | A Place at Home Encinitas | [Patient Caregiver Jobs for Pre-Med and Nursing Students (Tue/Thu 8am - 5pm)](https://carejobs.now/jobs/a-place-at-home-encinitas/patient-caregiver-jobs-for-pre-med-and-nursing-students-tue-thu-8am-5pm?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | San Diego, CA | $19/hr | Oct 29 |
-| Right at Home East Bay | [Student Caregiver – Earn While You Build Experience](https://carejobs.now/jobs/right-at-home-east-bay/student-caregiver-earn-while-you-build-experience?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pleasanton, CA | $18-$21.50/hr | Oct 29 |
 
 ## Healthcare administration
 
-**2 open in California. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in California. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -110,7 +110,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (11), [Mental
 
 ## Dental
 
-**2 open in California. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in California. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/california?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

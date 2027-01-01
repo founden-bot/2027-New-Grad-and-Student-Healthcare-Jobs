@@ -1,64 +1,63 @@
 ---
 title: "New Grad and Student Healthcare Jobs in North Carolina (2027)"
-description: "28 open new graduate and student jobs outside nursing in North Carolina, at BAYADA Home Health Care, CVS Health, Catawba Valley Health System and others, with the pay each posting states. Updated every day."
+description: "27 open new graduate and student jobs outside nursing in North Carolina, at BAYADA Home Health Care, Catawba Valley Health System, Sentara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in North Carolina (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental health and social work](#mental-health-and-social-work) (2), [Pharmacy](#pharmacy) (8), [Imaging](#imaging) (1), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Medical assisting](#medical-assisting) (3), [Laboratory](#laboratory) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Pharmacy](#pharmacy) (7), [Mental health and social work](#mental-health-and-social-work) (2), [Imaging](#imaging) (1), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Medical assisting](#medical-assisting) (3), [Laboratory](#laboratory) (1)
 
 ## Therapy and rehabilitation
 
-**12 open in North Carolina. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**12 open in North Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Pittsboro, NC and 15 more |  | Dec 31 |
+| Evolve Therapy Services | [Physical Therapist Assistant (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-new-grad-friendly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Ahoskie, NC and 3 more |  | Dec 31 |
 | Cole Health | [Speech Language Pathologist (CCC or CF-SLP)](https://carejobs.now/jobs/cole-health/speech-language-pathologist-ccc-or-cf-slp?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Fayetteville, NC | $65,000-$85,000/yr | Dec 29 |
 | Evolve Therapy Services | [Occupational Therapist (New Grad Mentorship in Durham)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grad-mentorship-in-durham?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Oxford, NC |  | Dec 23 |
 | Aegis Therapies | [Speech Language Pathologist / SLP-CCC or CFY](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-ccc-or-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Hendersonville, NC |  | Dec 18 |
 | Sentara Health | [Respiratory Therapist Student Extern](https://carejobs.now/jobs/sentara-health/respiratory-therapist-student-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Elizabeth City, NC | $17/hr | Dec 15 |
-| BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Laurinburg, NC and 15 more |  | Dec 11 |
 | Sentara Health | [Physical Therapy (PT) New Graduate Fast-Track Application](https://carejobs.now/jobs/sentara-health/physical-therapy-pt-new-graduate-fast-track-application?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Elizabeth City, NC and 2 more | $96,304-$142,085/yr | Dec 8 |
 | Sentara Health | [Speech Pathology (SLP) New Graduate Fast-Track Application](https://carejobs.now/jobs/sentara-health/speech-pathology-slp-new-graduate-fast-track-application?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Elizabeth City, NC and 1 more | $94,266-$139,048/yr | Dec 8 |
-| Evolve Therapy Services | [Physical Therapist Assistant (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-new-grad-friendly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Ahoskie, NC and 2 more |  | Dec 4 |
 | BAYADA Home Health Care | [New Graduate Occupational Therapist, (OT) - Home Health Visits](https://carejobs.now/jobs/bayada/new-graduate-occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Roxboro, NC |  | Nov 24 |
 | BAYADA Home Health Care | [New Graduate Occupational Therapist, (OT) - Home Health](https://carejobs.now/jobs/bayada/new-graduate-occupational-therapist-ot-home-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Louisburg, NC |  | Nov 24 |
 | Child & Family Development | [Early Career Pediatric Physical Therapist / No Nights, Weekends Or Holidays](https://carejobs.now/jobs/child-and-family-development/early-career-pediatric-physical-therapist-no-nights-weekends-or-holidays?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Charlotte, NC |  | Nov 20 |
 | Therapy Smarts | [Speech-Language Pathologist - Clinical Fellow (CFY)](https://carejobs.now/jobs/therapy-smarts/speech-language-pathologist-clinical-fellow-cfy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Durham, NC | $62,000-$64,000/yr | Oct 19 |
 
+## Pharmacy
+
+**7 open in North Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+
+| Employer | Job | For | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|---|
+| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cary, NC and 123 more | $33.50-$82.30/hr | Dec 31 |
+| Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Raleigh, NC and 22 more | $18-$31/hr | Dec 31 |
+| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cary, NC and 328 more | $23.10-$42/hr | Dec 30 |
+| Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Salisbury, NC and 93 more | $33.50-$82.30/hr | Dec 22 |
+| WakeMed | [Pharmacy Intern](https://carejobs.now/jobs/wakemed/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Raleigh, NC |  | Dec 16 |
+| FirstHealth of the Carolinas | [Pharmacy Student Technician](https://carejobs.now/jobs/firsthealth-of-the-carolinas/pharmacy-student-technician?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pinehurst, NC |  | Dec 15 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Asheville, NC and 1680 more |  | Nov 21 |
+
 ## Mental health and social work
 
-**2 open in North Carolina. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in North Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Action Behavior Centers | [Student Analyst Graduate Level RBT - Charlotte, NC](https://carejobs.now/jobs/action-behavior-centers/student-analyst-graduate-level-rbt-charlotte-nc?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Charlotte, NC |  | Dec 11 |
 | Action Behavior Centers | [Student Analyst Graduate Level RBT - Raleigh, NC](https://carejobs.now/jobs/action-behavior-centers/student-analyst-graduate-level-rbt-raleigh-nc?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Raleigh, NC |  | Dec 11 |
 
-## Pharmacy
-
-**8 open in North Carolina. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
-
-| Employer | Job | For | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|---|
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Hampstead, NC and 692 more |  | Dec 30 |
-| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cary, NC and 328 more | $23.10-$42/hr | Dec 30 |
-| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cary, NC and 123 more | $33.50-$82.30/hr | Dec 30 |
-| Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Salisbury, NC and 93 more | $33.50-$82.30/hr | Dec 22 |
-| Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Raleigh, NC and 21 more | $18-$31/hr | Dec 19 |
-| WakeMed | [Pharmacy Intern](https://carejobs.now/jobs/wakemed/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Raleigh, NC |  | Dec 16 |
-| FirstHealth of the Carolinas | [Pharmacy Student Technician](https://carejobs.now/jobs/firsthealth-of-the-carolinas/pharmacy-student-technician?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pinehurst, NC |  | Dec 15 |
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Asheville, NC and 1688 more |  | Oct 20 |
-
 ## Imaging
 
-**1 open in North Carolina. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in North Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -66,7 +65,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental
 
 ## Optometry, nutrition and other fields
 
-**1 open in North Carolina. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in North Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -74,7 +73,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental
 
 ## Medical assisting
 
-**3 open in North Carolina. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in North Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -84,7 +83,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (12), [Mental
 
 ## Laboratory
 
-**1 open in North Carolina. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in North Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/north-carolina?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

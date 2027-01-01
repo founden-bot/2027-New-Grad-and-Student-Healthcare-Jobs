@@ -1,28 +1,29 @@
 ---
 title: "Medical Assisting Jobs for New Graduates and Students (2027)"
-description: "23 open jobs for new graduates and students: medical assisting, by state, with the pay each posting states. Updated every day."
+description: "24 open jobs for new graduates and students: medical assisting, by state, with the pay each posting states. Updated every day."
 ---
 
 # Medical Assisting Jobs for New Graduates and Students (2027)
 
-**23 open in 10 states. Updated Dec 31, 2026.** [All of them, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**24 open in 11 states. Updated Jan 1, 2027.** [All of them, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
 ## By state
 
-[Alabama](../states/alabama.md) (1), [Connecticut](../states/connecticut.md) (1), [Indiana](../states/indiana.md) (1), [Massachusetts](../states/massachusetts.md) (9), [Michigan](../states/michigan.md) (3), [Missouri](../states/missouri.md) (1), [New York](../states/new-york.md) (1), [North Carolina](../states/north-carolina.md) (3), [Ohio](../states/ohio.md) (2), [Rhode Island](../states/rhode-island.md) (2)
+[Alabama](../states/alabama.md) (1), [Connecticut](../states/connecticut.md) (1), [Indiana](../states/indiana.md) (1), [Massachusetts](../states/massachusetts.md) (9), [Michigan](../states/michigan.md) (3), [Missouri](../states/missouri.md) (1), [New York](../states/new-york.md) (1), [North Carolina](../states/north-carolina.md) (3), [Ohio](../states/ohio.md) (2), [Pennsylvania](../states/pennsylvania.md) (1), [Rhode Island](../states/rhode-island.md) (2)
 
 ## Jobs
 
-23 of them.
+24 of them.
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Geisinger | [Medical Assistant Student - Paid Training Program](https://carejobs.now/jobs/geisinger/medical-assistant-student-paid-training-program?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Port Matilda, PA and 2 more |  | Dec 31 |
 | PhyNet Dermatology | [Medical Assistant - Gap Student - Norwell/Plymouth, MA](https://carejobs.now/jobs/phynet-dermatology/medical-assistant-gap-student-norwell-plymouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Norwell/Plymouth, MA | $20-$24/hr | Dec 29 |
 | South Shore Skin Center | [Medical Assistant - Gap Student - Norwell/Plymouth, MA](https://carejobs.now/jobs/south-shore-skin-center/medical-assistant-gap-student-norwell-plymouth-ma?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Norwell/Plymouth, MA | $20-$24/hr | Dec 29 |
 | Beth Israel Lahey Health | [Medical Assistant - Co-op](https://carejobs.now/jobs/beth-israel-lahey-health/medical-assistant-co-op?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chelsea, MA | $19.00-$21.00/hr | Dec 28 |

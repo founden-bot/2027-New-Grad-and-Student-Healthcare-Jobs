@@ -1,18 +1,19 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Orlando, FL (2027)"
-description: "5 open new graduate and student jobs outside nursing in Orlando, Florida, with the pay each posting states. Updated every day."
+description: "6 open new graduate and student jobs outside nursing in Orlando, Florida, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Orlando, FL (2027)
 
-**5 open new graduate and student jobs outside nursing in Orlando, FL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Florida: [open them with filters](https://carejobs.now/healthcare-internships/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open new graduate and student jobs outside nursing in Orlando, FL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Florida: [open them with filters](https://carejobs.now/new-grad-healthcare-jobs/florida?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Florida](../states/florida.md) · [All new graduate and student jobs outside nursing](../README.md)
 
 | Employer | Job | For | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students |  | Dec 31 |
 | Harmony United Psychiatric Care | [Psychotherapist Intern Outpatient Clinic– CSW / MHC / MFT/ Independent Contractor/Orlando](https://carejobs.now/jobs/harmony-united-psychiatric-care/psychotherapist-intern-outpatient-clinic-csw-mhc-mft-independent-contractor-orlando?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students |  | Dec 15 |
 | Orlando Health | [Sonography Intern](https://carejobs.now/jobs/orlando-health/sonography-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students |  | Dec 15 |
 | AdventHealth | [New Graduate Neonatal and Pediatric Respiratory Therapist](https://carejobs.now/jobs/adventhealth/new-graduate-neonatal-and-pediatric-respiratory-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | $28.97-$53.88/hr | Dec 14 |

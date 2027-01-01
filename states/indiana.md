@@ -1,21 +1,21 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Indiana (2027)"
-description: "27 open new graduate and student jobs outside nursing in Indiana, at Deaconess Health System, Meijer, Parkview Health and others, with the pay each posting states. Updated every day."
+description: "26 open new graduate and student jobs outside nursing in Indiana, at Deaconess Health System, Meijer, Parkview Health and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Indiana (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (4), [Pharmacy](#pharmacy) (9), [Imaging](#imaging) (8), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (2), [Surgical technology](#surgical-technology) (3), [Medical assisting](#medical-assisting) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (4), [Pharmacy](#pharmacy) (8), [Imaging](#imaging) (8), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (2), [Surgical technology](#surgical-technology) (3), [Medical assisting](#medical-assisting) (1)
 
 ## Therapy and rehabilitation
 
-**4 open in Indiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Indiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -26,15 +26,14 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (4), [Pharmac
 
 ## Pharmacy
 
-**9 open in Indiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in Indiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://carejobs.now/jobs/cvs-health/foreign-pharmacy-grad-international-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Hammond, IN and 692 more |  | Dec 30 |
-| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Carmel, IN and 123 more | $33.50-$82.30/hr | Dec 30 |
+| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Carmel, IN and 123 more | $33.50-$82.30/hr | Dec 31 |
+| Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | West Lafayette, IN and 22 more | $18-$31/hr | Dec 31 |
 | Meijer | [Pharmacy Intern - Zionsville, IN](https://carejobs.now/jobs/meijer/pharmacy-intern-zionsville-in?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Zionsville, IN |  | Dec 23 |
 | Parkview Health | [Pharmacy Summer Clinical Intern](https://carejobs.now/jobs/parkview-health/pharmacy-summer-clinical-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fort Wayne, IN |  | Dec 22 |
-| Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | West Lafayette, IN and 21 more | $18-$31/hr | Dec 19 |
 | Meijer | [Pharmacy Undergrad 1 year Intern - Muncie, IN](https://carejobs.now/jobs/meijer/pharmacy-undergrad-1-year-intern-muncie-in?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Muncie, IN |  | Dec 9 |
 | Meijer | [Pharmacy Undergrad Intern Year 1 - Marion, IN](https://carejobs.now/jobs/meijer/pharmacy-undergrad-intern-year-1-marion-in?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Marion, IN |  | Dec 8 |
 | Encompass Health | [Pharmacy Intern](https://carejobs.now/jobs/encompass-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Newburgh, IN and 3 more |  | Dec 7 |
@@ -42,7 +41,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (4), [Pharmac
 
 ## Imaging
 
-**8 open in Indiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in Indiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -57,7 +56,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (4), [Pharmac
 
 ## Optometry, nutrition and other fields
 
-**2 open in Indiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Indiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -66,7 +65,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (4), [Pharmac
 
 ## Surgical technology
 
-**3 open in Indiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Indiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -76,7 +75,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (4), [Pharmac
 
 ## Medical assisting
 
-**1 open in Indiana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Indiana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/indiana?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

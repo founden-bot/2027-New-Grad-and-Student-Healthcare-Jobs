@@ -1,28 +1,28 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Colorado (2027)"
-description: "29 open new graduate and student jobs outside nursing in Colorado, at Woven Care, KidsCare Home Health, Albertsons Companies and others, with the pay each posting states. Updated every day."
+description: "28 open new graduate and student jobs outside nursing in Colorado, at Woven Care, KidsCare Home Health, Albertsons Companies and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Colorado (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Aurora](../cities/aurora-co.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (16), [Mental health and social work](#mental-health-and-social-work) (5), [Pharmacy](#pharmacy) (4), [Imaging](#imaging) (3), [Dental](#dental) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (16), [Pharmacy](#pharmacy) (4), [Mental health and social work](#mental-health-and-social-work) (5), [Imaging](#imaging) (2), [Dental](#dental) (1)
 
 ## Therapy and rehabilitation
 
-**16 open in Colorado. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**16 open in Colorado. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Life Care Centers of America | [Speech Language Pathologist (SLP) Clinical Fellow (CF) / Speech Therapist (ST)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp-clinical-fellow-cf-speech-therapist-st?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Aurora, CO and 1 more | $40-$55/hr | Dec 22 |
-| Care Options for Kids | [Speech Language Pathologist - Clinical Fellow (CF)](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-clinical-fellow-cf?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Littleton, CO and 13 more |  | Dec 17 |
+| Care Options for Kids | [Speech Language Pathologist - Clinical Fellow (CF)](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-clinical-fellow-cf?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Littleton, CO and 8 more | $84,000-$169,000/yr | Dec 17 |
 | Care Options for Kids | [Speech Language Pathologist - Clinical Fellow (CF)-Up to $3,000 Sign On Bonus](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-clinical-fellow-cf-up-to-3-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Lakewood, CO | $114,400-$169,000/yr | Dec 17 |
 | Life Care Centers of America | [Speech Language Pathologist (SLP) Speech Therapist (ST) / Clinical Fellow (CF)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp-speech-therapist-st-clinical-fellow-cf?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Fort Morgan, CO | $40-$55/hr | Dec 14 |
 | KidsCare Home Health | [Speech Language Pathologist - Clinical Fellow](https://carejobs.now/jobs/kidscare-home-health/speech-language-pathologist-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Colorado Springs, CO and 12 more |  | Dec 5 |
@@ -38,9 +38,20 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (16), [Mental
 | Woven Care | [Certified Occupational Therapy Assistant (COTA) – New Grad](https://carejobs.now/jobs/woven-care/certified-occupational-therapy-assistant-cota-new-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Colorado Springs, Colorado | $30-$32/hr | Nov 30 |
 | Woven Care | [Certified Occupational Therapy Assistant (COTA) – Early Career](https://carejobs.now/jobs/woven-care/certified-occupational-therapy-assistant-cota-early-career?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Colorado Springs, Colorado | $32/hr | Nov 30 |
 
+## Pharmacy
+
+**4 open in Colorado. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+
+| Employer | Job | For | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|---|
+| Albertsons Companies | [Pharmacy Graduate Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Grand Junction, CO and 25 more |  | Dec 30 |
+| Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lone Tree, CO and 28 more |  | Dec 30 |
+| Intermountain Health | [Hospital Inpatient Pharmacy Intern](https://carejobs.now/jobs/intermountain-health/hospital-inpatient-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Denver, CO | $25.19/hr | Dec 29 |
+| Intermountain Health | [Hospital Pharmacy Intern 2](https://carejobs.now/jobs/intermountain-health/hospital-pharmacy-intern-2?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Wheat Ridge, CO | $25.19/hr | Dec 21 |
+
 ## Mental health and social work
 
-**5 open in Colorado. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**5 open in Colorado. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -50,30 +61,18 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (16), [Mental
 | United Care ABA-Colorado | [Part Time Student Job Working with Kids With Autism Psych Social Work Education Majors](https://carejobs.now/jobs/united-care-aba-colorado/part-time-student-job-working-with-kids-with-autism-psych-social-work-education-majors?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Aurora, CO and 5 more | $22-$28/hr | Oct 29 |
 | United Care ABA-Colorado | [Student Job Working with Kids with Autism Psych Social Work Education Majors](https://carejobs.now/jobs/united-care-aba-colorado/student-job-working-with-kids-with-autism-psych-social-work-education-majors?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Colorado Springs, CO and 1 more | $21-$23+/hr | Oct 29 |
 
-## Pharmacy
-
-**4 open in Colorado. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
-
-| Employer | Job | For | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|---|
-| Albertsons Companies | [Pharmacy Graduate Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-graduate-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Grand Junction, CO and 25 more |  | Dec 30 |
-| Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lone Tree, CO and 28 more |  | Dec 30 |
-| Intermountain Health | [Hospital Inpatient Pharmacy Intern](https://carejobs.now/jobs/intermountain-health/hospital-inpatient-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Denver, CO | $25.19/hr | Dec 29 |
-| Intermountain Health | [Hospital Pharmacy Intern 2](https://carejobs.now/jobs/intermountain-health/hospital-pharmacy-intern-2?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Wheat Ridge, CO | $25.19/hr | Dec 21 |
-
 ## Imaging
 
-**3 open in Colorado. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Colorado. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Denver Health | [Intern, Radiography Technologist](https://carejobs.now/jobs/denver-health/intern-radiography-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Denver, CO | $22.00/hr | Dec 24 |
 | CommonSpirit Health | [Imaging Tech Student](https://carejobs.now/jobs/commonspirit-health/imaging-tech-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Lakewood, CO and 2 more | $18-$26.85/hr | Dec 4 |
-| AdventHealth | [Mammographer Assistant/Student Tech](https://carejobs.now/jobs/adventhealth/mammographer-assistant-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Littleton, CO | $27.15-$50.50/hr | Oct 7 |
 
 ## Dental
 
-**1 open in Colorado. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Colorado. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/colorado?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

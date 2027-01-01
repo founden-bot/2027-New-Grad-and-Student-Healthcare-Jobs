@@ -5,17 +5,17 @@ description: "19 open jobs for new graduates and students: caregiving, by state,
 
 # Caregiving Jobs for New Graduates and Students (2027)
 
-**19 open in 8 states. Updated Dec 31, 2026.** [All of them, with filters](https://carejobs.now/healthcare-internships?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**19 open in 8 states. Updated Jan 1, 2027.** [All of them, with filters](https://carejobs.now/healthcare-internships?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
 ## By state
 
-[Alabama](../states/alabama.md) (1), [California](../states/california.md) (8), [Connecticut](../states/connecticut.md) (1), [Florida](../states/florida.md) (1), [Georgia](../states/georgia.md) (3), [Minnesota](../states/minnesota.md) (2), [Ohio](../states/ohio.md) (1), [Tennessee](../states/tennessee.md) (2)
+[Alabama](../states/alabama.md) (1), [California](../states/california.md) (7), [Connecticut](../states/connecticut.md) (1), [Florida](../states/florida.md) (2), [Georgia](../states/georgia.md) (3), [Minnesota](../states/minnesota.md) (2), [Ohio](../states/ohio.md) (1), [Tennessee](../states/tennessee.md) (2)
 
 ## Jobs
 
@@ -23,6 +23,7 @@ The newest come first.
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Care Connect at Home | [Flexible HHA / CNA Caregiver (Nursing Students Welcome) - Part-Time / PRN](https://carejobs.now/jobs/care-connect-at-home/flexible-hha-cna-caregiver-nursing-students-welcome-part-time-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Boca Raton, FL |  | Dec 31 |
 | Care Connect at Home | [Know a caring CNA or HHA in Boca or Delray? Tag them or share this post! ❤️ We’re looking for local caregivers for convenient 4-hour shifts right here in Boca Raton & Delray Beach. It’s the ideal setup for a parent, student, or semi-retired pro who wants](https://carejobs.now/jobs/care-connect-at-home/know-a-caring-cna-or-hha-in-boca-or-delray-tag-them-or-share-this-post-we-re-looking-for?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Boca Raton, FL |  | Dec 28 |
 | Huntsville Hospital Health System | [Patient Care Aide HS Student, Marshall Medical Centers North, Acute Care, PRN, Shift varies](https://carejobs.now/jobs/hh-health-system/patient-care-aide-hs-student-marshall-medical-centers-north-acute-care-prn-shift-varies?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Guntersville, AL |  | Dec 15 |
 | Bittersweet | [2nd Shift Residential DSP -- Pemberville, OH ( BG Area - Students Welcome to Apply!)](https://carejobs.now/jobs/bittersweet/2nd-shift-residential-dsp-pemberville-oh-bg-area-students-welcome-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pemberville, OH | $16.50-$18/hr | Dec 10 |
@@ -41,4 +42,3 @@ The newest come first.
 | A Place at Home Yorba Linda | [Caregiver Jobs for Nursing Students](https://carejobs.now/jobs/a-place-at-home-yorba-linda/caregiver-jobs-for-nursing-students?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fullerton, CA | $18.50/hr | Oct 29 |
 | A Place at Home Yorba Linda | [Caregiver Jobs for Nursing and Premed Students](https://carejobs.now/jobs/a-place-at-home-yorba-linda/caregiver-jobs-for-nursing-and-premed-students?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Brea, CA | $19/hr | Oct 29 |
 | Right at Home Chattanooga | [Caregiver (Healthcare Students Encouraged to Apply)](https://carejobs.now/jobs/right-at-home-chattanooga/caregiver-healthcare-students-encouraged-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chattanooga, TN | $15-$18/hr | Oct 29 |
-| Right at Home East Bay | [Student Caregiver – Earn While You Build Experience](https://carejobs.now/jobs/right-at-home-east-bay/student-caregiver-earn-while-you-build-experience?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pleasanton, CA | $18-$21.50/hr | Oct 29 |

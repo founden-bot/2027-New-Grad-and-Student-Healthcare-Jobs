@@ -1,13 +1,13 @@
 ---
 title: "Occupational Therapist (OT) Jobs (2027)"
-description: "21 open jobs whose title says occupational therapist (OT), with the place and the pay each posting states. Updated every day."
+description: "19 open jobs whose title says occupational therapist (OT), with the place and the pay each posting states. Updated every day."
 ---
 
 # Occupational Therapist (OT) Jobs (2027)
 
-**21 open jobs on this list whose title names this work, in 11 states. Updated Dec 31, 2026.**
+**19 open jobs on this list whose title names this work, in 10 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Occupational therapist (OT) jobs, all of them with filters](https://carejobs.now/occupations/occupational-therapist?utm_source=github&utm_medium=new-grad-allied-jobs-list) · [All new graduate and student jobs outside nursing](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -26,9 +26,7 @@ description: "21 open jobs whose title says occupational therapist (OT), with th
 | Evolve Therapy Services | [Occupational Therapist (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grad-friendly?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Old Saybrook, CT and 1 more | $40-$70/hr | Nov 19 |
 | Evolve Therapy Services | [Occupational Therapist (New Grads Encouraged to Apply)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grads-encouraged-to-apply?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Westport, CT | $40-$45/hr | Nov 19 |
 | FOX Rehabilitation | [Occupational Therapist (New Grad Mentor Program) - Charleston, SC](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-new-grad-mentor-program-charleston-sc?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Charleston, SC | $70,000-$101,000/yr | Nov 17 |
-| FOX Rehabilitation | [Occupational Therapist (New Grad Mentor Program) - Greater Janesville, WI](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-new-grad-mentor-program-greater-janesville-wi?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | WI |  | Nov 17 |
 | FOX Rehabilitation | [Occupational Therapist (New Grad Mentor Program) - Greater Odenton, MD](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-new-grad-mentor-program-greater-odenton-md?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Greater Odenton, MD | $71,000-$109,000/yr | Nov 17 |
-| FOX Rehabilitation | [Occupational Therapist (New Grad Mentor Program) - Greater St. Louis City, MO](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-new-grad-mentor-program-greater-st-louis-city-mo?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | MO |  | Nov 17 |
 | FOX Rehabilitation | [Occupational Therapist (New Grad Mentor Program) - Summerville, SC](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-new-grad-mentor-program-summerville-sc?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Summerville, SC | $70,000-$101,000/yr | Nov 17 |
 | Sterling Healthcare and Rehabilitation Center | [Occupational Therapist New Grads Welcome](https://carejobs.now/jobs/sterling-healthcare-and-rehabilitation-center/occupational-therapist-new-grads-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Media, PA |  | Nov 11 |
 | Almond View Care Center | [Occupational Therapist. Sign on BONUS! New Grads Welcome! (Full Time, Part Time, PRN)](https://carejobs.now/jobs/almond-view-care-center/occupational-therapist-sign-on-bonus-new-grads-welcome-full-time-part-time-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Williams, CA |  | Oct 29 |

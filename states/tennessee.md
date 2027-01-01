@@ -1,21 +1,21 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Tennessee (2027)"
-description: "17 open new graduate and student jobs outside nursing in Tennessee, at Walgreens, Vanderbilt University Medical Center, Aegis Therapies and others, with the pay each posting states. Updated every day."
+description: "14 open new graduate and student jobs outside nursing in Tennessee, at Vanderbilt University Medical Center, Walgreens, Aegis Therapies and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Tennessee (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmacy](#pharmacy) (5), [Imaging](#imaging) (2), [Surgical technology](#surgical-technology) (1), [Caregiving](#caregiving) (2), [Healthcare administration](#healthcare-administration) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmacy](#pharmacy) (3), [Imaging](#imaging) (2), [Caregiving](#caregiving) (2), [Healthcare administration](#healthcare-administration) (1)
 
 ## Therapy and rehabilitation
 
-**6 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Tennessee. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -28,36 +28,26 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Pharmacy
 
-**5 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Tennessee. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Nashville, TN and 604 more |  | Dec 30 |
+| Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Murfreesboro, TN and 22 more | $18-$31/hr | Dec 31 |
 | UnitedHealth Group | [Pharmacist Intern Behavioral Health](https://carejobs.now/jobs/unitedhealth-group/pharmacist-intern-behavioral-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Johnson City, TN and 3 more | $16-$25/hr | Dec 28 |
-| CHS (Community Health Systems) | [Pharmacy Intern - PRN](https://carejobs.now/jobs/chs-community-health-systems/pharmacy-intern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Knoxville, TN |  | Dec 23 |
 | Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Nashville, TN and 93 more | $33.50-$82.30/hr | Dec 22 |
-| Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Murfreesboro, TN and 21 more | $18-$31/hr | Dec 19 |
 
 ## Imaging
 
-**2 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Tennessee. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
 | Ascension | [CT Technologist Intern](https://carejobs.now/jobs/ascension/ct-technologist-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Murfreesboro, TN | $16.89-$19.82/hr | Dec 7 |
 | Baptist Memorial Health Care | [Technologist-Radiology Student](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-radiology-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Union City, TN and 5 more |  | Nov 19 |
 
-## Surgical technology
-
-**1 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
-
-| Employer | Job | For | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|---|
-| CommonSpirit Health | [Surgical Technician Intern](https://carejobs.now/jobs/commonspirit-health/surgical-technician-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chattanooga, TN | $18.06-$25.51/hr | Nov 6 |
-
 ## Caregiving
 
-**2 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Tennessee. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -66,7 +56,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmac
 
 ## Healthcare administration
 
-**1 open in Tennessee. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Tennessee. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/tennessee?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

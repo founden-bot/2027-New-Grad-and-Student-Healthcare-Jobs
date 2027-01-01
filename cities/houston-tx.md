@@ -1,13 +1,13 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Houston, TX (2027)"
-description: "6 open new graduate and student jobs outside nursing in Houston, Texas, with the pay each posting states. Updated every day."
+description: "5 open new graduate and student jobs outside nursing in Houston, Texas, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Houston, TX (2027)
 
-**6 open new graduate and student jobs outside nursing in Houston, TX, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Texas: [open them with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**5 open new graduate and student jobs outside nursing in Houston, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Texas: [open them with filters](https://carejobs.now/healthcare-internships/texas?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Texas](../states/texas.md) · [All new graduate and student jobs outside nursing](../README.md)
 
@@ -18,4 +18,3 @@ description: "6 open new graduate and student jobs outside nursing in Houston, T
 | KidsCare Home Health | [Bilingual Speech Language Pathologist - Clinical Fellow](https://carejobs.now/jobs/kidscare-home-health/bilingual-speech-language-pathologist-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates |  | Dec 5 |
 | KidsCare Home Health | [Speech Language Pathologist - Clinical Fellow](https://carejobs.now/jobs/kidscare-home-health/speech-language-pathologist-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates |  | Dec 5 |
 | Therapy Spot | [Elementary Speech-Language Pathologists (SLP-CCC or Clinical Fellow)](https://carejobs.now/jobs/therapy-spot/elementary-speech-language-pathologists-slp-ccc-or-clinical-fellow?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | $55-$65/hr | Dec 1 |
-| Olive Branch ABA | [Board Certified Behavior Analyst (BCBA) – New & Early Career BCBAs Welcome](https://carejobs.now/jobs/olive-branch-aba/board-certified-behavior-analyst-bcba-new-early-career-bcbas-welcome?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | $75-$85/hr | Oct 29 |

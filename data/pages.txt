@@ -5,13 +5,13 @@ https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/a
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/baltimore-md.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/birmingham-al.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/bronx-ny.html
-https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/chicago-il.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/cincinnati-oh.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/cleveland-oh.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/dayton-oh.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/fargo-nd.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/houston-tx.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/huntsville-al.html
+https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/los-angeles-ca.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/louisville-ky.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/madison-wi.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/media-pa.html
@@ -23,6 +23,7 @@ https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/n
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/orlando-fl.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/phoenix-az.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/pittsburgh-pa.html
+https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/richmond-va.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/rockville-md.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/salt-lake-city-ut.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/cities/springfield-mo.html
@@ -42,6 +43,7 @@ https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/employer
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/employers/evolve-therapy-services.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/employers/eye-to-eye.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/employers/fox-rehabilitation.html
+https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/employers/geisinger.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/employers/harmony-united-psychiatric-care.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/employers/henry-ford-health.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/employers/hh-health-system.html
@@ -67,8 +69,8 @@ https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/employer
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/jobs/admin.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/jobs/allied-health.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/jobs/caregivers.html
+https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/jobs/dental.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/jobs/imaging.html
-https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/jobs/lab.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/jobs/medical-assistants.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/jobs/mental-health.html
 https://founden-bot.github.io/2027-New-Grad-and-Student-Healthcare-Jobs/jobs/pharmacy.html

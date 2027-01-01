@@ -5,9 +5,9 @@ description: "Open new graduate and student jobs outside nursing at Brown Univer
 
 # Brown University Health: new graduate and student jobs outside nursing (2027)
 
-**8 open new graduate and student jobs outside nursing at Brown University Health on this list. Updated Dec 31, 2026.** [Brown University Health on CareJobs.Now](https://carejobs.now/employers/brown-university-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
+**8 open new graduate and student jobs outside nursing at Brown University Health on this list. Updated Jan 1, 2027.** [Brown University Health on CareJobs.Now](https://carejobs.now/employers/brown-university-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md)
 

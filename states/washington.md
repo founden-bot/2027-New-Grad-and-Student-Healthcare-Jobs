@@ -7,7 +7,7 @@ description: "11 open new graduate and student jobs outside nursing in Washingto
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Pharmac
 
 ## Therapy and rehabilitation
 
-**1 open in Washington. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Washington. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -23,18 +23,18 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Pharmac
 
 ## Pharmacy
 
-**4 open in Washington. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Washington. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Gig Harbor, WA and 416 more |  | Dec 31 |
 | Albertsons Companies | [Pharmacy Student Intern](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Kirkland, WA and 28 more |  | Dec 30 |
-| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Gig Harbor, WA and 408 more |  | Dec 30 |
 | International Community Health Services | [Pharmacy Intern](https://carejobs.now/jobs/international-community-health-services/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Seattle, WA and 1 more | $22.92-$33.56/hr | Dec 17 |
 | Albertsons Companies | [Pharmacy Student Intern-Washington & Alaska](https://carejobs.now/jobs/albertsons-companies/pharmacy-student-intern-washington-alaska?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bellevue, WA | $22-$26/hr | Nov 20 |
 
 ## Imaging
 
-**2 open in Washington. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Washington. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Pharmac
 
 ## Optometry, nutrition and other fields
 
-**2 open in Washington. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Washington. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -52,7 +52,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Pharmac
 
 ## Surgical technology
 
-**1 open in Washington. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Washington. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -60,7 +60,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (1), [Pharmac
 
 ## Dental
 
-**1 open in Washington. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Washington. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/washington?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

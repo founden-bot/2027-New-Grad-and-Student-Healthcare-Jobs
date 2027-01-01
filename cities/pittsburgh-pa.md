@@ -1,13 +1,13 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Pittsburgh, PA (2027)"
-description: "14 open new graduate and student jobs outside nursing in Pittsburgh, Pennsylvania, with the pay each posting states. Updated every day."
+description: "12 open new graduate and student jobs outside nursing in Pittsburgh, Pennsylvania, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Pittsburgh, PA (2027)
 
-**14 open new graduate and student jobs outside nursing in Pittsburgh, PA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [open them with filters](https://carejobs.now/healthcare-internships/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**12 open new graduate and student jobs outside nursing in Pittsburgh, PA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Pennsylvania: [open them with filters](https://carejobs.now/new-grad-healthcare-jobs/pennsylvania?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Pennsylvania](../states/pennsylvania.md) · [All new graduate and student jobs outside nursing](../README.md)
 
@@ -23,7 +23,5 @@ description: "14 open new graduate and student jobs outside nursing in Pittsburg
 | UPMC | [Imaging Student Technologist](https://carejobs.now/jobs/upmc/imaging-student-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | $19.99-$29.59/hr | Nov 7 |
 | UPMC | [Respiratory Care Intern - UPMC Children's Hospital of Pittsburgh](https://carejobs.now/jobs/upmc/respiratory-care-intern-upmc-children-s-hospital-of-pittsburgh?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | $20.55/hr | Nov 5 |
 | UPMC | [Pharmacy Intern](https://carejobs.now/jobs/upmc/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | $20.80-$31.94/hr | Oct 7 |
-| UPMC | [Physical Therapy Resident-Geriatric](https://carejobs.now/jobs/upmc/physical-therapy-resident-geriatric?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | $26.03/hr | Oct 7 |
-| UPMC | [Physical Therapy Resident-Neurology](https://carejobs.now/jobs/upmc/physical-therapy-resident-neurology?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | $26.03/hr | Oct 7 |
 | UPMC | [Respiratory Care Intern - UPMC Presbyterian](https://carejobs.now/jobs/upmc/respiratory-care-intern-upmc-presbyterian?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | $20.55/hr | Oct 7 |
 | UPMC | [Respiratory Care Intern - UPMC Shadyside](https://carejobs.now/jobs/upmc/respiratory-care-intern-upmc-shadyside?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | $20.55/hr | Oct 7 |

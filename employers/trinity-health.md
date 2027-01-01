@@ -5,9 +5,9 @@ description: "Open new graduate and student jobs outside nursing at Trinity Heal
 
 # Trinity Health: new graduate and student jobs outside nursing (2027)
 
-**13 open new graduate and student jobs outside nursing at Trinity Health on this list. Updated Dec 31, 2026.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
+**12 open new graduate and student jobs outside nursing at Trinity Health on this list. Updated Jan 1, 2027.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md)
 
@@ -25,4 +25,3 @@ description: "Open new graduate and student jobs outside nursing at Trinity Heal
 | [Pharm Intern Main Outpatient Pharmacy](https://carejobs.now/jobs/trinity-health/pharm-intern-main-outpatient-pharmacy?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Des Moines, IA |  | Dec 1 |
 | [SAHS\_Student Nuclear Medicine Technologist](https://carejobs.now/jobs/trinity-health/sahs-student-nuclear-medicine-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Nampa, ID |  | Dec 1 |
 | [Pharmacy Intern - Mount Carmel Outpatient Pharmacy (P1/P2)](https://carejobs.now/jobs/trinity-health/pharmacy-intern-mount-carmel-outpatient-pharmacy-p1-p2?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Westerville, OH |  | Nov 24 |
-| [Respiratory Care Extern](https://carejobs.now/jobs/trinity-health/respiratory-care-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Livonia, MI |  | Nov 5 |

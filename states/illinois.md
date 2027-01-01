@@ -1,23 +1,36 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Illinois (2027)"
-description: "24 open new graduate and student jobs outside nursing in Illinois, at Walgreens, Instructional ABA Consultants, Advocate Health and others, with the pay each posting states. Updated every day."
+description: "23 open new graduate and student jobs outside nursing in Illinois, at Walgreens, Instructional ABA Consultants, Advocate Health and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Illinois (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (5)
+Jump to: [Pharmacy](#pharmacy) (8), [Mental health and social work](#mental-health-and-social-work) (8), [Imaging](#imaging) (3), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Surgical technology](#surgical-technology) (1), [Laboratory](#laboratory) (2)
 
-Jump to: [Mental health and social work](#mental-health-and-social-work) (9), [Pharmacy](#pharmacy) (8), [Imaging](#imaging) (3), [Optometry, nutrition and other fields](#optometry-nutrition-and-other-fields) (1), [Surgical technology](#surgical-technology) (1), [Laboratory](#laboratory) (2)
+## Pharmacy
+
+**8 open in Illinois. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+
+| Employer | Job | For | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|---|
+| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Edwardsville, IL and 123 more | $33.50-$82.30/hr | Dec 31 |
+| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chicago, IL and 416 more |  | Dec 31 |
+| Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Metropolis, IL and 22 more | $18-$31/hr | Dec 31 |
+| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Carbondale, IL and 328 more | $23.10-$42/hr | Dec 30 |
+| Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fairview Heights, IL and 93 more | $33.50-$82.30/hr | Dec 22 |
+| UChicago Medicine | [Student Pharmacy Intern- Outpatient](https://carejobs.now/jobs/uchicago-medicine/student-pharmacy-intern-outpatient?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chicago, IL | $18-$21/hr | Dec 15 |
+| Blessing Hospital | [Pharmacy Intern](https://carejobs.now/jobs/blessing-hospital/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Quincy, IL | $21.16-$31.74/hr | Dec 14 |
+| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chicago, IL and 1680 more |  | Nov 21 |
 
 ## Mental health and social work
 
-**9 open in Illinois. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in Illinois. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -29,26 +42,10 @@ Jump to: [Mental health and social work](#mental-health-and-social-work) (9), [P
 | Instructional ABA Consultants | [Behavior Technician (RBT) Internship - Naperville, IL](https://carejobs.now/jobs/instructional-aba-consultants/behavior-technician-rbt-internship-naperville-il?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Naperville, IL | $19-$21/hr | Dec 1 |
 | Instructional ABA Consultants | [Behavior Technician (RBT) Internship - Oak Lawn, IL](https://carejobs.now/jobs/instructional-aba-consultants/behavior-technician-rbt-internship-oak-lawn-il?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Oak Lawn, IL | $19-$21/hr | Dec 1 |
 | Recovery Centers of America | [Intern - Recovery Support Specialist](https://carejobs.now/jobs/recovery-centers-of-america/intern-recovery-support-specialist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | St. Charles, IL |  | Nov 27 |
-| Rincon Family Services | [Intern - Behavioral Health](https://carejobs.now/jobs/rincon-family-services/intern-behavioral-health?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chicago, IL |  | Oct 20 |
-
-## Pharmacy
-
-**8 open in Illinois. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
-
-| Employer | Job | For | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|---|
-| CVS Health | [Pharmacy Intern - Grad](https://carejobs.now/jobs/cvs-health/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Carbondale, IL and 328 more | $23.10-$42/hr | Dec 30 |
-| Walgreens | [Pharmacy Graduate Intern (Non-US Education)](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Edwardsville, IL and 123 more | $33.50-$82.30/hr | Dec 30 |
-| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chicago, IL and 408 more |  | Dec 30 |
-| Walgreens | [Pharmacy Intern Grad Sign On Bonus Available](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fairview Heights, IL and 93 more | $33.50-$82.30/hr | Dec 22 |
-| Walgreens | [Summer Pharmacy Intern](https://carejobs.now/jobs/walgreens/summer-pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Metropolis, IL and 21 more | $18-$31/hr | Dec 19 |
-| UChicago Medicine | [Student Pharmacy Intern- Outpatient](https://carejobs.now/jobs/uchicago-medicine/student-pharmacy-intern-outpatient?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chicago, IL | $18-$21/hr | Dec 15 |
-| Blessing Hospital | [Pharmacy Intern](https://carejobs.now/jobs/blessing-hospital/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Quincy, IL | $21.16-$31.74/hr | Dec 14 |
-| CVS Health | [Pharmacy Intern](https://carejobs.now/jobs/cvs-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Chicago, IL and 1688 more |  | Oct 20 |
 
 ## Imaging
 
-**3 open in Illinois. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Illinois. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -58,7 +55,7 @@ Jump to: [Mental health and social work](#mental-health-and-social-work) (9), [P
 
 ## Optometry, nutrition and other fields
 
-**1 open in Illinois. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Illinois. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -66,7 +63,7 @@ Jump to: [Mental health and social work](#mental-health-and-social-work) (9), [P
 
 ## Surgical technology
 
-**1 open in Illinois. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Illinois. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -74,7 +71,7 @@ Jump to: [Mental health and social work](#mental-health-and-social-work) (9), [P
 
 ## Laboratory
 
-**2 open in Illinois. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**2 open in Illinois. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/illinois?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

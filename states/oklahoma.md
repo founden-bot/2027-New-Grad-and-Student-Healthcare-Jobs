@@ -1,21 +1,21 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Oklahoma (2027)"
-description: "11 open new graduate and student jobs outside nursing in Oklahoma, at Ardent Health, SSM Health, Ascension and others, with the pay each posting states. Updated every day."
+description: "12 open new graduate and student jobs outside nursing in Oklahoma, at Ardent Health, SSM Health, Walgreens and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Oklahoma (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (3), [Pharmacy](#pharmacy) (2), [Imaging](#imaging) (6)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (3), [Pharmacy](#pharmacy) (3), [Imaging](#imaging) (6)
 
 ## Therapy and rehabilitation
 
-**3 open in Oklahoma. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/oklahoma?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Oklahoma. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/oklahoma?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -25,16 +25,17 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (3), [Pharmac
 
 ## Pharmacy
 
-**2 open in Oklahoma. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/oklahoma?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Oklahoma. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/oklahoma?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
-| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Oklahoma City, OK and 604 more |  | Dec 30 |
+| Walgreens | [Pharmacy Intern](https://carejobs.now/jobs/walgreens/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Oklahoma City, OK and 605 more |  | Dec 31 |
+| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Broken Arrow, OK and 416 more |  | Dec 31 |
 | Select Medical | [Pharmacy Intern - PRN](https://carejobs.now/jobs/select-medical/pharmacy-intern-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Tulsa, OK and 4 more |  | Dec 15 |
 
 ## Imaging
 
-**6 open in Oklahoma. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/oklahoma?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Oklahoma. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/oklahoma?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

@@ -7,15 +7,15 @@ description: "26 open new graduate and student jobs outside nursing in Michigan,
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmacy](#pharmacy) (9), [Imaging](#imaging) (4), [Surgical technology](#surgical-technology) (1), [Medical assisting](#medical-assisting) (3)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (8), [Pharmacy](#pharmacy) (9), [Mental health and social work](#mental-health-and-social-work) (1), [Imaging](#imaging) (4), [Surgical technology](#surgical-technology) (1), [Medical assisting](#medical-assisting) (3)
 
 ## Therapy and rehabilitation
 
-**9 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in Michigan. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -27,11 +27,10 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 | Mary Free Bed Rehabilitation Hospital | [Physical Therapist - NEW GRAD](https://carejobs.now/jobs/mary-free-bed-rehabilitation-hospital/physical-therapist-new-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Saginaw, MI | $36.54-$52.98/hr | Dec 17 |
 | Henry Ford Health | [Physical Therapy Resident - Acute Care](https://carejobs.now/jobs/henry-ford-health/physical-therapy-resident-acute-care?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | Detroit, MI |  | Dec 7 |
 | Henry Ford Health | [Respiratory Therapy Extern - Respiratory EKG Services](https://carejobs.now/jobs/henry-ford-health/respiratory-therapy-extern-respiratory-ekg-services?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Jackson, MI |  | Dec 2 |
-| Trinity Health | [Respiratory Care Extern](https://carejobs.now/jobs/trinity-health/respiratory-care-extern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Livonia, MI |  | Nov 5 |
 
 ## Pharmacy
 
-**9 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**9 open in Michigan. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -45,9 +44,17 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 | Walgreens | [Pharmacy Graduate Intern (Non-US Education) - $100k Sign-On Bonus](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education-100k-sign-on-bonus?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Sault Ste. Marie, Michigan and 2 more | $33.50-$45.30/hr | Nov 18 |
 | Walgreens | [Pharmacy Graduate Intern (Non-US Education) - $55k Sign-On Bonus](https://carejobs.now/jobs/walgreens/pharmacy-graduate-intern-non-us-education-55k-sign-on-bonus?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Traverse City, Michigan and 6 more | $33.50-$45.30/hr | Nov 18 |
 
+## Mental health and social work
+
+**1 open in Michigan. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+
+| Employer | Job | For | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|---|
+| Henry Ford Health | [Social Worker Intern, LLMSW](https://carejobs.now/jobs/henry-ford-health/social-worker-intern-llmsw?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Jackson, MI |  | Dec 31 |
+
 ## Imaging
 
-**4 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**4 open in Michigan. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -58,7 +65,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 
 ## Surgical technology
 
-**1 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Michigan. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -66,7 +73,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (9), [Pharmac
 
 ## Medical assisting
 
-**3 open in Michigan. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**3 open in Michigan. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/michigan?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

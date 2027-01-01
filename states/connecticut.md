@@ -1,23 +1,23 @@
 ---
 title: "New Grad and Student Healthcare Jobs in Connecticut (2027)"
-description: "25 open new graduate and student jobs outside nursing in Connecticut, at OOS Management (LBAPS), Yale New Haven Health, Evolve Therapy Services and others, with the pay each posting states. Updated every day."
+description: "23 open new graduate and student jobs outside nursing in Connecticut, at OOS Management (LBAPS), Yale New Haven Health, Evolve Therapy Services and others, with the pay each posting states. Updated every day."
 ---
 
 # New Grad and Student Healthcare Jobs in Connecticut (2027)
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other states](../README.md#by-state)
 
 By city: [New Haven](../cities/new-haven-ct.md) (5)
 
-Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental health and social work](#mental-health-and-social-work) (12), [Pharmacy](#pharmacy) (4), [Medical assisting](#medical-assisting) (1), [Caregiving](#caregiving) (1), [Healthcare administration](#healthcare-administration) (1)
+Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Pharmacy](#pharmacy) (3), [Mental health and social work](#mental-health-and-social-work) (11), [Medical assisting](#medical-assisting) (1), [Caregiving](#caregiving) (1), [Healthcare administration](#healthcare-administration) (1)
 
 ## Therapy and rehabilitation
 
-**6 open in Connecticut. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**6 open in Connecticut. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/new-grad-healthcare-jobs/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -28,9 +28,19 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 | Yale New Haven Health | [Physical Therapy Resident - Acute Care](https://carejobs.now/jobs/yale-new-haven-health/physical-therapy-resident-acute-care?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | New Haven, CT | $19.10-$37.91/hr | Nov 3 |
 | Evolve Therapy Services | [Occupational Therapist (New Grad Mentorship) SNF](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grad-mentorship-snf?utm_source=github&utm_medium=new-grad-allied-jobs-list) | New graduates | New Haven, CT | $40-$45/hr | Oct 29 |
 
+## Pharmacy
+
+**3 open in Connecticut. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+
+| Employer | Job | For | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|---|
+| Hartford HealthCare | [Pharmacy Intern (Per Diem)](https://carejobs.now/jobs/hartford-healthcare/pharmacy-intern-per-diem?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bridgeport, CT and 4 more |  | Dec 18 |
+| Yale New Haven Health | [Pharmacy Intern](https://carejobs.now/jobs/yale-new-haven-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Hamden, CT and 1 more | $17-$34.24/hr | Dec 10 |
+| Yale New Haven Health | [Pharmacy Intern-Children and Women's](https://carejobs.now/jobs/yale-new-haven-health/pharmacy-intern-children-and-women-s?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | New Haven, CT | $17-$33.57/hr | Dec 1 |
+
 ## Mental health and social work
 
-**12 open in Connecticut. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**11 open in Connecticut. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -45,22 +55,10 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 | OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in New Haven and nearby, CT](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-new-haven-and-nearby-ct?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Glastonbury, CT | $22.00-$25.00/hr | Nov 24 |
 | OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Waterbury and Naugatuck, CT](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-waterbury-and-naugatuck-ct?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Glastonbury, CT | $22.00-$25.00/hr | Nov 24 |
 | OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Bristol, CT](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-bristol-ct?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bristol, CT | $22.00-$25.00/hr | Nov 18 |
-| OOS Management (LBAPS) | [Students Welcome: Part Time Behavior Technician in Glastonbury, CT](https://carejobs.now/jobs/oos-management-lbaps/students-welcome-part-time-behavior-technician-in-glastonbury-ct?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Glastonbury, Connecticut and 2 more | $22.00-$25.00/hr | Nov 16 |
-
-## Pharmacy
-
-**4 open in Connecticut. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
-
-| Employer | Job | For | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|---|
-| Walgreens | [Pharmacy Intern Grad](https://carejobs.now/jobs/walgreens/pharmacy-intern-grad?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Stratford, CT and 408 more |  | Dec 30 |
-| Hartford HealthCare | [Pharmacy Intern (Per Diem)](https://carejobs.now/jobs/hartford-healthcare/pharmacy-intern-per-diem?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Bridgeport, CT and 4 more |  | Dec 18 |
-| Yale New Haven Health | [Pharmacy Intern](https://carejobs.now/jobs/yale-new-haven-health/pharmacy-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Hamden, CT and 1 more | $17-$34.24/hr | Dec 10 |
-| Yale New Haven Health | [Pharmacy Intern-Children and Women's](https://carejobs.now/jobs/yale-new-haven-health/pharmacy-intern-children-and-women-s?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | New Haven, CT | $17-$33.57/hr | Dec 1 |
 
 ## Medical assisting
 
-**1 open in Connecticut. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Connecticut. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -68,7 +66,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Caregiving
 
-**1 open in Connecticut. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Connecticut. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
@@ -76,7 +74,7 @@ Jump to: [Therapy and rehabilitation](#therapy-and-rehabilitation) (6), [Mental 
 
 ## Healthcare administration
 
-**1 open in Connecticut. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**1 open in Connecticut. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/healthcare-internships/connecticut?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|

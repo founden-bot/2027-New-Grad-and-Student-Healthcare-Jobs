@@ -5,11 +5,11 @@ description: "8 open jobs for new graduates and students: healthcare administrat
 
 # Healthcare Administration Jobs for New Graduates and Students (2027)
 
-**8 open in 5 states. Updated Dec 31, 2026.** [All of them, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**8 open in 5 states. Updated Jan 1, 2027.** [All of them, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 

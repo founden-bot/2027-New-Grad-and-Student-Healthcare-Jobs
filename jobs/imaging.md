@@ -1,29 +1,32 @@
 ---
 title: "Imaging Jobs for New Graduates and Students (2027)"
-description: "115 open jobs for new graduates and students: imaging, by state, with the pay each posting states. Updated every day."
+description: "116 open jobs for new graduates and students: imaging, by state, with the pay each posting states. Updated every day."
 ---
 
 # Imaging Jobs for New Graduates and Students (2027)
 
-**115 open in 29 states. Updated Dec 31, 2026.** [All of them, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
+**116 open in 29 states. Updated Jan 1, 2027.** [All of them, with filters](https://carejobs.now/new-grad-healthcare-jobs?utm_source=github&utm_medium=new-grad-allied-jobs-list).
 
 The newest come first.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All new graduate and student jobs outside nursing](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
 ## By state
 
-[Alabama](../states/alabama.md) (7), [Arkansas](../states/arkansas.md) (3), [California](../states/california.md) (1), [Colorado](../states/colorado.md) (3), [Florida](../states/florida.md) (8), [Georgia](../states/georgia.md) (3), [Idaho](../states/idaho.md) (1), [Illinois](../states/illinois.md) (3), [Indiana](../states/indiana.md) (8), [Iowa](../states/iowa.md) (1), [Kansas](../states/kansas.md) (2), [Kentucky](../states/kentucky.md) (3), [Louisiana](../states/louisiana.md) (1), [Michigan](../states/michigan.md) (4), [Minnesota](../states/minnesota.md) (2), [Mississippi](../states/mississippi.md) (3), [Missouri](../states/missouri.md) (11), [New Hampshire](../states/new-hampshire.md) (1), [North Carolina](../states/north-carolina.md) (1), [Ohio](../states/ohio.md) (7), [Oklahoma](../states/oklahoma.md) (6), [Oregon](../states/oregon.md) (1), [Pennsylvania](../states/pennsylvania.md) (11), [Tennessee](../states/tennessee.md) (2), [Texas](../states/texas.md) (7), [Virginia](../states/virginia.md) (6), [Washington](../states/washington.md) (2), [West Virginia](../states/west-virginia.md) (2), [Wisconsin](../states/wisconsin.md) (13)
+[Alabama](../states/alabama.md) (7), [Arkansas](../states/arkansas.md) (3), [California](../states/california.md) (1), [Colorado](../states/colorado.md) (2), [Florida](../states/florida.md) (8), [Georgia](../states/georgia.md) (4), [Idaho](../states/idaho.md) (1), [Illinois](../states/illinois.md) (3), [Indiana](../states/indiana.md) (8), [Iowa](../states/iowa.md) (1), [Kansas](../states/kansas.md) (2), [Kentucky](../states/kentucky.md) (3), [Louisiana](../states/louisiana.md) (1), [Michigan](../states/michigan.md) (4), [Minnesota](../states/minnesota.md) (2), [Mississippi](../states/mississippi.md) (2), [Missouri](../states/missouri.md) (11), [New Hampshire](../states/new-hampshire.md) (1), [North Carolina](../states/north-carolina.md) (1), [Ohio](../states/ohio.md) (7), [Oklahoma](../states/oklahoma.md) (6), [Oregon](../states/oregon.md) (1), [Pennsylvania](../states/pennsylvania.md) (11), [Tennessee](../states/tennessee.md) (2), [Texas](../states/texas.md) (7), [Virginia](../states/virginia.md) (7), [Washington](../states/washington.md) (2), [West Virginia](../states/west-virginia.md) (2), [Wisconsin](../states/wisconsin.md) (14)
 
 ## Jobs
 
-114 of them.
+115 of them.
 
 | Employer | Job | For | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|---|
+| Ascension | [Intern Imaging](https://carejobs.now/jobs/ascension/intern-imaging?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Milwaukee, WI | $17.78-$20.86/hr | Dec 31 |
+| Phoebe Putney Health System | [Radiology Tech Extern - Albany, GA](https://carejobs.now/jobs/phoebe-putney-health-system/radiology-tech-extern-albany-ga?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Albany, GA |  | Dec 31 |
 | Premier Health | [Ultrasound Student Technologist Asst/MVH/PRN](https://carejobs.now/jobs/premier-health/ultrasound-student-technologist-asst-mvh-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dayton, OH |  | Dec 31 |
+| VCU Health | [Student Worker - Nuclear Medicine - PRN](https://carejobs.now/jobs/vcu-health/student-worker-nuclear-medicine-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Richmond, VA |  | Dec 31 |
 | AdventHealth | [Radiology Technician Student Intern](https://carejobs.now/jobs/adventhealth/radiology-technician-student-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Calhoun, GA | $14.28-$22.85/hr | Dec 30 |
 | Baylor Scott & White Health | [Imaging Student Technologist PRN](https://carejobs.now/jobs/baylor-scott-and-white-health/imaging-student-technologist-prn?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Dallas, TX |  | Dec 30 |
 | MultiCare Health System | [Radiology Technician Student - Captial Medical Center](https://carejobs.now/jobs/multicare-health-system/radiology-technician-student-captial-medical-center?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Olympia, Washington | $30.07/hr | Dec 30 |
@@ -125,7 +128,6 @@ The newest come first.
 | Inova | [Radiology Extern 2](https://carejobs.now/jobs/inova/radiology-extern-2?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Fairfax, VA and 1 more |  | Nov 18 |
 | WVU Medicine | [Student Rad Tech Extern (Reynold's Memorial Hospital)](https://carejobs.now/jobs/wvu-medicine/student-rad-tech-extern-reynold-s-memorial-hospital?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Glen Dale, WV |  | Nov 18 |
 | Mayo Clinic | [Radiology Aide - MCSHS Students Only](https://carejobs.now/jobs/mayo-clinic/radiology-aide-mcshs-students-only?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Rochester, MN | $20-$22.71/hr | Nov 17 |
-| Singing River Health System | [CT Tech Intern](https://carejobs.now/jobs/singing-river-health-system/ct-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Gulfport, MS |  | Nov 17 |
 | UPMC | [Imaging Services Student Tech/Imaging Services Tech Assistant (Casual) for current Radiology Students](https://carejobs.now/jobs/upmc/imaging-services-student-tech-imaging-services-tech-assistant-casual-for-current?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Erie, PA | $19.79-$29.52/hr | Nov 14 |
 | UPMC | [Imaging Student Technologist](https://carejobs.now/jobs/upmc/imaging-student-technologist?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Pittsburgh, PA | $19.99-$29.59/hr | Nov 7 |
 | Deaconess Health System | [MRI Student](https://carejobs.now/jobs/deaconess-health-system/mri-student?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Newburgh, IN |  | Nov 5 |
@@ -134,6 +136,5 @@ The newest come first.
 | Children's Wisconsin | [Imaging Intern - Radiology](https://carejobs.now/jobs/childrens-wisconsin/imaging-intern-radiology?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | New Berlin, WI |  | Oct 19 |
 | Saint Francis Healthcare System | [Student Radiologic Technologist 2](https://carejobs.now/jobs/saint-francis-healthcare-system/student-radiologic-technologist-2?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Cape Girardeau, MO |  | Oct 19 |
 | Mercy Health (Ohio and Kentucky) | [Radiology Technologist Student- Diagnostic Imaging - St. Charles Hospital](https://carejobs.now/jobs/mercy-health-ohio-kentucky/radiology-technologist-student-diagnostic-imaging-st-charles-hospital?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Oregon, OH |  | Oct 13 |
-| AdventHealth | [Mammographer Assistant/Student Tech](https://carejobs.now/jobs/adventhealth/mammographer-assistant-student-tech?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Littleton, CO | $27.15-$50.50/hr | Oct 7 |
 | Ascension | [Cath Lab Tech Intern](https://carejobs.now/jobs/ascension/cath-lab-tech-intern?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Racine, WI | $17.78-$20.86/hr | Oct 7 |
 | UPMC | [Imaging Services Student Tech- UPMC Washington](https://carejobs.now/jobs/upmc/imaging-services-student-tech-upmc-washington?utm_source=github&utm_medium=new-grad-allied-jobs-list) | Students | Washington, PA | $20.80-$31.94/hr | Oct 7 |
